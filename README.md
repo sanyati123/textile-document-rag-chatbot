@@ -5,6 +5,14 @@
 
 ---
 
+## Access the Project
+
+- **Live Demo (Streamlit Community Cloud):** https://textile-document-rag-chatbot.streamlit.app
+- **GitHub Repository (Public):** https://github.com/sanyati123/textile-document-rag-chatbot
+- **Local Setup:** See [Installation Instructions (macOS)](#installation-instructions-macos) below.
+
+---
+
 ## Project Overview
 
 **Textile Knowledge Assistant** is a modular, document-grounded RAG chatbot that answers technical questions strictly from a validated corpus of textile and textile manufacturing PDFs. Users interact through a clean Streamlit interface, submit natural-language questions (spanning cotton processing, silk manufacturing, natural and synthetic fibres, yarn spinning, weaving, finishing, testing, and textile mathematics), and receive concise answers backed by **verifiable document names, document IDs, and original page numbers**.
