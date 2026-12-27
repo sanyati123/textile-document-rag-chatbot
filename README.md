@@ -136,7 +136,7 @@ textile-document-rag-chatbot/
 ## Installation Instructions (macOS)
 
 ```bash
-git clone https://github.com/sanyatikothari12/textile-document-rag-chatbot.git
+git clone https://github.com/sanyati123/textile-document-rag-chatbot.git
 cd textile-document-rag-chatbot
 python3.11 -m venv .venv
 source .venv/bin/activate
