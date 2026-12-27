@@ -1,0 +1,5370 @@
+DOCUMENT_ID: DOC_007
+DOCUMENT_NAME: textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf
+PROCESSING_STATUS: Success
+INCLUDE_IN_INDEX: True
+TOTAL_PAGES: 64
+================================================================================
+
+=== PAGE 1 | METHOD: pymupdf | STATUS: success ===
+Textile Mathematics
+THOMAS WOODHOUSE AND ALEXANDER
+BRAND
+
+=== PAGE 2 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 92.45% (Good) ===
+TEXTILE
+MATHEMATICS
+
+PART I
+
+BY
+
+THOMAS WOODHOUSE
+
+Head of the Weaving and Designing Department,
+Dundee Technical College and School of Art
+
+AND
+
+ALEXANDER BRAND
+
+Chief Draughtsman, Messrs. Douglas Fraser
+& Sons, Ltd., Textile Engineers and
+Tronfounders, Arbroath
+
+BLACKIE AND SON LIMITED
+50 OLD BAILEY LONDON
+
+GLASGOW AND BOMBAY
+1920
+
+PRINTED ANE COUND IN GREAT BRETAIN
+
+=== PAGE 3 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.25% (Good) ===
+PREFACE
+
+The recent Education Act, in its relation to instruc-
+
+tion in Continuation Schools and Classes, makes it
+desirable, if not absolutely necessary, that textbooks
+of an elementary nature should appear, such books
+dealing with the Science subjects most closely corre-
+lated to each large industry. Some knowledge of
+Elementary Science is essential, not only to the stu-
+dents of Continuation Schools and Classes, but to
+practically all who wish to prosecute intelligently the
+study of the technology of any particular branch of
+industry.
+There are very few science textbooks which refer
+particularly to the textile industry, and it is hoped
+that this book—the first of two parts on Textile
+Mathematics—as well as other books which are to
+be published shortly, will supply, in part at least,
+this want in textile literature. ,
+
+The general principles involved in all preliminary
+books on Mathematics are identical, although these
+principles may be explained in different ways. The
+present book, while embodying these common prin-
+ciples, differs from the usual books on the subject
+in that the principles are explained so as to appeal
+to textile students, while practically all the examples
+and exercises bear directly on the problems of textile
+
+work.
+T. WOODHOUSE.
+
+A. BRAND,
+July, 1920.
+
+Cuap.
+
+II.
+Hl.
+IV.
+
+VI.
+Vil.
+VII.
+IX.
+
+XI.
+XII.
+
+XIII.
+XIV.
+
+CONTENTS
+
+INTRODUCTORY - - - - - -
+SIGNS AND DEFINITIONS - - . -
+
+REMOVAL OF BRACKETS - - - -
+
+SYMBOLIC NOTATION. - - - - -
+
+RECTANGLES AND SQUARES - - - -
+TRIANGLES - - - - - - -
+QUADRILATERALS - - - - - -
+
+PoLyGons - - - - - - ~
+
+CIRCLE- - - - "oo “o>
+Arcs, Cuorps, SECTORS, AND SEGMENTS -
+
+GEAR WHEELS) - - - - - .
+
+RECTANGULAR SoLips, RELATIVE DENSITY, AND
+
+SpeciFic GRAVITY - - - - -
+PRISMS AND CYLINDERS - - - -
+PyraAMID, CONE, AND SPHERE - - -
+
+EXERCISES - - - “ - - -
+
+il
+16
+23
+30
+37
+
+56
+65
+
+69
+7
+84
+
+107
+
+=== PAGE 4 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 94.88% (Good) ===
+TEXTILE
+MATHEMATICS—I
+
+CHAPTER I
+INTRODUCTORY
+
+Mathematics is the science of quantities, not merely
+of quantities in themselves, but also of the exact and
+definite relation between simple quantities and sets of
+quantities. .
+
+In textile work of all kinds, the solution of practical
+problems demands exact and definite relations between
+certain sets of quantities. To take a simple example,
+one speaks, say, of a No. 8 yarn; the significance of
+this number varies greatly according to the fibre of
+which the yarn is composed, and according to the
+district in which it is spun and woven. If the yarn is
+made of cotton fibres, No. 8, or simply 8°, will mean
+that in 1 lb. of the yarn there should be 8 hanks,
+and each hank should measure 840 yd. in length. If
+the yarn is linen or flax, 8 leas of 300 yd. each should
+weigh 1 lb., while if the yarn be jute, 14,400 yd.
+should weigh 8 Ib.
+
+In each case the figure 8 expresses a definite re-
+lation between the length and the weight of a certain
+quantity of yarn, and it is usually possible to compare,
+
+1
+
+2 TEXTILE MATHEMATICS
+
+with little trouble, two or more yarns of different
+numbers. The number 8 actually indicates in the first
+two cases the relation between the lengths of yarn
+contained in a fixed weight, while in the case of jute,
+the same number shows the relation between a certain
+weight and a fixed length. All yarn tables are
+founded on one or other of these two bases; if it were
+practicable to number yarns according to their dia~-
+meters, such a basis would possess obvious advantages
+over the others when dealing with questions affecting
+cloth structure.
+
+Practically every person has at least an elementary
+knowledge of mathematics, although the knowledge
+may not be recognized by that name. In many in-
+stances the mathematical principle involved is applied
+only to particular cases, and no notion of its general
+application is entertained. It is the purpose of the
+following pages to show the mathematical principles
+underlying many kinds of textile calculations, and to
+show the application of general mathematical ideas to
+what are apparently intrinsically different problems.
+
+CHAPTER II
+SIGNS AND DEFINITIONS
+
+In the manipulation of quantities there are, in reality,
+two elementary ideas involved—that of addition and
+that of subtraction; for multiplication may be re-
+garded as a quick method of continued addition, while
+division may be regarded as a process of continued
+subtraction. In every case all quantities may be
+manipulated to obtain the desired results by one or
+
+=== PAGE 5 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 92.2% (Good) ===
+SIGNS AND DEFINITIONS 3
+
+more of these four operations, viz. addition, sub-
+traction, multiplication, and division.
+
+To save time and trouble these operations are de-
+noted by signs, as under:
+
+The sign
++ known as plus stands for addition.
+_ ” minus 3, subtraction.
+x ” multiplied by », multiplication.
+> ” divided by », division.
+Again:
+
+The sign = known as equal to stands for equality.
+
+is used for approximately equal to.
+” », toimply difference between.
+o means infinity.
+
+: is to.
+
+2 ll"
+
+2? . 3”
+The undermentioned numbers and signs,
+6+4 = I0,
+are read, 6 added to 4 equals to,
+or, 6 plus 4 equals to.
+
+This is a ‘‘numerical equation”, although a very simple
+one, and implies that the terms on the left-hand side
+of the sign = are of the same value as the single term
+on the right of the same sign. In a somewhat similar
+manner we may introduce other simple numerical
+equations as under:
+
+Io~—6 = 4,
+and read, 10 minus 6 equals 4.
+
+Again,
+6X4 = 24
+
+4 TEXTILE MATHEMATICS
+
+means that 6 multiplied by 4 is equivalent to 24;
+while
+24+4 = 6
+
+indicates that 24 divided by 4 is equivalent to 6.
+
+It is important to note that however many numbers
+appear on each side of the equality sign (=), those on
+one side are exactly of the same value as the simple
+number or group of numbers on the other side; this
+statement is true for all the different kinds of signs
+attended by numbers or the like which are connected
+by the sign (=) of equality.
+
+Many simple numerical equations need all the first
+five signs which appear in the above four examples.
+
+Thus
+(6 + 4) — (3 x 2) + {18 + 9) x 4} = 12
+
+means that the so-called ‘‘expression” on the left of
+the mark = would, when simplified, have the value
+12.
+
+On the left-hand side of the above equation are
+three pairs of numbers, 6 and 4, 3 and 2, and 18 and 9,
+enclosed in what are known as brackets ( ). The
+last pair, 18 and 9, and also their brackets and the
+number 4, are enclosed in a larger bracket { }, while
+a still larger group of bracketed sets may appear
+within brackets marked [ ]. It will be seen that it
+is necessary to have differently-marked brackets in
+order to avoid mistakes.
+
+In the above equation the brackets, and indeed all
+the signs used, have exactly the same meaning as in
+ordinary arithmetic; arithmetic is simply a branch of
+the parent subject of mathematics. The brackets, in
+particular, are used to group together quantities which
+have to be treated as single simple quantities. Thus,
+
+=== PAGE 6 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.04% (Good) ===
+SIGNS AND DEFINITIONS 5
+
+the above equation means that 6 is to be added to 4,
+giving 10; that 3 is to be multiplied by 2, giving 6;
+that 18 is to be divided by 9, giving 2, and this 2
+multiplied by 4, giving 8; and further, that the pro-
+duct of 3 and 2, or 6, is to be subtracted from 10, giving
+4, and, finally, 8 is to be added to this 4, resulting in 12,
+the answer or single value on the right. All these
+operations may be set down briefly in the following
+manner:
+
+(6 + 4) — (3 x 2) + (8 + 9) x 4} = 12
+10 — 6 + (2 x 4) = 12
+10 — 6 + 8 = 12
+—_— er’
+
+or 4 + 8 = 12.
+
+The foregoing example of a numerical equation
+deals essentially with a particular case; in many in-
+stances general results are required, and these general
+results can only be obtained by. using symbols instead
+of numbers. The most convenient symbols are the
+letters of the alphabet, although any kind of marks
+could be made to serve the purpose. When a group
+or groups of letters appear on the left side of the
+equality mark (=), and another set appears on the
+right side of the same mark, the arrangement is said
+to be an ‘‘algebraical equation ”
+
+An algebraical equation of the same form as the
+
+above numerical equation may appear as follows:
+
+(a+ b6)-(exd)+{etf)x a= x.
+
+The bracket containing e and f may be removed first,
+and the equation simplified:
+
+(a+) ~ (x a+ {Fx d} = x
+
+6 TEXTILE MATHEMATICS
+
+Then all the brackets may be removed, and the equa-
+tion stated as under:
+
+at d-cd+% =X
+
+Note that cd means c x d, the product of c and d;
+and that 7 means e +f, the quotient of e and /.
+
+The simplified form, ;
+at+b—ca+ an Xx,
+
+is at present unsolved, and cannot be solved unless
+values are given to all the letters but one. Suppose
+that a = 6, 6 = 4, ¢ = 3, d = 2, e = 18, and f= 9.
+Then we can find the value of x by replacing the
+various letters by their numerical values. Thus, we
+change
+
+atb—cd+F = x
+
+18 X 4
+
+to6+4-—-(3 x 2)+ = X,
+
+or6+4-6+8 = X%,
+whence 12 = x
+or x = 12.
+
+The principal point to notice at this stage is the
+fundamental difference between the two examples.
+The arithmetical equation is a particular case, and the
+answer must always be 12, because the equation deals
+only with definite and concrete quantities. On the
+other hand, the algebraical equation is a general case,
+because x may be of different values, according as we
+change the values of the remaining letters, and the
+equation is correct irrespective of whatever concrete
+values may be assigned to the symbols. It is not
+
+=== PAGE 7 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.09% (Good) ===
+REMOVAL OF BRACKETS 7
+
+difficult to see that if, in the above example, a = 5
+instead of 6, the value of x must be 11.
+Exercises, with answers, on p. 107.
+
+CHAPTER III
+REMOVAL OF BRACKETS
+
+The use of brackets is attended with one difficulty,
+that of their removal when an expression or an equa-
+tion requires to be simplified. The following instruc-
+tions should be carefully noted :—
+
+1. When the sign immediately preceding the first
+bracket of a pair is positive (+), the brackets may be
+removed and the signs unchanged without altering
+the value of the expression. That is to say,
+
+x+(y-2) =x+y-2.
+
+This process may be proved as follows:—Let the
+lengths of the straight lines AB, BC, and CD or DC
+
+A Z
+A BB c D C
+
+Fig. 1
+
+(fig. 1), represent to any scale the values of x, y, and 2
+respectively. Lines AB and BC from left to right
+may be considered positive, while CD, being from
+right to left, may be considered negative. To the
+length AB join the length BC, and cut off from the
+
+8 TEXTILE MATHEMATICS
+
+latter the length CD. The length now remaining is
+clearly ABD. The result is evidently AD, and AD
+is therefore equal to x+y —2. Now AB = x, and
+BD = (y — 2), so thatx+(y—-—2) = x+y —-2.
+
+2. When the sign immediately preceding the first
+bracket of a pair is negative (—), the brackets may
+also be removed without altering the value of the
+expression, provided that all the positive signs within
+the bracket are made negative, and all the negative
+signs within the bracket made positive. That is to
+say, ‘
+
+x-(y-2) = x-yrs.
+x — (y — 2) really means x —(+y — 2)
+=x-yts.
+
+This process may also be demonstrated in a similar
+manner to the above. Again, let the line AB = x,
+BC = y, and CD = «2. .
+
+Draw AB or x (fig. 2) to the right, BC or y to the
+
+A BC BoC D
+
+Fig. a
+
+left, and CD or z to the right; the result of these
+three is again AD.
+
+Now, x—(y—s2) = AB— DB
+TOOT
+= AB—BC+CD
+=xX-yv+s.
+
+Example 1.—Prove that
+7 — (4+ 2) + (3-8) —(— 24+ 3) = 17.
+
+=== PAGE 8 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.64% (Good) ===
+REMOVAL OF BRACKETS 9
+
+This becomes 7-4—-2+3-—-8+24-3= 17
+after removing all the brackets as explained. Now,
+collect all the positive quantities and all the negative
+quantities from the lower line.
+
+7+3+24-4-2-8-—3 = 17.
+° .
+34 -) 17 = 17.
+
+Example 2.—Simplify the expression
+
+3% — 9, 4% — 12 _ 8x + 12
+3 2 4
+
+Ist step: x — 3 + (2% — 6) — (2% + 3).
+and step: x — 3 + 2x — 6 — 2x — 3.
+3rd step: x — 3 — 6 — 3.
+
+Final step: x — 12.
+
+It is worth noting that the division sign, i.e. the
+line separating the numerator from the denominator,
+
+in 3¥—9
+3
+
+acts in the same way as a bracket, because
+
+it compels one to work out each of the terms in the
+group as if each were enclosed in brackets.
+Example 3.—Prove by removing the brackets that
+
+3% F12 _ 2x — 4 _ 21 ~ 34% _ 130% |,
+4 3 9 36
+
+1. Find the least common multiple of 4, 3, and 9,
+as in arithmetic; the L.C.M. is 36. Then say 4 into
+36 = 9 for the first group, and we have 9(3x + 12)
+for the numerator. Do this for each of the remaining
+two groups, and the result will be
+
+9(3¥ + 12) — 12(2% — 4) ~ 4(2t — 34x) _ 130%, ,
+36 36 ,
+
+10 TEXTILE MATHEMATICS
+
+2. Now multiply each term within the brackets by
+the number outside the brackets, and we obtain
+
+(27% + 108) — (24x — 48) — (84 — 136%) _ 139" | ,
+36 36 ‘.
+
+3. Remove all the brackets as explained, and then
+obtain
+
+27x + 108 — 24x + 48 — 84 + 136% _ 139%
+36 3
+
+4. For convenience only, collect all terms which
+contain x, and arrange as follows:
+
+27x — 24x + 136% + 108 + 48 — 84 _ 139%
+36 36
+5. Find the value of the terms involving x, as well
+as those which do not contain x.
+
+139x +72 _ 139%
+%6 “ot 2
+
+6. Cancel out 36 and 72, and we have
+
+139% = 139%
+“36 +2 36 + 2.
+
+The left-hand side of the original equation has now
+been reduced to its simplest form, and the result
+proves that the two sides of the equation were equal,
+
+as indicated by the mark (=) of equality.
+Exercises, with answers, on p. 108,
+
+( 64)
+
+=== PAGE 9 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.73% (Good) ===
+SYMBOLIC NOTATION 11
+
+CHAPTER IV
+SYMBOLIC NOTATION
+
+It is most useful, and sometimes absolutely essen-
+tial, to be able to convert a mathematical expression
+or law or rule into words, and also to be able to
+represent any law or rule by means of symbols. The
+following examples illustrate various forms, and indi-
+cate how a rule may be expressed by means of
+symbols; they also show how mathematical expres-
+sions may be put into words.
+
+Example 4.—The pitch of a screw is s in. How
+many threads are there per inch?
+
+The pitch of a screw is the distance, centre to
+centre, of two neighbouring threads, as indicated in
+two places in fig. 3.
+
+In the above example there is 1 thread in #3, in.,
+hence
+
+Tin. + py in. or I x >= 16 threads in 1 in.
+
+The pitch is therefore the reciprocal of the threads
+per inch. Any two numbers of which the product is
+unity (1) are called reciprocal numbers. Thus 5 and }
+
+. 1 I. .
+are reciprocals; so are ;; and 12; ais the reciprocal
+(D 64) 2
+
+12 TEXTILE MATHEMATICS
+. . x y
+of a; 2 is the reciprocal of 4 or 14; and — and < are
+reciprocals, and so on. Y *
+
+In Example 4, ?; is the reciprocal of 16; but 43, in.
+is the pitch of the screw, and 16 is the number of
+threads per inch. These particulars may be embodied
+in a mathematical law:—The pitch of a screw in
+inches is the reciprocal of the number of threads
+per inch. In symbols,
+
+if = the pitch in inches,
+
+then < = the threads per inch.
+Further, if ¢ = the threads per inch, the pitch will
+I
+
+4
+
+be 3 because # and -, and ¢ and ? are two pairs of
+
+reciprocals.
+
+Example 5.—The fly-wheel of a mill engine makes
+240 revolutions per minute (often abbreviated to
+wos . 240 revs.
+
+240 r.p.m.). This is equivalent to 6o secs.
+per second. How long does it take to make one
+
+revolution?
+
+= 4 revs.
+
+Revolutions made. Time taken.
+240 1 min. or 60 sec.
+4 | 1 sec.
+2 4 sec.
+I 4 sec.
+
+Note that } is the reciprocal of 4, and 1 sec. is an
+interval of time.
+T sec. is the reciprocal of a time interval, briefly
+termed a frequency. If the fly-wheel revolves once
+
+=== PAGE 10 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.85% (Good) ===
+’ SYMBOLIC NOTATION 13
+
+in } sec., it will revolve 4 times in 1 sec.; in other
+words, its frequency is 4.
+
+Example 6.—Express V ft. per minute, in feet per
+second.
+
+Since 1 sec. is Jy part of 1 min., it follows that
+
+V ft. per minute = a ft. per second.
+
+Example 7.—A mill-engine uses S lb. of steam
+per hour when its load is H horse-power. How many
+pounds of steam will it use in D days if it runs ¢ hr.
+per day? What are the meanings of the following
+_S,H
+’ HD’ ~
+The engine uses S |b. of steam in 1 hr.
+
+It will use S x ¢ = S¢# Ib. of steam in ¢ hr. per day.
+
+terms: D x ¢
+
+n
+
+Nfl
+
+» ost¢xD SD Ib. of steam in D days of
+é hr. each.
+D x ¢ = Dt = D days of ¢ hr. each
+
+loll
+
+the total time the engine is running.
+S pounds of steam per hour
+
+H ~ horse-power developed
+
+ll
+
+the pounds of steam used per hour for each horse-
+power developed
+the pounds of steam per horse-power hour.
+
+This ratio = is commonly used to compare the
+
+relative efficiencies of different classes and types of
+steam-engines.
+
+H _ _horse-power developed
+
+S ~ pounds of steam per hour
+
+= the horse-power developed per pound of steam
+per hour,
+
+14 TEXTILE MATHEMATICS
+
+> is the reciprocal of o so that the Ib. of steam per
+
+horse-power hour is the reciprocal of the horse-power
+(h.p.) developed per pound of steam per hour.
+Example 5.—A loom runs at 200 picks per minute
+on cloth requiring go shots per inch. If the loom
+loses 15 per cent of its possible picks through un-
+avoidable stoppages, find its production in yards per
+day of g hr.
+200 picks per minute x 60 min. per hour
+= (200 x 60) picks per hour.
+(200 x 60) picks per hour x g hr. per day
+= (200 x 60 x 9) picks per day.
+
+If 15 per cent picks are lost, then 85 per cent of
+picks are effective, and we have
+
+85% ae .
+200 xX 60 X g X 100% total effective picks per day.
+
+There are 4o shots per inch, so that
+200 x 60 xX 9 x 85.
+
+40
+100
+= 200 X 60 X 9 X 85 _ inches of cloth per day.
+100 X 40
+
+There are 36 in. per yard, therefore
+
+200 X 60 x 9 X 85 ,
+100 X 40 .
+200 X 60 x 9 X 85
+
+= “Too x 40X36.” 63.75 yd. per day.
+
+36
+
+In the above arithmetical example there are alto-
+gether 7 terms, 3 of which are variable for any par-
+ticular cloth, the remaining 4 being constant for any
+particular weaving factory. The constant terms are
+
+=== PAGE 11 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.65% (Good) ===
+SYMBOLIC NOTATION 15
+
+60, 9, and 36, representing, respectively, minutes
+per hour, hours per day, and inches per yard, and 100
+the percentage basis.
+
+Let y = yards of cloth per loom per day;
+e = percentage of effective working time;
+p = picks per minute, the loom speed;
+and s = shots of weft per inch.
+Then,
+
+_expx6o0xg
+“100 X 5 X 36°
+60xgxexp
+100 X 36x s
+
+_ 60x49 x &
+
+“~ 100 X 36 Ss
+= 3 x 72
+20 S
+= 3 ep or [15 P ep
+20S S
+
+The above numerical example can be checked by
+the latter expression, thus,
+"15 &p
+s
+-15 xX 85 X 100
+40
+= 63°75 yd. per day.
+
+y =
+
+Example 9.—Express in words,
+a
+(6 x ac) — Be
+The above signifies that 4 is to be multiplied by
+
+the product of a and c; that @ is to be divided by the
+product of 6 and c; and that the value or quotient of
+
+16 TEXTILE MATHEMATICS
+
+the second group of symbols is to be subtracted from
+the value of the first group contained in the brackets.
+
+Example ro.—The picks or shots in any cloth,
+multiplied by the reed width in inches, multiplied by
+the cloth length in yards, and the product of these
+three terms divided by 840, is equal to the hanks of
+weft in a piece of cotton cloth. Express this value in
+symbols.
+
+Let S = shots (or picks) per inch;
+R = reed width in inches;
+C = cloth length in yards;
+H = hanks of weft in the cloth.
+Then,
+
+SxRxC_ SRC
+
+H= 840 840
+
+Exercises, with answers, on p. 109.
+
+CHAPTER V
+RECTANGLES AND SQUARES
+
+The two lines in a compass which cross each other
+and which point respectively to North and South,
+and to East and West, are perpendicular to each
+other, or at right angles to each other, because each
+pair of adjacent lines from the crossing-point C, in
+fig. 4, embraces one-quarter of the 360 degrees,
+or 3882 = go degrees. It will be evident that 90
+degrees (one right angle) will be enclosed between
+two perpendicular lines whether such lines be of
+equal length or of different lengths. Thus the line
+EB, an extension of the line WE, is longer than
+
+=== PAGE 12 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 93.53% (Good) ===
+RECTANGLES AND SQUARES 17
+
+the line NS, and the line WB is considerably longer
+than the line NS, but all the angles in the figure
+are right angles. The four heavy lines which cir-
+cumscribe the ring or circle are all the same length;
+these four heavy lines constitute a rectangle as well
+as a square. The dotted extension in conjunction
+with the east side, E, is also a rectangle, but not a
+square, and the complete outline of the figure in the
+illustration is still another but larger rectangle.
+
+ee er tn ee |
+
+Fig. 4
+
+THE RECTANGLE.—A rectangle is thus a 4-sided
+figure in which all the angles are right angles, and
+in which two parallel sides are perpendicular to the
+other two parallel sides.
+
+THE SQuaRE.—A square is a 4-sided figure in
+which all the sides are of the same length, and all the
+angles are right angles.
+
+Fig. 5 is a rectangle 6 units long and 4 units
+broad. It has four sides—AB, BC, CD, and DA.
+The side AB = the side CD, and the side BC = the
+side AD. The words ‘‘the angle enclosed between
+two adjacent sides AB and BC” may be expressed
+
+A A A A
+by ABC. The four angles ABC, BCD, CDA, and
+A
+DAB are all right angles, that is, each angle is
+
+18 TEXTILE MATHEMATICS
+
+equal to 90°. If AB is divided into 6 equal parts
+by the points 1, 2, 3, &c., and BC into 4 similar
+equal parts -by the points 6, 7, 8, &c., and lines
+drawn from these points parallel to two adjacent
+
+sides, the rectangle is divided into 4 rows of 6 little
+squares each, or altogether 24 little squares. Each
+square is 1 unit long and 1 unit broad, and is called a
+square unit. The whole area of the rectangle thus
+contains 24 sq. units.
+
+But 6 units x 4 units = 24 sq. units; hence
+length x breadth = area of rectangle.
+
+If the linear unit is 1 in.,
+the unit of area will be 1 sq.
+in.; similarly, if the linear
+unit be 1 yd., the unit of
+area will be 1 sq. yd., and
+so on.
+
+Again, with a square, such
+as that in fig. 6, the sides
+EF, FG, GH, and HE are
+
+F all equal, and the 4 angles
+Fig. 6 are right angles. It is clear
+
+=== PAGE 13 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.24% (Good) ===
+RECTANGLES AND SQUARES 19
+
+that each side is 4 units long, and that there are
+16 sq. units in the area.
+
+Area of square = length of side x length of side
+side squared, or side’.
+
+ll
+
+Side? means side multiplied by itself. In the same
+way we have 47 = 16; 8 = 64; @=axa;
+e@= «wx x, &e.
+
+Symbolically, let
+
+A = area of rectangle;
+
+Z = length of long side;
+6 = breadth of short side.
+Then, A=/x4,
+or A =
+
+In such an equation, A is said to be given explicitly
+in terms of Z and 4, and that Z and 6 are only, given
+implicitly. It is most important to note, however,
+that if any equation is stated in the form A = 2,
+that one can also find the values of Zand &. Thus,
+if we divide each side of the equation A = /6 by 4,
+we obtain
+
+- Then, by cancelling the two 8’s on the right hand
+side of the equality mark (=), we get
+
+A
+
+en74
+so that = 3
+
+In words, the length of a rectangle is equal to its area
+divided by its breadth.
+
+20 TEXTILE MATHEMATICS
+
+By a similar method it may be shown that
+
+A
+b= 7
+Again, let A = the area of a square,
+and s = the side of same square.
+
+Then, as indicated above,
+A = 8%,
+or s? = A.
+If the square root of each equal quantity is taken,
+
+we have _ _
+JS = J/A,
+ors = /A.
+
+ll
+
+In words, the side of a square is equal to the square
+root of its area.
+
+In making use of these rules, it is essential that the
+units of area and length should correspond. Thus,
+if the square or rectangle be measured in inches, the
+area will be in square inches; if the area be in square
+yards, the length will be in yards.
+
+A knowledge of the following tables must be
+acquired :—
+
+I. LINEAR MEASURE
+
+12 inches = 1 foot.
+
+3. feet = I yard.
+
+54 yards = 1 pole or perch.
+
+40 poles = 1 furlong, or 220 yards.
+8 furlongs = 1 mile, or 1760 yards, or
+
+5280 feet.
+
+=== PAGE 14 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.29% (Good) ===
+RECTANGLES AND SQUARES 21
+
+II. SquaRE MEASURE
+
+1 square foot.
+I square yard.
+1 square pole.
+1 rood.
+I acre.
+
+144 square inches
+9 square feet
+30} square yards
+40 square poles
+4 roods, or 4840 sq. yd.
+
+odo te dl
+
+It is also useful to remember the length known as a
+chain (Gunter’s chain). This is extensively used in
+land surveying, and is equal to 22 yards, or sth of a
+mile.
+
+Example 11.—A piece of canvas is 24 in. wide and
+50 yd. long. What is its area in square yards?
+
+Length = soyd.
+Breadth = 24 in. + 36 in. per yard = Fr yd.
+Area = xb
+= 50 x 24 = 100
+363
+
+Example 12.—A small sample of cloth measures
+2 in. square and weighs 28 gr. Find the weight of
+the cloth in ounces per square yard. (7000 gr. in
+1 lb., 4374 gr. in 1 02.)
+
+Area of sample
+
+= 33% sq. yd.
+
+= side?
+= 2X2 = 4sq. in.
+Area of 1 yd. = 36 x 36 = 12096 sq. in.
+
+28 gr. : :
+4 sq. in. = weight of 1 sq. in.
+“. Weight of 1 sq. yd. = BX tase gt.
+28 x 1296
+= ——————— OZ.
+4 X 4373
+20°736 02z.,
+
+Wl
+
+or weight of cloth 20-736 oz. per Square yard.
+
+22 TEXTILE MATHEMATICS
+
+Example 13.—A cotton carding-room measures
+108 ft. long by 48 ft. wide. It contains 36 carding-
+engines each occupying a floor space of to ft. 4 in.
+by 6 ft. Find the area of the floor, the area actually
+occupied by the machinery, and the area taken up for
+passes and the like.
+
+length x breadth
+108 ft. x 48 ft.
+
+5184 sq. ft.
+
+rol ft. x 6 ft.
+
+62 sq. ft.
+
+(62 x 36) sq. ft.
+2232 sq. ft.
+
+(5184 — 2232) sq. ft.
+2952 sq. ft.
+
+Area of room
+
+Floor space for 1 engine
+
+toi wt do wd
+
+Area occupied by 36 engines
+
+tl
+
+Area left for passes
+
+Example 14.—Find the cost of paving a passage
+in a factory, 88 ft. long by 9 ft. wide, at the rate of |
+47S. per square yard.
+
+Area of passage = length x breadth
+88 ft. x 9 ft.
+
+(88 x 9) sq. ft.
+
+_ 88 x 9
+
+~ 9 sq. ft. per sq. yd.
+88 sq. yd. xX 475. per sq. yd.
+4136s., or £206, 16s.
+
+HI
+
+= 88 sq. yd.
+Cost of paving
+
+it
+
+Example 15.—Find the cost of a carpet, 27 in. wide,
+at 10s. 6d. per yard, for the complete covering of a
+room 22 ft. long by 18 ft. wide.
+
+area of floor
+
+22 ft. x 18 ft.
+(22 x 18) sq. ft.
+27 in.
+
+2} ft.
+
+Area of carpet
+
+tot i
+
+Width of carpet
+
+=== PAGE 15 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.75% (Good) ===
+TRIANGLES 23
+
+Length of carpet = (22 x 18) sq. ft. + 2} ft.
+= 176 ft.
+= 583 yd.
+Cost of carpet = 582 yd., at 1os. 6d. per yard,
+= 170 x 2! shillings
+3 2
+= 616 shillings, or £30, 16s.
+
+Example 16.—A wool-store is to be erected on a
+square plot of ground known to contain 3364 sq. ft.
+Find the length of its sides.
+
+Area of square = side’,
+and side = s/area
+
+3364
+
+58 ft.
+
+tit
+
+Exercises, with answers, on p. I10.
+
+CHAPTER VI
+TRIANGLES
+
+As the name implies, a triangle is a plane figure
+bounded by three straight lines and including three
+angles. The definitions regarding the various types
+of triangles appear below.
+
+EQUILATERAL TRIANGLE.—An equilateral triangle
+has its three sides equal, as ABC in fig. 7. It may
+be proved (Zuc. I, 5) that the three angles of this
+triangle are equal, and since the three angles of any
+triangle are equal to 180°, each angle of an equilateral
+triangle is 60°.
+
+IsoSCELES TRIANGLE.—An isosceles triangle has
+two equal sides, as DF and FE in triangle DEF-in
+
+24 TEXTILE MATHEMATICS
+
+_ fig. 7. It may be proved (Zuc. 1, 5) that the angles
+
+opposite the equal sides are equal; hence, if one angle
+is known, the others may easily be found.
+
+SCALENE TRIANGLE.—A scalene triangle has three
+unequal sides, as GHK in fig 7.
+
+All the above types are named with reference to the
+
+ax /\
+
+G
+
+KA
+
+Fig. 7
+
+lengths of the sides. Triangles may also be classified
+according to the size of the angles they contain, and
+as follows :—
+RIGHT-ANGLED TRIANGLE.—A right-angled triangle
+has one of its angles a right angle (90°), as in the
+triangle LMN in fig 7. The angle M is a right angle,
+
+and the side LN opposite the right angle is called the
+hypotenuse, It is proved in Fue. I, 47, that the
+
+=== PAGE 16 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.76% (Good) ===
+TRIANGLES 25
+
+square on the hypotenuse is equal to the sum of the
+squares on the other two sides, i.e. 72? = /? + 1%.
+
+OBTUSE- ANGLED TRIANGLE.—An obtuse-angled
+triangle has one of its angles obtuse, i.e. greater than
+go’, as angle K in triangle GKH, fig. 7.
+
+ACUTE-ANGLED TRIANGLE. An acute-angled tri-
+angle has all its angles acute, i.e. each is less than
+go’, as ABC or DEF, fig. 7.
+
+The right-angled triangle is a very important one
+in all branches of work; its properties enable a certain
+class of problem to be easily solved. The word tri-
+angle may be conveniently represented by the sign 4.
+
+Example 17.—Find the length of the hypotenuse
+of a right-angled triangle when the other two sides
+are respectively g ft. and 12 ft.
+
+Referring to fig. 7, in the ALMN,
+
+m — 24+ n?’,
+“7m = 9? + 12?
+= 81+ 144
+= 225,
+and m = s/225
+
+15 ft., the length of hypotenuse.
+
+It should also be noted that if
+m = 12 +n,
+and if 2? be subtracted from each side of the equation,
+then m? — 7? = n?,
+
+whence 2 = a/m? — 2.
+
+In the same way it may be shown that
+L= Jm — 7’.
+Notice thatg + 16 = 25,
+or 32+ 4? = 5%
+
+26 TEXTILE MATHEMATICS
+
+Consequently, it follows that a right-angled triangle
+may always be drawn if the three sides are kept in the
+proportion of 3, 4, and 5. Many textile machines are
+in two or more separate parts; to take a simple
+example, a beaming-machine consists, say, of a
+bobbin creel or bank and the winding-on mechanism.
+
+In order that each part may work properly with the
+other, it is essential that they should have a common
+centre-line, i.e. the centre-line of each part should lie
+in one straight line. Thus, in fig. 8, AB represents
+the back line of the beaming-machine proper trans-
+ferred to the floor, and C is the middle point. From
+C mark off to left and to right the points D and E,
+each 3 units from C. The units would probably be
+1 ft., but any other suitable unit may be utilized.
+
+=== PAGE 17 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.55% (Good) ===
+TRIANGLES 27
+
+With C as centre, and a radius of 4 units, draw the
+arc FG. With D as centre, and a radius of § units,
+draw the arc HK, and with the same radius and E
+as centre, draw the arc LM. If correctly drawn, the
+three arcs will meet at a common point P. Join C
+to P, and extend the line in the required direction to
+Sand R.
+
+In the triangles PCD and PCE, CD and CE are
+each 3 units, PD and PE are each 5 units, and the
+common side CP is 4 units. The triangles are there-
+
+AN
+fore right-angled, the right angles being PCD and
+
+PCE. The line RS will thus coincide with the centre-
+line of all the parts of the machine.
+
+The following three statements concerning tri-
+angles are proved by Euclid, and are worth keeping
+in mind :—
+
+1. Any two sides of a triangle are together greater
+than the third side. (uc. I, 20.)
+
+2. The three angles of a triangle are together equal
+to two right angles. 2 x go° = 180°. (Luce. I, 32.)
+
+3. The area of a triangle is half that of the rectangle
+on the same base and having the same altitude.
+(EZue. I, 41.)
+
+Any of the three points or apices of a triangle may
+be called the vertex; the side opposite the vertex then
+becomes the base. In fig. 9, the point A is the vertex
+of the ABC, and BC is the base; similarly, G is
+the vertex of the «GBC. The perpendicular AF is
+drawn from the vertex A of the first triangle to the
+
+A A
+base, so that BFA = AFC = go’, and the line AF
+measures the height or altitude of the triangle. The
+line ED is parallel to the line BC, and hence the
+
+rectangle EBCD is on the same base, BC, as the
+(D 64) 3
+
+28 TEXTILE MATHEMATICS
+
+<AABC, and the altitude AF = the side BE. It
+is not difficult to see, and it may easily be proved,
+that the two shaded triangles are equal in area to
+
+Fig. 9
+
+the two unshaded triangles, and therefore ~ABC
+= + rect. EBCD. Consequently,
+
+Area of ABC = 3} area of rect. EBCD
+= 4 (BC x EB)
+BC x AF
+
+2
+
+|
+
+_ ab
+2?
+
+where a = the altitude, and 6 = the base.
+
+Let A = the area of the triangle,
+
+then A, = ab
+2
+
+Multiply both sides of the equation by 2, then 2A = ad.
+2A
+
+Divide both sides of the equation by 4, then b= 4
+2A
+ora = 3
+
+=== PAGE 18 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.76% (Good) ===
+TRIANGLES 29
+
+that is to say, the altitude of a triangle is equal to
+twice the area divided by the base.
+In a similar way, it may be shown that
+
+6 = 24
+a
+i.e. the base of a triangle is equal to twice the area
+divided by the altitude.
+
+Example 18.—Find the weight of a triangular sheet
+of metal intended for a sliver conductor if the base
+measures 6 ft. 11 in. and the altitude is 3 ft. 6 in,
+the sheet weighing 8 oz. per square foot.
+
+Area = 0
+2
+_ 3ft.6in. x 6 ft. 11 in.
+= 42 in. x 83 in. sq. ft.
+2X 144
+= 12-104 sq. ft.
+Weight = 12-104 sq. ft. x 8 oz.
+_ 12-104 x 8
+~ 160z. per pound
+
+‘= 6-052 Ib.
+
+In practice, it is not always possible to obtain the
+vertical height; the following method illustrates a
+case where it is more convenient to measure the three
+sides only. It is a common and excellent method to
+indicate the lengths of the sides of a triangle by small
+letters which correspond to the similar larger letters
+at the opposite vertices. This is done in two of the
+triangles in fig. 7.
+
+Let s = the semi-perimeter of a triangle,
+i.e. half the sum of its 3 sides,
+a,b,andc = the 3 sides,
+
+30 TEXTILE MATHEMATICS
+
+Then, 2s = a+6+e,
+atote
+5 .
+
+ands =
+
+It can be proved that the area A of a triangle is
+A = 4/s(s—a) (s—6) (s—c).
+
+Example 19.—Find the area of a triangular plot of
+ground intended for drying bleached hanks of yarn,
+the sides of the plot measuring 4o yd., 46 yd., and
+50 yd. respectively.
+
+Area = 4/s(s—a) (s—6) (s—c),
+
+ands = }(a+6+ 0c)
+= } (40 + 46 + 50) = 68
+
+“. A = /68(68— 40) (68 — 46) (68— 50) sq. yd.
+= /68 x 28 X 22 x 18 sq. yd.
+= ./753984, or 868-3 sq. yd.
+
+Exercises, with answers, on p. III.
+
+CHAPTER VII
+QUADRILATERALS
+
+QUADRILATERAL.—The term quadrilateral may be
+applied to any plane figure bounded by four straight
+lines. The square and rectangle are thus special kinds ©
+of quadrilaterals. Other special forms of quadrilateral
+are the parallelogram, the rhombus, the trapezium,
+and the trapezoid.
+
+PARALLELOGRAM.—A parallelogram is a quadri-
+lateral figure in which both pairs of opposite sides
+are parallel. The square and rectangle are therefore
+quadrilateral figures, or rather parallelograms; in
+
+=== PAGE 19 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.41% (Good) ===
+QUADRILATERALS 31
+
+genéral, a parallelogram is considered to have angles
+which are not right angles. Examples appear at
+ABCD and EFGH in fig. to.
+
+Ruomsus.—A rhombus is a quadrilateral figure
+all the four sides of which are equal, and all the
+angles differing from right angles. EFGH, fig. to,
+is therefore a rhombus.
+
+The straight lines AC, BD, KM, LN, &c., drawn
+
+D C H ae!
+A B E F
+N M R
+PQ BX
+K L oP Q
+Fig. 10
+
+from corner to corner in fig. 10 are called diagonals.
+Note that each diagonal divides the quadrilateral into
+two equal or unequal triangles.
+
+TRAPEZIUM.—A trapezium is a quadrilateral which
+
+has one pair of opposite sides parallel, as KL and NM
+
+in the diagram KLMN, fig. 10.
+
+TRAPEZOID. —A trapezoid is a quadrilateral in
+which no two sides are parallel, as PQRS, fig. 10.
+iV. B.—These two definitions are often reversed.
+
+Referring to fig. 10, it is evident from the construc-
+
+32 TEXTILE MATHEMATICS
+
+tion of the two upper figures, and is proved in
+Luc. I, 34, that:—
+
+1. The opposite sides of a parallelogram or rhombus
+are equal.
+
+2. The opposite angles of a parallelogram or
+rhombus are equal.
+
+3. The diagonals of a parallelogram or rhombus
+bisect one another, i.e. they divide each other into two
+equal parts, and also divide the figure into two tri-
+angles which are equal in every respect.
+
+F D E Cc
+
+UY
+7
+]
+
+B
+
+Fig. 11
+
+It may also be shown that the diagonals of a
+rhombus bisect each other at right angles.
+
+All the rules which are applicable to the solution of
+triangles may also be applied to the solution of quadri-
+laterals, since the latter can be divided into two tri-
+angles. Special rules are, however, often much more
+convenient than the above method.
+
+' Fig. 11 illustrates a parallelogram ABCD on
+a base AB; this line AB is also the base of the
+rectangle ABEF.
+
+It may be proved (Zuc. I, 35) that the area of a
+parallelogram is equal to that of a rectangle on the
+same base and having the same height. If »ABCE
+is cut off‘and placed in a position so as to form
+
+=== PAGE 20 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.8% (Good) ===
+QUADRILATERALS 33
+
+<A ADF (shown shaded in fig. 11), a rectangle ABEF
+is formed. Then,
+
+Area of parallelogram ABCD = area of rectangle
+
+ABEF
+= AB x AF
+= base x perpendicular height.
+If A = area of parallelogram,
+b = base,
+A = perpendicular height,
+then A = df,
+
+from which it may be deduced that,
+
+A
+b= 7
+and h = 4
+
+Example 20.—Find the area of a parallelogram the
+base of which is 4 ft. 3 in. and the perpendicular
+height (the height at right angles to the base) is
+6 ft. 2 in.
+
+Area A bh.
+51 in. x 74 in.
+3774 sq. in.
+== 26-2 sq. ft.
+
+|
+
+Example 21.—Find the height of a rhombus the
+area of which is 18 sq. ft., and the side 4 ft. 6 in.
+
+Area A = 6x A,
+A
+
+Oo
+
+18 sq. ft.
+
+18
+= 4 ft. 6 in. ~ 44 4 ft
+
+whence
+
+34 TEXTILE MATHEMATICS
+TRapPEziIuM. —In fig. 12, KLMN represents a-
+trapezium with the base KL parallel to the opposite
+N M
+
+K T L
+
+Fig. 12
+
+side MN. Join LN, and draw NT perpendicular to
+
+A A
+KL; then NTK and NTL are right angles. Now,
+
+Area of trapezium KLMN = area of AKLN +
+area of ALMN
+KLxNT .MNxNT
+
+= TT +
+2 2
+
+. NT .
+Taking the common factor > outside, we have
+
+A
+
+ll
+
+NT (KL + MN)
+= NT (KL + MN).
+2
+
+But KL and MN are the two parallel sides of the
+trapezium, so that
+KL + MN
+
+5 = half the sum of the parallel sides,
+
+and NT is the perpendicular distance between them,
+so that
+Area of trapezium = 4 sum of parallel sides x the
+perpendicular distance between them.
+
+=== PAGE 21 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.57% (Good) ===
+QUADRILATERALS 35
+
+If x and y are the parallel sides, and d is the per-
+pendicular distance between x and y, then, since
+
+A = the area of the trapezium,
+
+x +
+from which it may be deduced that
+a-%5n
+ety
+
+Example 22.—A factory or mill site is in the form
+of a trapezium; the two parallel sides measure 6 chains
+and 8 chains respectively, and the perpendicular dis-
+tance between them is 5 chains. Find the cost of the
+site at the rate of £750 per acre.
+
+Note: 22 yd. = 1 chain.
+
+22? or 484 sq. yd. iy ac.
+Area of site = area of trapezium
+gtr”
+2
+
+ou
+
+ll
+
+5 C+)
+
+5X7
+
+35 sq. chains
+3°5 ac.
+
+4750 X 3°5 ac.
+42625.
+
+IRREGULAR QUADRILATERALS.— The area of an
+irregular quadrilateral or trapezoid, such as PORS
+in fig. 10, is found by drawing a diagonal, and cal-
+culating the areas of the two triangles thus formed;
+any measurements which enable the areas of the two
+triangles to be found will also be necessary to calcu-
+
+Price of site
+
+fod di ted
+
+late the area of the quadrilateral. The most con-
+
+venient way involves only three measurements, and
+
+36 TEXTILE MATHEMATICS
+
+may be termed the off-set method; it is explained
+below.
+
+Lxample 23.—Find the rent, at £5 per acre, of a
+quadrilateral plot of ground of which one diagonal
+measures 15 chains, and the off-sets from it to the
+other two vertices are 8 chains and 12 chains respec-
+tively.
+
+Referring to fig 13, ABCD is a quadrilateral repre-
+senting the plot; the diagonal AC is 15 chains; FD
+
+D
+Cc
+
+B
+
+Fig. 13
+
+and EB are the two off-sets of 8 and 12 ehains, both
+being perpendicular to the diagonal AC.
+
+Let AC = @;
+FD = a;
+EB = &@.
+
+Area of quadrilateral ABCD = area of «ACD
++ area of AABC.
+A (} AC x FD) + ($ AC x EB)
+
+(Fe) + (Ex)
+(a + 8)
+
+diagonal x the sum of the off-sets.
+
+tt |
+
+a
+2
+L
+2
+
+=== PAGE 22 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.68% (Good) ===
+POLYGONS 37
+With the values given in Example 23, we have:
+A= 3 (8 + 12)
+
+I
+15 x 20
+2
+
+{i
+
+150 sq. chains
+15 ac.
+
+15x £5 = 475:
+
+Exercises, with answers, on p. 113.
+
+to
+
+Rent
+
+ll
+
+CHAPTER VIII
+POLYGONS
+
+PoLyGon.—A polygon is a plane figure bounded by
+more than 4 straight lines. A regular polygon is one
+in which all the sides are equal and all the angles
+equal.
+
+A polygon with 5 sides is called a Pentagon.
+6
+
+3) 93 33 oY Hexagon.
+9%) 9 7 99 9 Heptagon.
+” ” 8 ” », an Octagon.
+” ” 9 55 », a Nonagon.
+” ” 10 ” ” Decagon.
+
+ABCDEFGH in fig. 14 is a regular octagon, since
+all its 8 sides are equal and all its angles are equal.
+If the angles are bisected, the bisectors (shown in thin
+lines from the centre of the circle to the outer circle)
+will all meet at one point, the centre, as stated.
+With a radius equal to half the diameter, i.e. half of
+AE, and rotating about the common central point, a
+circle may be drawn which will touch all the points
+
+38 TEXTILE MATHEMATICS
+
+ABCDEFGH,;; this outer circle is called the circuni-
+scribed circle.
+
+The dotted lines which bisect the angles of the 8
+isosceles triangles also bisect the 8 sides of the octagon.
+If a circle is drawn with a radius equal to the distance
+from the common central to point the middle of any
+of the sides of the octagon, this circle will pass through,
+
+ff
+
+or touch, all the points K, L, M, &c. Such an inner
+circle is called the inscribed circle.
+
+Since the octagon is divided up into 8 equal isosceles
+triangles, the area of the octagon may be found by
+calculating one of the triangles and multiplying the
+result by 8. The general case may be stated as
+follows. Let the polygon have z sides, then: Area
+of polygon = the area of z equal triangles.
+
+Fig. 14
+
+A=nx ah (where @ = altitude, and 6 = base)
+
+‘¢ x 6) a.
+
+But since (x x 6) = the number of sides multiplied
+
+=== PAGE 23 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.35% (Good) ===
+POLYGONS 39
+
+by the length of each, the result is the perimeter of
+the polygon. Hence
+
+¢ x 6) = 4 the perimeter,
+
+so that the rule deduced may be stated as follows:—
+To find the area A of a regular polygon of 2 sides,
+multiply half the perimeter by the perpendicular drawn
+from the centre of a side to the centre of the circum-
+scribed and inscribed circles.
+
+Example 24.—Find the cost of a hexagonal sheet of
+metal, 16 in. side, at the rate of 4s. per square foot;
+the perpendicular which bisects the side and passes to
+the centre is 13% in.
+
+Area = mae,
+7.
+A = 6 x 138 x16 sq. in.
+_ 6 X 13°875 x 16 sq. ft.
+2X 144
+= 4°625 sq. ft.
+Cost = 4-625 sq. ft. x 4s. per square foot
+= 18s. 6d.
+
+It is not always convenient in practice to measure
+the perpendicular; difficulty may be experienced in
+finding the exact centre of the circumscribed and in-
+scribed circles. Rules can be deduced, however,
+which are independent of the perpendicular, but these
+involve trigonometrical ratios of the angles of the
+triangle; the discussion of these ratios is outside the
+scope of the present chapter.
+
+When the areas of irregular polygons are required,
+it is always possible to divide such figures into a
+number of triangles, rectangles, trapeziums, or the
+
+40 TEXTILE MATHEMATICS
+
+like, or into a number of each kind. Such a case is
+demonstrated in the next example.
+Example 25.—A plan of a dining-room is repro-
+
+ne ba
+reel
+
+2-0
+
+y--— -—--
+
+— eo oe cee oe coe
+
+duced in fig. 15. Part of the floor is covered with a
+carpet RSTV, 4 yd. by 4} yd., the remainder being
+covered with linoleum. Find the whole area of the
+room, that of the carpet, and that covered by
+linoleum.
+
+=== PAGE 24 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.65% (Good) ===
+CIRCLE 41
+
+Area of floor = 2 unequal rectangles ABCL and
+NPFG,
+
++ 2 equal triangles KMH and DQE,
+
++2 equal trapeziums MNGH and
+
+A, = (16 ft. x 15 ft. 6 in.) + (4 ft. x 3 ft. 6 in.)
+
+> (Le x aft. 6in. 42 (sie Gin, alk. oi,
+
++
+
+x arin.)
+
+ll
+
+(16 x 153) + (4 X 33) + 2G X 24) + 2(3 x 14)
+(248 + 14 + 24 + 10}) sq. ft.
+275 sq. ft.
+Area of carpet = 13 ft. Oin. x 12 ft.
+A, = (134 x 12) sq. ft.
+= 162 sq. ft. of carpet.
+
+Nol
+
+Area of linoleum = 275 sq. ft. — 162 sq. ft.
+“. A; = 113 sq. ft.
+
+Notr.—The subscript letters f, 4, and c in Ay A,
+and A, must not be confused with such expressions as
+A’, A’,and A*. In the former cases, the small letters
+are distinguishing signs; in the latter cases, the small
+letters are indices. Indices are fully explained in
+Chap. XX.
+
+Exercises, with answers, on p. 113.
+
+CHAPTER IX
+CIRCLE
+
+CircLe.—A circle is a plane figure enclosed by a
+curved line called the circumference; all points on
+this circumference are equidistant from the centre,
+and this distance is equal to a radius. ABD, fig. 16,
+
+42 TEXTILE MATHEMATICS
+
+shows three points on the circumference of a circle,
+and C indicates the central point. It will thus be
+seen that the lines CA, CB, and CD are three radii
+of this circle. Moreover, two of these radii, CA and
+CD, are in one straight line; the two radii, so dis-
+posed, form a diameter of the circle; hence, AD is
+a diameter, and all other straight lines which touch
+two points on the circumference and pass through the
+
+Fig. 16
+
+centre C are diameters. Circles are often measured
+in terms of their radii, but in practice it is perhaps
+more common to measure them in terms of their
+diameters.
+It is found that the ratio between the circumference
+and the diameter of a circle is constant. Thus,
+Circumference _ . ly 23 or 22
+Diameter — 2Pproximately 3+ or **.
+The exact value of the ratio between the circumference
+and the diameter cannot be expressed in figures,
+although it may, of course, be written with any re-
+quired degree of accuracy. The above value, 3}, is
+roughly correct; the value 3:14 is more correct, and
+is often used; 3-142 is correct to three places of
+
+=== PAGE 25 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 83.31% (Good) ===
+CIRCLE 43
+
+decimals; 3-1416 is also often used, and is correct
+
+to four places of decimals; still more correct values
+
+are: 3°14159, 3°141593, and 3-1415926. This ratio
+
+in mathematics is generally expressed by the Greek
+
+letter + (pronounced £2); hence, one may write
+Circumference of circle
+
+Diameter of circle ~?
+
+where 7 = 3, 3-14, 3-1416, &c., according to the
+degree of accuracy required.
+
+Let ¢ = the circumference of a circle;
+r = the radius;
+
+ad = the diameter;
+a3 = the above-mentioned ratio.
+c
+Then, Te eee ee (1)
+Co) a A (2)
+
+Dividing each side of the latter equation by 7, we
+have
+
+c , wd
+T 3?
+c
+whence @ = Societies eeeenees (3)
+
+By definition, a diameter equals 2 radii, hence,
+| ee (4)
+It is occasionally convenient to use the radius
+
+instead of the diameter, so, substituting 27 for d@ in
+equations (1), (2), and (3), it is found that:
+
+c
+
+I. yen Svc nacenccnaccereeeer ene ceeneessesesecsesssecees (5)
+
+2. ¢ = war, usually stated 277.......... cee (6)
+
+3. ar = S,orr = & beet ee ee ee ease eens Geeeeeaeees (7)
+T 27
+
+(D 64) 4
+
+44 TEXTILE MATHEMATICS
+
+Example 26.—Find the circumference of the take-
+up roller of a loom if the effective diameter of the
+roller is 54 in. (Use 7 = 3°14.)
+
+c= ra
+= 3:14 X 54 = 17°27 in.
+
+Example 27.—Two shafts are connected by means
+
+of two pulleys and a belt. See fig. 17. Find the mini-
+mum length of belt required.
+
+Length = 2(4 pulley circumference)
+
++ 2(distance between centres)
+pulley circumference + (2 x 14 ft. 8 in.)
+wa + 29 ft. 4 in.
+
+(3°14 X 4) + 29 ft. 4 in.
+12°56 ft. + 29-33 ft.
+= 41-89 ft. == 41 ft. 104 in.
+
+lI
+
+In this example and the next no allowance has been
+made for the thickness of the belt.
+
+Example 28.—A double-beater scutcher is driven
+by means of a 1o-in.-diameter pulley running at
+1200 revolutions per minute. Find the speed of the
+belt in feet per minute.
+
+=== PAGE 26 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.73% (Good) ===
+CIRCLE 45
+
+In 1 revolution of the pulley the belt passes through
+a distance equal to the circumference of the pulley.
+
+aa
+
+3°14 X 10 in.
+
+= 3:14 X 105
+12
+
+Circumference of pulley
+
+tl
+
+In 1 min. the pulley makes 1200 revolutions;
+
+.. speed of belt = aa X 1200
+
+3140 ft. per minute.
+
+Example 29.—The cylinder of a carding-engine is
+50-in. diameter over the wire, and runs at 165 revo-
+lutions per minute. Find the surface speed of the
+pins in feet per minute.
+
+Surface speed = circumference of roller in feet
+x revolutions per minute.
+
+S = wd x r.p.m. ;
+[(3-14 x 50) X 165] in. per minute
+Art X90 & 165 ft. per minute
+2158-75 ft. per minute.
+
+Example 30.—It is desired to check the diameter
+of a fly-wheel by measuring its circumference. A
+steel tape is passed round the wheel and indicates
+37 ft. 84 in. If the diameter is nominally 12 ft.,
+what is the error?
+
+a=
+
+T
+37 ft. 8hin. _ 452°5 in
+3°1416 3°1416 *
+
+144-035 in. = 12 ft. 0-035 in.
+
+ll
+
+46 TEXTILE MATHEMATICS
+
+The fly-wheel is therefore 0-035 in. (fully 3) too
+large in diameter.
+
+Example 3r.—An emery-wheel, 1o-in. diameter,
+is to have a grinding speed of 5000 ft. per minute.
+How many r.p.m. should it make?
+
+Surface speed = wd x r.p.m.,
+or S = 7rd x r.p.m.;
+aa
+5000
+3°14 X Io in,
+
+5000 X 12
+
+~ 3+14 X Ioin.
+
+rpm. =
+
+== 1910-8 r.p.m.
+
+AREA OF A CIRCLE.—Referring to fig. 14, where
+a regular octagon (8-sided polygon) is shown, let it
+be assumed that the number of sides within the cir-
+cumscribed circle be increased to 16; then it is clear
+that the length of each side would become much
+shorter than those shown, and that the lines would
+appear nearer to the circumscribed circle; as the
+number of sides is further increased, they approach
+nearer and nearer to the outer circle, while if the
+number of sides is increased to a sufficiently great
+degree, it will become impossible to distinguish
+between the polygon and the circumscribed circle.
+A circle may thus be regarded as a polygon with an
+infinitely large number of sides, and hence the rule
+for finding the area of a regular polygon may also be
+applied to the circle.
+
+Area of circle = area of polygon,
+A = } perimeter x perpendicular
+= 4 circumference x radius
+= $(2mr) xr
+= 7,
+
+=== PAGE 27 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 85.17% (Good) ===
+CIRCLE 47
+
+Again, since a diameter is twice the radius, r = >
+
+.. Area of circle = 77
+
+= Ty;
+
+or, as it is commonly expressed, roa = +7854a?.
+
+The area of a circle may therefore be expressed by
+
+the formula
+A = +7854a?.
+
+Dividing each side of the equation by -7854, we
+have
+
+A
+= qd,
++7854 _ —
+hence @ = VA_. JA.
+/ +7854 +7854
+
+The equation may also be expressed in terms of the
+radius. Thus,
+
+Area A = rf’,
+
+whence #? =
+
+48 TEXTILE MATHEMATICS
+
+Example 32.—Find the area of the 10-in.-diameter
+piston of a gas-engine.
+Tq?
+4
+*78540"
+-7854 X 10 X 10 sq. in.
+78-54 Sq. in.
+
+Example 33.—The total pressure on the face of the
+piston of a steam-engine at a certain point of its
+
+stroke is 16,000 Ib. If the piston is 20-in. diameter,
+find the pressure per square inch.
+
+Area A
+
+fou a
+
+Area of face of piston
+
+or A = 7q@?
+4 .
+= +7854 X 20 X 20 Sq. in.
+= 314-16 sq. in.
+
+Total pressure in pounds
+
+Area in square inches *
+16000 _ 50°93 Ib. per
+314°16 square inch.
+
+Pressure per sq. in.
+
+Example 34.—The plunger of a pump used in size
+or starch mixing has a lifting area of 12-57 sq. in.
+What is its diameter?
+
+a =f A_
+*7854
+= 4/1252
++7854 -
+
+= »/16-004 = 4 in.
+
+Certain problems may be solved by finding the
+difference between the areas of two circles. In this
+connection special methods are employed which often
+save time and trouble.
+
+=== PAGE 28 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 84.58% (Good) ===
+CIRCLE 49
+
+Notice first that
+
+16 = 4%, since 4 X 4 = 16,.
+and g = 3%, since 3 X 3 = 9.
+Now, (16 — 9) = 7:
+“. (4 — 3?) = 7:
+Also, (4 + 3) (4 -3)=7)
+since 7 X 1 = 7.
+Again, 144 = 12%, since 12 X 12 = I44,
+and 81 = 92, sinceg x9 = 81.
+144 — 81 = 63.
+“. 122 — g? = 63.
+Now, (12 + 9) (12 — 9) = 63,
+21xX3 = 63.
+
+The above is true in every case, and the process
+may be stated generally as under :-—
+
+The difference of the squares of any two quantities
+is equal to the product of the sum and the difference
+of the two quantities. Let the two quantities be re-
+presented symbolically by the letters A and B; then
+
+A? — B? = (A + B)(A — B).
+If x and y are the quantities, then
+xa P= (w+ y)(X I);
+
+(x +.) and (x — y) are said to be the factors of the
+expression x? — y’.
+
+To prove that the two factors are as stated, we
+might multiply them together, and the result should
+be x? — y, The operation of multiplication appears
+below, and the description follows immediately:
+
+x+y
+ca ae
+x? + xy
+
+~ xy -—y
+a oe yy
+
+50 TEXTILE MATHEMATICS
+
+Place the two expressions x+y and x —y as
+shown. Multiply x+y by x, then multiply « +
+by —y, and add the two results. The mental pro-
+cess is somewhat as follows: x times x = x X x or
+x*?; put down x? under the x. x times y = x x yor
+
+Fig. 18
+
+xy; put down xy under the y. Now, multiply by
+—y; —y times x = —yx or —xy; put down —xy
+under the + xy already found. —ytimesy = —¥4’;
+put down — y* a little to the right. (Note: when the
+signs are the same, both + or both —, the product
+is + or positive; and when the signs are different,
+one — and one +, the product is — or negative.)
+
+=== PAGE 29 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.15% (Good) ===
+CIRCLE 51
+
+Now add together all the similar terms: there is only
+one x*; put down x. Add +xy to —xy; there is
+one of each, so the result is o or zero; leave the place
+blank as indicated. Finally, there is only one 3”, and
+it is negative, i.e. —y?; write down —y*% The result
+is thus x? ~— y*,
+
+The proof may also be shown graphically, as in
+fig. 18. ACEG is any square, and ABKH is a
+smaller square. The difference between the two is
+represented by a small shaded square KDEF, and
+two equal rectangles BCDK and HKFG.
+
+Let x = AC, the side of the large square,
+
+and y = AB, the side of the small square.
+Then BC = x —-¥y,
+andGH = x -y.
+
+Suppose the upper rectangle HKFG be cut off and
+placed endways on the top of the shaded small square;
+- it would appear as indicated by the stippled rect-
+angle ELMF, so that
+
+Area of difference of squares = rectangle BCLM.
+
+But side BC = (x — »),
+and side CL = («+»).
+WG? — ) = (% +9) (% — 9).
+
+This important deduction may be applied to finding
+the area of a circular ring of any description. Thus,
+
+Let d = the inside diameter of a plane cir-
+cular ring,
+and D = the outside diameter of same plane
+, circular ring.
+
+52 TEXTILE MATHEMATICS
+
+area of outer circle — area of inner
+circle
+
++7854 D? — -7854a?
+
++7854 (D? — d*)
+
+-7854 (D + d)(D — @).
+
+The two circles need not necessarily have the same
+centre, i.e. they need not be concentric.
+
+Example 35.—A vertical boiling-kier 6 ft. 6 in.
+diameter is provided with a man-hole 3 ft. diameter.
+Find the weight of the top plate of the kier if it is
+made from metal weighing 18 lb. per square foot.
+
+Area of ring
+
+I
+
+Il
+
+od
+
+Area of plate = area of upper surface — area of
+man-hole
+
+= area of 6 ft. 6 in.-diameter circle
+— area of 3 ft.-diameter circle
+-7854 (D + d)(D — @)
+-7854 (6 ft. 6 in. + 3 ft.) (6 ft.
+6 in. — 3 ft.)
+= +7854 x gf ft. x 3h ft.
++7854 X 33°25 sq. ft.
+= 26-115 sq. ft.
+Weight of plate = 18 Ib. per sq. ft. x 26-115 sq. ft.
+= 470 Ib.
+
+I
+
+tl
+
+li
+
+VARIATION OF AREA OF CiIRCLES.—The area of
+acircle = -7854@". In this, -7854 is constant, there-
+fore the area A varies directly as the square of the
+diameter, i.e. as d?. d@ thus varies as the JA.
+
+If the diameter is doubled, the area is increased
+fourfold. The diameter of a circle, for example, is
+3 in.; the area = -7854 x 3? = 7-07 sq. ins. The
+area of a 6-in.-diameter circle is -7854 x 6? = 28-28
+sq. in. The area of the large circle is, as stated,
+
+=== PAGE 30 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 82.41% (Good) ===
+CIRCLE 53
+
+4 times the area of the small circle, although their
+diameters are but 2 to 1. This fact can be deduced
+from the statement given above that the area of a
+circle varies as the square of the diameter, just as the
+areas of squares vary as the squares of their sides.
+Consider, for example, the diagrams in fig. 19; in
+each case there is a circle enclosed in a square,
+the side of which is equal to the diameter of the
+circle.
+
+Upper diagram square1 x1 =1 circle 1? x +7854.
+
+Middle _,, 9» 2X25 2? 4, 2? x 27854,
+Lower __,, » 3X3 = 3? 55 3? +7854.
+Square _ 2 2? 3?
+
+Circle ~ 17x +7854 ° 2? x 7854 "3x +7854.
+
+Multiplying each term by -7854, 7 \
+we get C )
++7854 square , 17, 2? | 3?
+
+circle “p27 22° 38°
+
+If, therefore, the diameters of the
+three diagrams in fig. 19 are in the
+proportion of 1: 2:3, the corre-
+sponding areas will be in the pro-
+portion of 1:4:9, or 17: 22: 33,
+
+Again,
+ifarea = 1, the diameter = 4/1,
+
+9 = 2, 55 ” = J/ 2
+” = 3 » ” = /3:
+
+and so on for all numbers.
+
+Fig. 19
+
+f 2-in. diameter; assuming
+
+.
+
+-pipe o
+
+Example 36.—The main pipe leading from a starch-mixing apparatus has toserve &
+
+four slasher sizing-machines, each with a supply
+
+that each machine demands a regular supply of starch, what should be the diameters
+
+of the various sections of the main pipe?
+
+TEXTILE MATHEMATICS
+
+J/1.
+
+lameter
+
+area of machine supply-pipe E, fig. 20, whence the d
+
+Let 1
+
+2
+4.
+6.
+8.
+
+= J
+
+A must have area 2, hence diameter
+
+B supplies 4 pipes E (for 2 machines).
+
+B must have area 4, hence diameter =
+
+C supplies 6 pipes E (for 3 machines).
+
+C must have area 6, hence diameter =
+
+D supplies 8 pipes E (for all 4 machines).
+D must have area 8, hence diameter =
+
+’
+yy
+a>
+,
+>
+”
+’
+
+Section A of main pipe supplies 2 pipes E (1 machine).
+
+E
+
+oo fe
+
+Areas are thus in proportion, 1
+and diameters in proportion,
+
+or
+
+the diameters are 2
+
+"45 X 2: 2°83 x 2
+
+I*g4tg4X22:2X 2:
+
+.
+.
+
+.
+
+= 21n.,
+
+Ife
+
+2°828
+2% in.
+
+58 in.
+
+> 5in. 3
+
+4 in.
+
+.
+.
+
+2 in.
+
+Correct values to nearest } in. =
+
+=== PAGE 31 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.21% (Good) ===
+CIRCLE 55
+
+Example 37.—The approximate diameter of a jute
+yarn, expressed as a fraction of an inch, is obtained
+
+by the formula: d = ve where ¢ is the count in
+pounds per spindle of 14,400 yd. Find the diameter
+of a 16-lb. yarn, and compare it with the diameter
+
+of a g-Ib. yarn.
+
+16-lb. yarn: @ = ve = V16 = + = “in.
+120 120 120 ° 30
+
+g-lb. yarn: d = Ve _ v9 = 3 = Lin.
+120 120 120 40
+
+Fig. 20
+
+Notice that the count of a yarn depends on its area,
+which, for comparative purposes, and as already
+demonstrated, may be taken asacircle. The area of
+a circle varies as the square of the diameter, or, in
+other words, the diameter varies as the square root
+of the area. In the case of jute yarn, since the area
+corresponds to the count, the diameters vary as the
+square roots of the counts. Thus, if 16-lb. yarn has
+a diameter of 344 in., the diameter of 9-lb. yarn
+will be
+
+I v/9 Ib. I 3 I.
+xX >See = x - = in.
+30 Vi61b, 30 4 «40
+
+56 TEXTILE MATHEMATICS
+
+It should be particularly noticed that the above
+refers to jute; the diameters of cotton, woollen, spun
+silk, worsted, and linen yarns vary inversely as the
+square root of the count.
+
+Exercises, with answers, on p. 114.
+
+CHAPTER X
+ARCS, CHORDS, SECTORS, AND SEGMENTS
+
+Arcs.—An arc of a circle is the name given to any
+part of its circumference. Thus, in fig. 21, a circle is
+
+Fig. ar
+
+illustrated with its centre at C. The heavy part in the
+circumference between A and B is an arc; similarly,
+DE is an arc, but a smaller one than AB; again, the
+two remaining parts of the circle in lighter lines are
+also arcs; hence, a circle may contain any number of
+arcs according to the size of the latter. If CA and
+CB are joined, the angle ACB is formed at the centre
+of the complete circle, and is termed the central angle.
+It is obvious that if this angle ACB is doubled, the
+length of the arc will also be doubled. The lengths
+of arcs of any particular circle are thus proportional
+to the central angle.
+
+=== PAGE 32 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.27% (Good) ===
+ARCS, CHORDS, SECTORS, SEGMENTS = 57
+
+Suppose the radius CA rotates round the point C
+in the direction shown by the arrow, i.e. counter-
+clockwise.. By the time it again reaches its present
+position it will have passed through an angle of
+360°, or 4 right angles. The angular division known
+as a degree may be further divided into minutes and
+seconds in order to make more accurate measurements
+possible. Thus,
+
+60” or 60 seconds = 1 minute.
+
+60’ ,, 60 minutes = 1 degree.
+
+360° ,, 360 degrees = 1 complete circle = 4 right
+angles.
+
+If the angle ACB, fig. 21, measures 72°, then the
+arc AB will be 34%, of the complete circumference;
+and if the circumference is 5 in., the arc will be 343, of
+5 in. = 1 in. long.
+
+Let a = length of arc;
+= circumference of circle;
+
+c
+and D = the number of degrees.
+Thena =
+
+It is most convenient, as already indicated, to
+measure circles by their diameters; since the. cir-
+cumference = wd, the value 7d may be substituted
+for c in the above expression, giving
+awaD
+360 —
+
+— 321416 aD
+360
+= -00872d D.
+
+a=
+
+58 TEXTILE MATHEMATICS
+
+In the expression given there are thus three factors
+which may vary; these are a, d, and D; if any two
+are known, the third may readily be found by a suit-
+able transposition of the formula. Thus,
+
+&@ = 2008728 Do... cece (1)
+= — 2.
+= 255 8yaD 0 deus eeeeneee (2)
+_ a
+~ +00872d tee ene eee eee escent eeeenees (3)
+
+Example 35.—The diameter of a circle is 42 in.,
+find the length of the arc which subtends an angle
+of 60° at the centre.
+
+@ = -00872aD
+*00872 X 42 Xx 60
+21-9744 in.
+
+ou
+
+Example 39.—The length of an arc of a circle
+42 in. diameter is 21-9744 in., what angle does it
+subtend at the centre?
+
+a
+D= 00872d
+
+Il
+
+60 degrees.
+
+Cuorps.—If any two points on the circumference
+of a circle are joined by a straight line, this straight
+line is termed a chord. Thus, AB in fig. 22 is a
+chord of the circle ADBE. The centre of the circle
+is at C, and the radius CD bisects the chord AB, the
+two lines being perpendicular to each other. AB is
+also the chord of the arc ADB, as well as the chord
+of the arc AEB.
+
+=== PAGE 33 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.3% (Good) ===
+ARCS, CHORDS, SECTORS, SEGMENTS _ 59;
+
+Since the radius CD is drawn at right angles to the
+chord AB, the point F is the centre of the chord, and
+the point D is the centre of the arc ADB. If CA and
+CB are joined, right-angled triangles CFA and CFB
+are formed. The distance FD, on the radius CD, is
+called the height of the arc ADB.
+
+It has already been shown that in a right-angled
+triangle the square on the hypotenuse is equal to the
+
+D
+
+Se eV = |
+
+E
+Fig. a2
+
+sum of the squares on the other two sides. This fact
+may be used to solve many questions regarding
+chords. Thus, in the triangle AFC,
+fi = 24+ a,
+J being the radius of the circle, ¢ being half the chord,
+and a being the radius minus the height of the arc.
+Now, iff? = c+ a, .
+f= J+ a
+Similarly, by transposition, we have
+c= ft—-e@ore = J/ft— a,
+and a = f?—cC ora = Jf? — ©.
+Note that there are three variables involved, and if
+
+any two are given, the third may be found.
+(D 64) 5
+
+60 TEXTILE MATHEMATICS
+
+It is also possible to deduce the following rule,
+which should be specially used to find the diameter
+only when the chord and the height of the arc are
+given:
+
+q@aicth
+h
+
+The expressions for 4 in terms of d and c, and force
+
+in terms of # and d are rather unwieldy and seldom
+
+Fig. 23
+
+used. If, however, the student desires practice, he
+can find them from the following data, which illus-
+trates a method of finding d:
+
+hid@—h) = e,
+hd —h? = ce,
+Ad = C+ h’.
+2 2
+.da=* 4 as already stated.
+
+Example go.—In a 20-in. circle, fig. 23, there is a
+chord drawn 4 in. from the centre; find the length of
+the chord.
+
+=== PAGE 34 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 85.31% (Good) ===
+ARCS, CHORDS, SECTORS, SEGMENTS 61
+
+The solution of this example appears in two ways:
+
+P=Hr@+e, c = Ad —h)
+c= ft — a’, = (10—4)(2 x 10 ~ 6)
+c = Jf? = a, =6x 14
+2¢ = chord = 84,
+= 2/f?— a co = /84.
+= 2/ie?— 4 w.2¢ = 2784
+= 2/100 — 16 = 2 X 9°165
+= 2/84 = 18-33 in.
+= 2 X 9-165
+= 18-33 in.
+
+Example gz.—The chord of an arc is 40 ft., and its
+length 13 ft. Find the diameter of the circle. —
+
+e + hr
+h
+(49)? + 13°
+
+d=
+
+SecTors.—A sector of a circle is that part which is
+
+bounded by an arc and 2 radii drawn from its ends
+to the centre, as shown in fig. 24, where ACB is
+a sector of the circle AEB.
+
+The angle ACB is termed the sector angle, and in
+any circle the area of a sector is proportional to the
+sector angle. If the angle is 360°, the sector becomes
+
+a circle, and its area = ra or we. If the sector
+
+angle be D degrees, then
+
+62 TEXTILE MATHEMATICS
+
+_ D tp 5 Pay
+Area A of sector = 360 x 42 or 3607”
+= 178541 q2 or -00872D?r*.
+360
+A = -.00218Da?.
+
+a,
+
+E
+Fig. 24
+
+Example 42.—In a 20-in.-diameter circle, find the
+area of a sector the arc of which subtends an angle of
+80° at the centre.
+
+Area A of sector = -00218Dd?
+-00218 x 80 x 20°
++00218 xX 80 X 20 X 20.
+69:76 sq. in.
+
+A
+
+It is not always convenient to measure the sector
+angle; when this is the case, the arc may be measured
+instead. The formula then becomes:
+
+arc .
+Area A of sector = “x radius.
+
+Example 43.—Find the area of a sector of a 20-in.-
+diameter circle, the arc of which is 40 in. in length.
+
+Area A of sector = } arc x radius
+fe)
+= 4° x to,
+2
+A = 20 X 10 = 200 S8q. in,
+
+=== PAGE 35 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 88.48% (Good) ===
+ARCS, CHORDS, SECTORS, SEGMENTS 63
+
+This rule is based on the law for the area of a circle.
+If a sector angle be made near enough to 360°, the
+sector approaches more and more closely. to a com-
+plete circle. When the sector angle reaches 360°, the
+figure is a circle. Now,
+
+Area A of circle = 77
+= 7mxr
+4 circumference x radius. -
+
+i
+
+In the case of a sector less than a circle, the
+circumference in the
+above is replaced by
+the value of the arc.
+.. Area A of sector =
+
+$ arc X radius.
+
+SEGMENTS.—A_ seg-
+ment of a circle is that
+part bounded byachord
+and its arc.
+
+Thus, in fig. 25,
+ABDE is a circle with
+centre C. ABD is an |
+arc with AD the cor- — Fig. 25
+responding chord. The
+shaded portion is a segment of the circle, while the
+unshaded portion is another segment.
+
+If the radius CFB cuts AD at right angles, the
+point F is the centre of the chord AD, and the point
+B is the centre of the arc ABD.
+
+Note that ABDCA is a sector of the circle, and
+that AFDC is an isosceles triangle of which the
+two sides CA and CD are radii of the circle, and the
+third side is the chord AD of the arc ABD.
+
+Area A of segment ABD = area of sector ABDC
+
+— area of triangle ACD.
+
+64. TEXTILE MATHEMATICS
+
+The area of the sector is found by the rules just
+discussed, viz. half the product of the arc and the
+radius, or -00218Dd@*. The area of the triangle may
+be found by any of the methods indicated in Chapter
+VI, or by any of the trigonometrical methods which
+are explained in a later chapter.
+
+Example gg.—Find the area of the segment, the
+chord of which is 20 ins. long, the height 5 in., and
+the arc 26 in. long.
+
+Referring to Example 41, we see that
+
+d=u£ 4 # (where c = 3} chord)
+5
+_ soo 5. = ” = 25 in. diameter.
+
+If d@ = 25in.,r = 12h in.
+.. Area A of sector 4 arc X radius
+$ xX 26 x 12}
+162-5 sq. in.
+4 base x altitude
+4 chord x (radius — height)
+4 X 20 X (124 — 5)
+10 x 74 = 75 sq. in.
+area of sector — area of
+triangle
+162°5 — 75
+87+5 sq. in.
+
+lott a tt
+
+Area of triangle
+
+tou wt tl
+
+Area of segment
+
+Uti
+
+Exercises, with answers, on p. 116.
+
+=== PAGE 36 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 93.52% (Good) ===
+GEAR WHEELS 65
+
+CHAPTER XI
+GEAR WHEELS.
+
+GEAR WHEELS.—It may be an advantage at this
+stage to refer briefly to the relations between the cir-
+cumferences and diameters of toothed wheels, so
+extensively used in textile machinery. Fig. 26 is a
+drawing of a small spur pinion containing 18 teeth.
+
+Fig. 26
+
+These teeth are situated at regular intervals on a
+circle known as the ‘‘ pitch circle”, and indicated by
+the outer circle which passes through every tooth.
+The distance between any point on the pitch circle
+of one tooth and the corresponding point on a neigh-
+bouring tooth is called the ‘‘pitch”. Each pitch
+is obviously a certain definite measurement, and all
+’ wheels which are to gear together, or to form the
+same unbroken straight train, must have the same
+pitch. In any machine wheel the pitch is determined
+
+66 TEXTILE MATHEMATICS
+
+by two considerations: (@) the space available, and
+(4) the strength of tooth required. It is not proposed
+to deal with the strength question in this work, but
+merely to discuss the relations between pitch and
+diameter.
+
+The diameter of the pitch circle is called the pitch
+diameter, and the pitch itself may be measured in
+at least three different ways.
+
+1. The number of teeth in the rim may bear a
+certain relation to the pitch diameter of the wheel.
+Thus, in certain trains of gear, each wheel has
+6 teeth in the rim for each inch in the pitch diameter,
+i.e. 6 teeth in 3-1416 in. of the pitch circle. For
+example:
+
+18 teeth
+
+3 in. pitch diameter = 6 teeth per inch of pitch diam.
+
+The number 6 expresses the ratio between the number
+of teeth in the wheel and the pitch diameter in inches.
+This ratio is briefly termed No. 6, and such a wheel
+is described as a spur pinion of 18 teeth, No. 6 pitch.
+This kind of pitch is termed Dzametral Pitch. In
+general:
+
+Let D = diameter of wheel in terms of pitch,
+
+fa = diametral pitch,
+and N = number of teeth in the wheel.
+Then N = Dx gy,
+Dp = N,
+a
+N
+and Pa = Dp
+
+2. Another common method of expressing the pitch
+is to state the actual distance in inches, or in a fraction
+of an inch, between corresponding points on. two
+
+=== PAGE 37 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 92.06% (Good) ===
+GEAR WHEELS 67
+
+adjacent teeth, measured along the pitch circle. For
+example, in the 18-tooth pinion illustrated in fig. 26,
+suppose the pitch circle is 18 in. in circumference, the
+distance between each pair of teeth, or the pitch of
+the teeth, will be 1 in. This kind of pitch is called
+Circular Pitch (see the arc AB in fig. 26).
+
+In general:
+
+Let D = the diameter of the pitch circle,
+p. = the circular pitch,
+and N = the number of teeth in the wheel.
+D
+Then N = 7-,
+Bc
+D= N x Pe
+Tv
+and £, = ™.
+
+3. When making complete patterns of gear wheels,
+it is not always easy to mark out the pitch along the
+pitch circle, and successive trials, with the necessary
+adjustments, are made until the correct: division is
+obtained. Note that if any instrument of the divider
+type is used, the measurement marked off will be the
+straight line between the centres of two adjoining teeth.
+This straight-line measurement is really a chord of
+the pitch circle, such as chord CD in fig. 26. This
+kind of pitch is termed the Chordal Pitch.
+
+The chordal pitch is not commonly used to express
+the relation between the pitch and the diameter; the
+calculation involved is rather cumbersome, and further
+discussion would be out of place in an elementary
+study of mathematical principles.
+
+Example 45.—Two gear wheels (fig. 27) which
+mesh directly with one another contain 50 and 25
+teeth respectively. The 25-tooth wheel is keyed toa
+
+68 TEXTILE MATHEMATICS
+
+Fig. 27
+
+loom crank-shaft, and the 50-tooth wheel is keyed to
+the bottom or low shaft (called wyper-shaft or cam-
+shaft). If the pitch is No. 5, find the exact distance
+between the centres of the two shafts.
+Distance D ;
+= 4 diam. of wheel A + 4 diam. of wheel B
+= 1 (diam. of wheel A + diam. of wheel B)
+} (25 teeth 5 pitch + 50 teeth 5 pitch)
+(75 teeth 5 pitch)
+75
+
+lI
+
+x
+
+bo [te
+
+= 7h in. between the centres.
+
+Example 46.—A 72-tooth wheel on a factory main-
+shaft is to have the teeth set at 2-in.-circular pitch.
+Find the pitch diameter, and calculate the mean speed
+of the wheel rim in feet per minute if the shaft makes
+-200. revolutions per minute.
+
+=== PAGE 38 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.59% (Good) ===
+RECTANGULAR SOLIDS 69
+D= N x 2.
+
+T
+72 X 2
+3°14 ; ;
+45°86 in. or 3-82 ft. pitch diameter.
+mean circumference in feet x r.p.m.
+
+2X 2
+72 X? x 200
+12
+
+Mean speed
+
+12 X 200 = 2400 ft. per minute.
+
+Exercises, with answers, on p. 118.
+
+CHAPTER XII
+
+RECTANGULAR SOLIDS,
+RELATIVE DENSITY, AND SPECIFIC GRAVITY
+
+Recrancutar So.ip.—A rectangular solid is a
+body bounded by six rectangular faces, each pair of
+opposite faces being parallel and equal in area. Two
+examples of rectangular solids appear in fig. 28; the
+
+E
+
+Fig. 28
+
+70 TEXTILE MATHEMATICS
+
+small one on the left is a special form, known as a
+cube, each of its six faces being a square.
+
+The rectangular solid on the right has six rectan-
+gular faces, each pair of opposite faces, ABCD and
+EFGH, ABGF and DCHE, ADEF and BCHG, being
+equal and parallel
+rectangles. The
+length, breadth,and
+height of this par-
+ticular solid are
+all different; when
+these three factors
+are alike in meas-
+urement, the rec-
+tangular solid be-
+comes a cube, as
+already defined.
+
+The amount of
+Space occupied by
+a solid is called the
+volume, and vol-
+umes are measured
+in cubic inches,
+cubic feet, or other
+suitable cubic unit.
+In the above speci-
+fied cases there are
+
+°
+
+12X12 xX 12 = 1728 cu. in. in 1 cu. ft.
+3% 3X3 = 27 cu. ft. ini cu. yd.
+
+122 =
+
+Let ABCD, the upper diagram in fig. 29, be a rec-
+tangular solid, the measurements of which are:
+length AB = 6 units, breadth BC = 4 units, and
+height CD = 3 units. The solid may be divided
+into three slices, as indicated, one of the slices, or
+
+=== PAGE 39 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.25% (Good) ===
+RECTANGULAR SOLIDS a1
+
+rather a similar one, appearing in the lower diagram.
+Each of the slices may be divided into four long
+strips, each strip containing 6 units of 1 unit side.
+Suppose the unit to be 1 in., then each little cube is
+1 cu. in. In each slice there will be four strips of
+6 cu. in. = 24 cu. in., and in the three slices of
+the complete solid there will be 3 x 24 = 72 cu. in.
+The volume of the solid in the upper diagram in
+fig. 29 is therefore
+
+6X4X 3 = 72 Cu. in.
+
+In general terms, the volume V of any rectangular
+solid is equal to the product of its length, breadth, and
+height; that is to say,
+
+Ve=alxbxh,
+or V = (bh.
+
+From this general formula, which contains four
+variables, any unknown value of a term may be
+found when the remaining three are known.
+
+Vv lbh
+
+l= Vv
+~ bh
+| Note that df, lh, and 1b
+
+6 -. \ are the areas of the various
+v| faces.
+
+Il
+
+and
+
+lb
+
+Example 47.—A bale of Indian cotton is 48 in.
+long, 20 in. wide, and 18 in. thick; find its volume
+in cubic feet.
+
+V=lxbxh
+(48 x 20 x 18) cu. in.
+_ 48 x 20 x 18
+1728
+
+ro cu. ft.
+
+Il
+
+cu. ft.
+
+ll
+
+72 TEXTILE MATHEMATICS
+
+Example 45.—How many bales of the above cotton
+could be stored in a warehouse 120 ft. long, 80 ft.
+wide, and 4o ft. available height. (No reduction for
+cartways, &c.)
+
+Volume V ix bxh
+(120 x 80 x 40) cu. ft.
+384,000 cu. ft.
+No. of bales = total volume of warehouse
+volume of 1 bale
+_- 384,000 cu. ft.
+~ ro cu. ft.
+
+|
+
+lI
+
+= 38,400 bales.
+
+RELATIVE DENSITY.—It is often required to know
+how the weight of a given volume of one material com-
+pares with the weight of an equal volume of some
+other material. The weight of a substance measured
+in this way, i.e. weight per unit volume, is known as
+the density of the substance.
+
+Example g9.—Find the relative density of a bale of
+Indian cotton, 10 cu. ft. in volume, and weighing
+396 Ib., and a Brazilian bale measuring 49 in. x 20 in.
+x 18 in., and weighing 220 Ib.
+
+Density of Indian bale
+
+_ _396 |b.
+~ to cu. ft.
+
+= 39-6 Ib. per cu. ft.
+
+Density of Brazilian bale
+220 Ib.
+(49 x 20 x 18) cu. in.
+220 Ib.
+49 X 20 x 18 cu. ft.
+1728
+220 Ib.
+10-21 cu. ft.
+= 21+55 Ib. per cubic foot.
+
+=== PAGE 40 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.31% (Good) ===
+RECTANGULAR SOLIDS 73
+Relative Density
+. Indian _ 39-6 _ 1-84
+Brazilian 21°55 1°
+
+In other words, baled Indian cotton is, bulk for
+bulk, 1-84 times heavier than baled Brazilian cotton.
+If Brazilian cotton is taken as the standard of com-
+parison, then
+
+Relative Density
+
+Brazilian - 21-55 I
+
+~ “Tndian 39-6 ~ 1547 = 1-84"
+
+that is to say, baled Brazilian cotton is only «547 times
+as heavy as baled Indian cotton.
+
+Speciric Gravity.—In Example 49, baled Indian.
+
+and baled Brazilian cotton were in turn used as
+standards of comparison, and the relative densities of
+each with respect to the other were found. It is,
+however, much more convenient to have one invari-
+able standard of comparison, and this standard of
+comparison is pure water. The density of water is
+regarded as unity, i.e. its numerical value is taken to
+be 1, and all other densities thus become:
+
+(a) fractions of 1 if the substances are lighter than
+water, bulk for bulk, or,
+
+(6) multiples of 1 if the substances are heavier than
+water, bulk for bulk.
+
+When water is used as the standard of comparison,
+the ratio is given a special name, viz. Specific
+Gravity; that is to say, the number given to the
+material expresses the ratio of the weight of a given
+volume of the substance to the weight of an equal
+volume of water, when the weight of the latter is
+represented by 1. (Water is used as the standard
+
+74 TEXTILE MATHEMATICS
+
+for all solids and liquids, while hydrogen is the
+standard for all gases.)
+
+If it is known, for example, that the specific gravity
+of aluminium is 2-58, then it is understood that
+1 cu. ft. of aluminium weighs 2-58 times as much as
+1 cu. ft. of water.
+
+The following particulars concerning the weight
+and volume of water should be committed to memory,
+as they are very important:
+
+1 cu. ft. of water = 1000 0z. = 62} lb.
+1 gall. of water = 2774 cu. in. = 10 1b.
+1 cu. ft. of water = 6} gall.
+
+The above values are only approximate ones, but
+they are sufficiently accurate for all practical purposes.
+(If very accurate results are required, then 1 cu. ft. of
+water may be taken at 996-46 oz.; 1 gall. at 277-46
+cu. in.; and 4 cu. ft. at 6-228 gall.)
+
+Example 50.—The guide-bars of a packing-press
+measure It ft. 3 in. long by 6 in. wide and 1} in.
+thick. Find their weight if the specific gravity of
+Steel is 7-8.
+
+V=LlxOoxh
+= 11 ft. 3 in. x 6 in. x rh in.
+= 135 * 6X 1-25 ou. fy
+
+1728
+= 0586 cu. ft.
+1 cu. ft. of water = 1000 02.
+-586 x 1000
++586 cu. ft. = 16 oz. per Ib. Ib,
+= 36-6 lb.
+
+Specific gravity of steel is 7-8, therefore
+
+Weight of bar = 7-8 x 36-6 lb.
+= 285-48 Ib.
+
+=== PAGE 41 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.94% (Good) ===
+RECTANGULAR SOLIDS 75
+
+AREA OF SuRFACES.—If a rectangular solid has
+length Z, breadth 4, and height 42, the whole outer sur-
+face of the solid will be
+
+2(Z x h) + 2(2 x b) + 2(h x 3d)
+= 2(¢th + 1b + hb) sq. units.
+
+If a cube has a side s, the area of the outer surface
+will be
+a(s x s) + 2(s X 5) + 2(s x Ss)
+= 6(s x s) = 65? sq. units.
+
+Example 51.— An acid-tank in a_bleachfield
+measures 10 ft. long by 6 ft. wide by 4 ft. deep. Find
+the cost of lining it with sheet lead at 1s. per square
+foot.
+
+Area of tank
+= (1x 6) + 2(2 x h) + 2(h x BD)
+N.B.—There are 4 sides and bottom (no top).
+lb + 2(th + hd)
+(10 x 6) + 2{(10 x 4) + (4 x 6)}
+60 + 2(40 + 24)
+60 + 80 + 48
+188 sq. ft.
+188 sq. ft. x Is. per square foot
+= 188s. or £9, 8s.
+
+The thickness of the wood has been ignored.
+Exercises, with answers, on p. I19.
+
+ll
+
+io td
+
+Cost
+
+(D 64) . 6
+
+76 TEXTILE MATHEMATICS
+
+CHAPTER XIII
+PRISMS AND CYLINDERS
+
+PrismMs.—A prism is a solid bounded by plane faces,
+of which two, called ends, are parallel, equal in area,
+and exactly similar, while the other faces are parallelo-
+grams. Fig. 30 shows two forms of prism; in each
+
+<p
+
+A B
+Fig. 30
+
+the ends are equal in area, parallel to each other, and
+of the same size and shape. The figure marked A is
+called an oblique prism, because the sides are not
+perpendicular to the lower end or base; the other
+figure, marked B, is termed a right prism, because its
+lateral edges are at right angles to the base.
+
+The examples shown are hexagonal prisms, because
+the two ends are hexagons; the base of a prism may,
+however, have any shape, provided that the area of
+the end be bounded by straight lines.
+
+AREA OF SURFACE OF PRISsM.—The area of the
+surface of the prism is the area of the two ends added
+
+=== PAGE 42 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.64% (Good) ===
+PRISMS AND CYLINDERS vi A
+
+to the area of the lateral sides. In the majority of
+cases which occur in practice, the sides are rectangles,
+so that the finding of the area should present little
+difficulty. ;
+
+There is, however, a short method of finding the
+area of the lateral sides. It will be evident that if a
+piece of paper be cut to the size necessary to cover
+exactly the lateral sides of a right prism, and the
+paper then removed and laid flat, that it will form
+a rectangle in which the length equals the perimeter
+of the prism, and the breadth equals the height of the
+prism. Then, :
+
+Area of surface of prism = area of 2 ends +
+(perimeter of base x height of prism).
+
+Fi g. “at
+
+Example 52.—A plain rectangular warehouse door,
+10 ft. high by 12 ft. wide by 3 in. thick, is to be fire-
+proofed by covering it with sheets of tinned steel.
+Find the area of the sheet required, neglecting waste.
+The dimensions are shown in fig. 31.
+
+78 TEXTILE MATHEMATICS
+
+Area of surface
+
+Area of 2 ends + (perimeter x height)
+
+2(12 ft. x gin.) + {(r2 ft. + 3 in. + 12 ft. + 3 in.) x 10 ft.}
+(2 x 12 X 4) + (244 X 10)
+
+(6 + 245) sq. ft.
+
+251 sq. ft.
+
+ll
+
+VOLUME OF A PrisM.—The rectangular solid illus-
+trated in fig. 29, p. 70, is evidently only a special
+form of prism. It was shown that its volume was
+obtained from the formula
+
+V=1xbxh;
+but (2 x 6) = area of base.
+.. V = area of base x height.
+
+The same reasoning applies to any prism. The
+volume of a prism is, therefore,
+
+V = area of base x height.
+
+Example 53.—Find the weight of a hexagonal bar
+of iron 12 ft. long by
+2 in. side, it being
+given that 1 cu. ft. of
+iron weighs 484 Ib.
+
+Note. —A_ regular
+hexagon is made up of
+6 equilateral triangles
+(see fig. 32). The area
+of an equilateral tri-
+angle may be found in
+the usual way if its
+altitude be known, but
+if there is difficulty in finding the altitude, use may be
+made of a special rule, based on the trigonometrical
+ratios of its angles (discussed in Chapter VII, Part II);
+in this case, if the length of side be Z units,
+
+Fig. 32
+
+=== PAGE 43 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.61% (Good) ===
+PRISMS AND CYLINDERS 79
+
+Area of equilateral triangle = es.
+“. Area of hexagon = 6 x 2/3
+4
+2, ’
+. XE ETH = 2.598 2,
+
+so that in the example under discussion we have
+
+Volume V = 2-598 22 x L (where L = 12 ft.)
+2°598 X 2? x 12 ft.
+
+(2-598 x 4 x 144) cu. in.
+
+— 2:598 X 4 x 144
+~ 1728
+0-866 cu. ft.
++866 x 484 Ib.
+419-144 Ib.
+
+lI
+
+cu. ft.
+
+Weightof bar
+
+i tl
+
+CYLINDER.—A cylinder may be roughly described
+as a special form of prism with circu-
+lar ends. A right circular cylinder is
+more correctly defined as the solid
+described by one complete revolution
+of a rectangle, one side of which acts
+as the fulcrum. Thus, in fig. 33,
+ABCD is a rectangle of which the
+side AB is the line about. which the
+rectangle may be assumed to revolve
+in order to sweep out in space a
+volume of the shape known as a right
+cylinder. It is one of the commonest
+shapes adopted in textile machinery,
+and indeed in all mechanical work,
+and its mathematical properties are Fig. 33
+therefore of extreme importance.
+
+The complete surface of the cylinder consists of the
+
+4
+‘
+'
+wn bee nnn eee ee eee
+'
+
+Bi---JC
+
+80 TEXTILE MATHEMATICS
+
+curved surface swept out by the side CD, fig 33, and
+of the two circular surfaces or ends swept out by the
+sides BC and AD.
+
+The dimensions of a cylinder are generally expressed
+by stating the diameter and the length or height, and
+practical mathematical laws should therefore be stated
+in terms of these dimensions.
+
+SURFACE OF A CYLINDER.—The area of the curved
+surface of a cylinder is that traced out by a line, equal
+to the height or length, moving through a distance
+equal to the circumference of the end, so that
+
+Area of curved surface = circumference of base
+x height or length
+=7a@ xi,
+or surface S = wa.
+
+The whole surface area will be equal to the above
+added to the two circular ends, or, stated symboli-
+cally,
+
+A= adl+2x 0x @
+
+wal 2 + 2)
+
+7a(l + r), where r = radius.
+
+II
+
+I
+
+The volume of the cylinder will be
+V = area of base or section x length or height
+= 2x1
+4
+
+= qo or +7854a7/.
+If preferable, the equation may be stated in terms -
+
+of the radius. Thus,
+V = wl.
+
+=== PAGE 44 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 83.59% (Good) ===
+PRISMS AND CYLINDERS 81
+
+Example 54.—The colour-drum of a calico-printing
+machine is 6 ft. diameter, and runs at 5 r.p.m., print-
+ing cloth 60 in. wide. Find the number of square
+yards of cloth capable of being printed in one hour.
+
+Curved surface of ,
+
+drum, or S = ral
+
+3°1416 x 6 ft. x 60 in.
+(3°1416 x 6 X 5) sq. ft.
+94:248 sq. ft. in 1 rev.
+(94-248 X 5 revs.) sq. ft.
+(94-248 x 5 x 60) sq. ft.
+_ Bex 5 x 60 sq. yd.
+3141-6 sq. yd.
+
+Example 55.—The starch or sowbox roller of a
+cylinder dressing-, slashing-, or sizing-machine is
+18 in. diameter and 66 in. long; find the area in
+square feet of the copper sheet required to cover it
+completely.
+
+Whole area A = rd(/ +7)
+{31416 x 18(66 + 48)} sq. in.
+3°1416 x 18(66 + 9) sq. in.
+3°1416 xX 18 X 75
+144
+29°45 sq. ft.
+
+Example 56.—A roller weight used in a drawing-
+frame is 3} in. diameter and 8 in. long; find its
+weight if 1 cu. in. of cast iron weigh +263 Ib.
+
+V = 7a
+
+4
+(+7854 x 34 x 34 x 8) cu. in.
+76-97 cu. in.
+
+76-97 cu. in. xX +263 Ib. per cubic inch.
+20:24 Ib., say 20} Ib.
+
+fou ou dl
+
+Area printed in 1 min.
+” ” yy 1 hour
+
+ll
+
+I tl
+
+ll
+
+sq. ft.
+
+Hl
+
+loi we dl
+
+Weight
+
+82 TEXTILE MATHEMATICS
+
+Hottow CyLinpers.—In practice, it is customary,
+whenever feasible, to use hollow cylindrical objects in
+preference to solid cylinders. In such a case, the
+volume of the hollow cylinder only is required, and
+suitable rules for this calculation can be deduced from
+the general statement given above.
+
+Example 57.—Fig. 34 illustrates an extensively-
+used hollow cylinder, that of a delivery pressing-roller
+
+YY. YW)
+
+\a aoe \
+
+Pa 4d
+
+WHEN
+
+mae
+
+suitable for a flax or jute drawing-frame. The roller
+consists of three hollow cylinders joined together—
+
+' two end-pieces and one centre-piece.
+
+Volume ofeentrer) volume of solid cylinder —
+piece ~ volume of hole
+
+= 2p7~— Tq7
+4 4
+
+Tv
+= 71D? — @?
+TAD? — @*)
+
+ll
+
+/(D +d)(D —@)
+
+ll
+
+i x 93(6 + 34) (6 — 34)
+
+7854 X 9} X Ob X 2$
+177-21 cu. in.
+
+Hou
+
+=== PAGE 45 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 83.91% (Good) ===
+PRISMS AND CYLINDERS 83
+
+Volume of 2 end} o{210D! _ a}
+
+pieces
+
+2{-7854 x 13(D +.4,)(D —d,)}
+2 X +7854 x 14 xX (64+19)(6—19)
+2 x +7854 X 14 X 73 X 44
+64°67 cu. in.
+177-21 + 64:67
+
+241-88 cu. in.
+
+iow
+
+Volume of whole}
+roller
+
+If the roller is made of cast iron weighing -263 Ib.
+per cubic inch, then
+
+Weight of roller = 241-88 cu. in. x +263 Ib. percu.in.
+= 63-61 Ib.
+
+Example 58.—Find the volume occupied by rove
+yarn as represented by the shaded portion in fig. 35,
+
+84 TEXTILE MATHEMATICS
+
+and compare the volume thus found with that oc-
+cupied by the block outline of the full bobbin.
+
+Block volume V = =7t
+
+-7854 X 5 X 5 X 12}
+240°53 cu. in.
+
+quip + d)(D -- @)
++7854 x 10(5 + 18) (5 — 18)
+
++7854 X 10 X 68 x 33
+175-61 cu. in.
+
+lI
+
+Volume V, of yarn
+
+fi ued
+
+Volume of rove V, _ 175-61
+
+Block vol. of bobbin ~ V ~ 240-53°
+
+% vol. occupied by rove = 175°01 X 100 73 Soe
+
+240° 53
+
+Exercises, with answers, p. 120.
+
+CHAPTER XIV
+PYRAMID, CONE, AND SPHERE
+
+The pyramid, cone, and sphere are three geo-
+metrical solids each of which has but a limited
+application to textile work. The proofs of the mathe-
+matical principles upon which their areas and volumes
+depend are comparatively difficult, and it is not pro-
+posed to discuss them at this stage. The paragraphs
+immediately following do not, therefore, include a
+full exposition of the principles involved, but may
+rather be regarded as a summary of the required
+definitions and rules, with a few worked-out examples
+to illustrate their application.
+
+=== PAGE 46 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 94.05% (Good) ===
+PYRAMID, CONE, AND SPHERE 85
+
+THE Pyramip.—The name pyramid is applied to
+any solid which is bounded by plane surfaces, one of
+which, termed the base, may be any rectilinear figure,
+while the others are all triangles. The triangular
+faces have a common vertex, which must of necessity
+lie outside the plane of the base. The point may be
+near the base, or a distance removed from it, and
+fig. 36 illustrates one form
+of pyramid in which the
+distance of the point from
+the base is greater than
+the width of the base
+ABCDEF. The triangu-
+lar sides are represented by
+ABV, BCV ......... FAV,
+all of which taper to the
+point V, the common ver-
+tex.
+
+The pyramid illustrated
+is fully described as a right
+hexagonal prism. It has
+already been indicated why
+it may be termed a prism.
+It is a hexagonal prism
+because its base has 6
+sides, and is therefore a hexagon; it is a right prism
+because the line VP, a perpendicular dropped from
+the vertex V to the base, meets the base at its centre
+P. Point P is the centre of the inscribed circle indi-
+cated; it is also the centre of the circumscribed circle
+which is not shown, but which would pass outside the
+hexagon and touch all points A, B, C, D, E, F. If
+the base had happened to be a rectangle, the-point P
+would have coincided with the crossing or intersection
+of the diagonals.
+
+86 TEXTILE MATHEMATICS
+
+The distance VP is called the height of the pyra-
+mid, while the distance VR is termed, for the sake of
+distinction, the slant height. The combined area of
+the triangular faces is the sum of the slant surfaces.
+The total surface area of the pyramid is, of course,
+the area of the slant surfaces + the area of the base.
+
+VOLUME OF PyRAMID.—It may be proved that the
+volume of a pyramid is one-third of the volume of
+a prism which has the same base and the same per-
+pendicular height.
+
+If V = the volume,
+
+A = the height,
+and A = the area of the base, then
+v = AA.
+3
+
+With this formula as a starting-point, it will be
+a useful exercise for the student to deduce an expres-
+sion for A in terms of V and 4, and then one for # in
+terms of V and A.
+
+SLANT SURFACE OF PyRAMID.—Since all the slant
+surfaces of the pyramid are triangles, the area of
+each of which is } base x altitude, it is evident that
+
+Surface S as ’
+
+where S the area of the slant surfaces,
+p = the perimeter of the base,
+and s the slant height.
+
+ll
+
+il
+
+The above formula applies only to pyramids with
+regular bases, as this type is the only form of pyramid
+in which the slant heights of the various triangular
+faces are uniform.
+
+WHOLE SuRFACE OF PyRamip.—As previously
+
+=== PAGE 47 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.56% (Good) ===
+PYRAMID, CONE, AND SPHERE 87
+
+indicated, the whole surface area of the pyramid is
+represented by
+
+Area of slant surfaces + area of base.
+
+The method of finding the area of the slant sur-
+faces has just been discussed; the area of the base is
+obtained by applying the rules relating to rectilineal
+figures given in previous chapters.
+
+Fig. 37
+
+Example 59.—Fig. 37 represents part of one bay of
+a weaving-shed, the inside dimensions being as indi-
+cated. Find the maximum number of persons which
+may be employed in a shed consisting of 6 similar
+bays, given that the Factory Acts require 250 cu. ft.
+of space per person.
+
+An examination of the figure shows that each
+bay consists of a rectangular prism ABCDEFGH,
+300 ft. long, 33 ft. broad, and 14 ft. high; a triangu-
+lar prism DNMALK, 33 ft. wide, 8 ft. high, and
+
+88 TEXTILE MATHEMATICS
+
+goo — (2 X 15) = 270 ft. long; and two halves (one
+at each end) of a rectangular pyramid KMNCB, each
+with a base 33 ft. by 15 ft., and a height of 8 ft.
+Cubical contents of one bay
+
+= Rect. prism + triang. prism + rect. pyramid
+
+= lbh + AL+ “a
+
+= (300 X 33 X 4) + S04 88
+
+_ 8x 33 32X(2X15)x8
+= (300 x 33 X 14) + (2%33 x 270) + (BACXIS)X®)
+
+tl
+
+138,600 + 35640 + 2640
+176,880 cu. ft.
+
+ll
+
+Cubical contents of 6 bays
+= 176,880 x 6 = 1,061,280 cu. ft.
+
+Maximum number of employees
+_ 1,061,280 _
+aio 4245 persons.
+
+Note.—The number of workers actually employed
+in a factory of such dimensions would be considerably
+
+less than the above, since the floor space for each
+
+operative would be less than 14 sq. ft.; actually,
+33 X 300 X 6
+
+= 13-99 sq. ft.
+4245 3°99 Sq
+
+The calculation shows, however, the generous pro-
+portions of modern mills and factories compared with
+the requirements of the Factory Acts.
+
+Cone.—Just as the circle may be regarded as a
+special form of polygon, so also may the cone be
+regarded as a special form of pyramid. If the length
+of the sides of the hexagonal base of the pyramid in
+
+=== PAGE 48 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.28% (Good) ===
+PYRAMID, CONE, AND SPHERE 89
+
+fig. 36, p. 85, be decreased, and the number of sides
+increased, it will be seen that the base will approach
+more and more closely in shape to a circle. When
+the length of each side is reduced to a point, that is,
+infinitely small, and the number of such sides be-
+comes infinitely large, the base actually becomes a
+circle, and the pyramid itself is changed to a cone.
+
+A
+
+Fig. 38
+
+A right circular cone may be defined as the solid
+swept out by the revolution of a right-angled triangle,
+one of the sides containing the right angle acting as
+a fulcrum. Fig. 38 represents such a cone, swept out
+by a complete revolution of the right-angled triangle
+
+A :
+ACB, ACB being a right angle. AC is the axis or
+height of the cone; AB is the slant height; while
+
+A . .
+BAD, the angle at the apex, is termed the vertical
+angle.
+
+The whole surface area of the cone consists of the
+
+go TEXTILE MATHEMATICS
+
+circular base due to the rotation of the side CB of the
+triangle, and the curved surface resulting from the
+rotation of the hypotenuse BA of the triangle. It
+will be understood that the cone bears the same
+relation to the cylinder as the pyramid does to the
+prism. The expressions for finding the volume of the
+cone, and for obtaining the surface areas, will conse-
+quently correspond.
+
+VoLUME OF Cong.—If V is the volume, A the area
+of the base, and / the height, it may be proved that
+
+v = AA.
+
+3
+In the case of a cone, the base is always a circle of .
+diameter D. The above formula may, therefore, be
+more completely expressed by substituting rm for
+
+A, when we have
+
+=D
+
+v=e4
+3
+
+— 17854D%%
+
+3
+
+= +2618D°A.
+
+CurRVED SURFACE OF CONE. — Note that in the
+case of a regular pyramid, the area of the slant surface
+S, as shown on p. 86, is Bs, p being the perimeter of
+the base, and s the slant height. In the case of the
+cone, the perimeter of the base is evidently the circum-
+ference of a circle of diameter D.
+
+~S= mDs _ auigroDs = 1-5708Ds,
+
+2
+
+or, in terms of radius = 3-14167s = ars.
+
+=== PAGE 49 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 84.62% (Good) ===
+PYRAMID, CONE, AND SPHERE gI
+
+If it is easier to measure the vertical height than the
+slant height, use may be made of the properties of the
+right-angled triangle to deduce a formula expressing
+S in terms of the base D and the vertical height 2.
+
+Thus, ‘
+S = 1-5708Ds
+
+I -3708Da//7? + (2)
+1+5708 x ar x //i +P
+3°1416 x r/R +7
+
+= JEEP
+
+WHOLE SURFACE OF CONE.—The whole surface of
+the cone is evidently as under:
+
+Whole surface area = area of base + area of curved
+surface
+
+=D + 1°5708Ds
+
+ar + «ars
+
+ar(r +s)
+
+mr + JEEP)
+
+Example 60.—Find the minimum length of canvas,
+
+24 in. wide, required for the making of a bell tent of
+the dimensions shown in fig. 30.
+
+l
+
+Il
+
+Area of tent = curved surface of cylinder ABCD
++curved surface of cone EDC.
+
+A = rdl+ar/PLP
+
+amrl + ar / rr
+
+= ml + JP +P)
+
+371416 X 5(2 xX 1 +9? + 5%)
+
+15+708(2 + ./106)
+
+15°708 X 12-295
+
+19313 sq. ft.
+(D 64) 7
+
+oa {I
+
+92 TEXTILE MATHEMATICS
+
+_ area
+width
+
+— 193°13 sq. ft.
+2 ft.
+
+Length of canvas
+
+= 96-565 ft.
+= 32-188 yd.
+
+To this would have to be added all necessary allow-
+ances for seams, &c.
+
+FRUSTUMS OF PYRAMIDS AND CONES.—The term
+frustum is derived from a Latin word meaning piece
+or bit. It is used mathematically to indicate that
+piece, bit, or slice of a pyramid or cone which is
+contained between the base and any plane parallel to
+the base. The letters ABDE ...... P, fig. 40, re-
+present isometrically the frustum of a regular hex-
+agonal pyramid, and QTVR that of a right circular
+
+=== PAGE 50 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.28% (Good) ===
+PYRAMID, CONE, AND SPHERE 93
+
+cone. ABDEFG and HKLMNP are termed the
+ends of the frustum, and the planes QR and VT are
+the ends of the cone. It should be noted that the two
+ends in each case are similar figures; that is to say,
+they are identical in shape though not in dimensions.
+Thus, HKLMNP is a regular hexagon, similar to,
+
+w
+
+/N\
+‘iN
+
+fi
+/4
+
+/ i
+
+Fig. 40
+
+but less than, ABDEFG; and TV is a circle less than
+the circle OR.
+
+The slant surface of any pyramidal frustum is made
+up of a number of trapeziums, one for each side of the
+base. If the pyramid is right and on a regular base,
+‘these trapeziums are equal to each other in all respects.
+The whole surface of the frustum combines the slant
+surface and the two ends.
+
+SLANT SURFACE OF FRUSTUM OF RIGHT REGULAR
+PyRAMID.— .
+
+Let P be the perimeter of lower end,
+2p be the perimeter of upper end,
+
+04 TEXTILE MATHEMATICS
+
+and T be the slant thickness, i.e. the thickness
+measured along the centre-line of one
+of the outer lateral faces, as indicated
+on the face AHPG.
+
+Then, if S be the area of slant surfaces,
+
+s = Pt? xt;
+
+that is to say, the area of the slant surfaces of the
+frustum of a right regular pyramid is equal to the pro-
+duct of half the sum of the perimeters of the ends and
+the slant thickness.
+
+VOLUME OF FRuSsTUM OF RIGHT REGULAR
+PYRAMID.—
+
+Let A = the area of the larger end,
+
+a = the area of the smaller end,
+
+z = the vertical height or thickness,
+and V = the volume.
+
+Then V AA + /Aa + a).
+
+If the total vertical height 2 be known, then the
+volume of the frustum will be,
+
+Volume of whole pyramid = Ad,
+Volume of cut-off portion = “ee,
+Volume of frustum: = AA - ment
+_ Ah~alh—1)
+
+3
+
+=== PAGE 51 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 86.09% (Good) ===
+PYRAMID, CONE, AND SPHERE 95
+AREA OF CURVED SURFACE OF FRUSTUM OF
+Ricut Cone.—If one keeps in mind the similarity
+between a regular polygon and a circle, as well as
+that between a prism and a cylinder, it will be seeri
+that the two perimeters in the frustum of a polygonal
+figure correspond to the two circumferences of the
+frustum of a cone; consequently, the P + / in the
+formula for the former, i.e. in
+
+s= ft? xT,
+
+are replaced by the signs for the two circumferences,
+say C for the larger, and c for the smaller; then, the
+surface area of the frustum of a cone is
+
+saftey tT.
+2
+
+In every case, however, the circumference is equal
+to = times the diameter, or 27 times the radius.
+Hence,
+
+if R = the radius of the larger end, .
+andy = the radius of the smaller end,
+S = arR + amr op
+T(z#R + 7
+rT(R + 7).
+
+VoLUME OF FRustuM oF RIGHT Conge.—Again,
+bearing in mind the similarity mentioned above, and
+that the volume of a right regular pyramid is re-
+presented by
+
+V= AA +/Aa + a),
+
+66 TEXTILE MATHEMATICS
+
+the required formula for the frustum of a right cone,
+with two circles of radii R and 7, will be
+
+V = A@R? + SeRIX HP + or
+= sR? + m/ RG 4 oe)
+= DR? + JRF + ry
+= (Re + Rr +r).
+
+Although it is unusual to conduct any polygonal
+calculations in connection with cops, the mule cop is
+an excellent subject for practice in these calculations.
+
+Lixample 61.—The dimensions of a cop of cotton
+
+Cc Be
+eZ WYXO 3
+
+a7 A 20
+' H G °
+“ 1 “ t aw
+1-6 4 7
+Fig. 4x
+
+weft appear in fig. 41. An inspection of the dimen-
+sioned sketch shows that the complete cop is made up
+of the frustums of two cones, ABCH and DEFG,
+together with a cylindrical part CDGH; moreover,
+the hollow centre of the cop is in the shape of a third
+frustum of a cone.
+
+Vol. of cop = vol. of ABCH + vol. of DEFG
++ vol. of CDGH — vol. of ABEF.
+
+The right-hand side of the equation shall be taken
+in stages (1), (2), (3), and (4).
+
+=== PAGE 52 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 78.61% (Good) ===
+PYRAMID, CONE, AND SPHERE 97
+(1) Vol. of ABCH = (Re + Rr +7) =the hollow
+part to be taken off later.
+6
+ESB +X te + Go)
+— 3°1416 X 1-6
+
+WV;
+
+il
+
+(-375° + +375 X +0625 + +0625?)
+
+1+6755(-1406 + +0234 + +0039)
+1°6755 X +1679
++2813 cu. in.
+
+Ho W
+
+(2) Vol. of DEFG = = (R?+ Rr +) — the hollow
+part to be taken off later.
+
+T ey + 3 x 33 + (ss)"]
+
+ll
+
+ee V,
+
+~ 3+1416 Xo.
+= sta XON(. 375°+ +375 X +09375 + +09375’)
+= +733(+1406 + +0352 + +0088)
+= +733 x +1846
+= +1353 cu. in.
+(3) Vol. of CDGH
+taken off later. :
+
+V3 = +7834 x (QF x 4
+= 1+767 cu. in.
+
+a 4D% — the hollow part to be
+
+(4) Vol. of ABEF = (R24 Rr4?).
+3 4
+
+Vp = 7 X 6+3
+
+“ly +g X ate + Gs)?]
+
+= 31416 X 6°3(, 93752 4 09375 x +0625 + +0625)
+
+6-5974(-0088 + -0059 + +0039)
+6-5974 X 0186
+*1227 cu. in.
+
+oul
+
+y8 TEXTILE MATHEMATICS
+
+Vol. V = V,+V,+ V;—-V,
+
+= +2813 + +1353 + 1-767 — +1227
+= 2+1836 — -1227
+
+= 2-+0609 Cu. in. in cop.
+
+|
+
+THE SPHERE.—The sphere is that geometrical solid
+swept out in space by one complete revolution of a
+semicircle, the diameter of which remains in the same
+plane and acts as a fulcrum.
+
+Fig. 42 represents such a solid swept out by the
+semicircle ABD rotating on its diameter AD. The
+
+Fig. 42
+
+central point of the diameter AD is the centre C of
+the sphere; all straight lines drawn from this centre
+to the outside surface are radii of the sphere and are
+equal to each other.
+
+The section taken through any plane of the sphere
+is a circle; if this plane passes through the centre C,
+the section is termed a central section, or sometimes
+the great circle of the sphere.
+
+=== PAGE 53 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.58% (Good) ===
+PYRAMID, CONE, AND SPHERE 99
+
+SURFACE AREA OF SPHERE.—It may be proved
+that the area of the outer surface of a sphere is four
+times that of its central section.
+
+If A the surface area,
+r the radius,
+and D the diameter,
+
+the relation may be stated symbolically as under:
+In terms of radius. In terms of diameter.
+Tv
+A=4x7r A = 4x qb
+= 4rr = 7D
+
+3°1416D%.
+
+i atl
+
+ll
+
+VOLUME OF SPHERE.—The volume V of a sphere
+is represented by the following equation:
+V = 4rr8
+— 4X 3:1416,3
+
+3
+4° 18873,
+
+If required, the volume may also be expressed in
+terms of the diameter; it is more usual to measure
+the diameters of spheres than the radii, although, of
+course, the above equation can always be used by
+halving the measured diameter.
+
+__ If D is the diameter, the radius is —. Substituting
+
+— for r in the original expression, we have
+
+= 4x7 x D?
+
+x
+
+|
+2 | Go I
+
+100 TEXTILE MATHEMATICS
+
+SEGMENT OF A SPHERE.—The segment of a sphere
+is any part cut off the sphere by means of a plane.
+Fig. 43 shows the part ADB of the sphere cut off by
+a plane passing through AB. AEB is also a seg-
+ment of the sphere. If the plane passes through the
+centre of the sphere, it will divide the sphere into two
+
+metmgghe ne cn ea conned
+
+="
+
+Fig. 43
+
+equal segments called hemispheres—literally, half-
+spheres.
+The base of any spherical segment is a circle. The
+height of the segment is given by a line drawn at
+right angles to the base centre, as PD, fig. 43.
+CuRVED SURFACE OF SEGMENT.—It may be proved
+that,
+
+if R = the radius of the complete sphere,
+hk = the height,
+and S = the curved surface of the segment,
+S = 2arRh
+= 6-2832RA.
+
+=== PAGE 54 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 87.64% (Good) ===
+PYRAMID, CONE, AND SPHERE 101
+
+If desired, the equation may be stated in terms of
+the diameter D of the complete sphere, thus,
+
+S
+
+Ul
+
+onPy,
+2
+
+«DA
+3-1416DA. |
+
+i
+
+VOLUME OF SEGMENT.—The volume of a segment
+may be found as under, where
+
+the volume of the segment,
+the radius,
+
+diameter,
+
+the height from the base,
+
+= ahr _ ‘)
+
+= esa ~2h).
+
+I
+
+al
+
+il
+
+qwyward
+
+ZONE OF A SPHERE.—The zone of a sphere is that
+part of the sphere which is cut off by, or lies between,
+any two parallel planes. Thus, ABCD, in fig. 44,
+represents such a solid, its thickness being EF, the
+line drawn between the surfaces of the two circular
+ends, and perpendicular to them.
+
+CURVED SURFACE OF ZONE.—The curved surface
+of a zone may be found from the following data:
+
+R = the radius of the complete sphere,
+Zz = the thickness of the zone, .
+and S = the curved surface of the zone,
+
+the equation being,
+
+S arRé, or S = rDt
+6-2832R¢f = 3-1416Dé.
+
+ll
+
+102 TEXTILE MATHEMATICS
+
+Notice that in both cases the curved surface is equal
+to
+
+(circumference of sphere) x (thickness of zone),
+arr X Ly
+7D x 2.
+
+In other words, the area of the curved surface of the
+zone of a sphere depends only on the radius of the
+
+.
+™, o
+
+ee —_—
+Fig. 44
+
+sphere and the thickness of the zone. It follows that
+all the zones of a sphere, provided they are equal in
+thickness, have equal curved surface areas.
+
+VOLUME OF ZONE.—With the following data,
+
+V = the volume of the zone,
+vy, = the radius of one circular end,
+vr, = the radius of the other circular end,
+
+the equation for the volume of a zone is represented
+by
+
+V= Bian? +77) + 2}.
+
+=== PAGE 55 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.57% (Good) ===
+PYRAMID, CONE, AND SPHERE 103
+
+It may be an advantage to point out again that the
+subscript numbers 1 and 2 in ~ and 7 are used only
+for the sake of distinguishing between the different
+radii. The term 7,? is read, 7 one squared, and the
+term 7,2 is read, r two squared, the upper figure in
+both cases representing the index of the power to
+which ~, or 7, is to be raised. Subscript numbers, the
+lower ones in the above terms, should only be used
+when it is desirable to keep to a particular letter
+symbol, and thus avoid the introduction of more than
+one letter symbol for the same kind of quantity, or for
+a term which may have many different values.
+
+Example 62.—It is calculated that the weight of
+each of the governor balls of a certain engine should
+be 60 Ib. If they are to be made of cast iron weigh-
+ing 0-263 Ib. per cubic inch, find the common dia-
+meter of the balls. ,
+
+weight of ball in pounds
+weight of 1 cu. in. of cast iron
+60 Ib.
+
+= 263 = 228-14 cu. in.
+
+Volume of ball =
+
+Volume of sphere = -5236D°.
++ ps = Volume of sphere
++5236
+
+3
+Vv
+D = Xe
+
+_ 22814
++5236
+
+= /435-714
+
+= 7°58 in.
+
+See Chapter VI, on Logarithms, in Part II, for method
+of finding the value of </435-714.
+
+104 TEXTILE MATHEMATICS
+
+Example 63.—Fig. 45 is an outline drawing of the
+interior of a vertical boiling-keir. Find the cubical
+
+Fig. 45
+
+contents of the large spherical segment FGH, and the
+spherical zone DEKL,
+
+=== PAGE 56 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 77.55% (Good) ===
+PYRAMID, CONE, AND SPHERE 105
+
+Volume required = vol. of segment FGH + vol.
+of zone DEKL.
+
+V, = V.4V,
+2
+= 3d _ 2h) ae 3(re +4 r,?) + 2]
+
+2
+= “Py — h) +X Algg? + 2) +
+, 6 2
+= see G xX 5 — 1) + -3491[3(9 + 4) + 4]
+
+«3° 6
+= SOx a X14 + «3401 x 30$
+= 14:66. cu. ft. + 13°77 cu. ft.
+
+= 28-43 cu. ft.
+
+Note.—All the above dimensions are taken in feet;
+the result is thus in cubic feet.
+Exercises, with answers, on p. 121.
+
+EXERCISES
+
+Chapter II, pp. 2-7
+
+- 1. Write down the values of the following:
+(1) 3@—a. Ans.
+
+(5) 38+ & r
+(6) 2¢ + 3¢e. ”
+
+(7) 25x. ”
+(8) x > 3. ”
+
+2. Find the value of 3x when:
+
+(1) x 2. Ans. 6.
+(2) x 3.
+(3) * —} Th
+(4) x 4a. 5» 12a.
+
+(5) x — 6a. » — 18a.
+
+(6) x — 3. » 9.
+
+wb N Ob
+wie RIP SSE SOR
+
+iu ad teal
+
+3. Put into words the following algebraical statement:
+_ @xbxcxd_h
+
+etftg &k
+4. Express in. symbols:—The area of a circle equals
+
+-7854 times the square of the diameter.
+
+Ans. Let A = area and d = diameter, then A = +7854a".
+
+5. The width of a hexagon nut across the flats is given
+by the formula: W = 14¢+4in., where W = the width,
+and @ = the diameter of the bolt. Find W when @ is
+2 in. Ans. W = 14}, in.
+
+(0 64) 107 8
+
+=== PAGE 57 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 81.42% (Good) ===
+108 TEXTILE MATHEMATICS
+
+6. Find the value of = when:
+
+(1) * = 445. Ans. 14.
+
+(2) x = 18 » 6
+
+(3) x = 180. »» 60.
+
+(4) x = -0036. 15 *OOT2.
+(5) * = —9. »y 3
+(6) x = 3a — 68. 9 &@— 26,
+
+Chapter III, pp. 7-10
+
+1, What are the values of:
+
+(1) 8+ (6— 2). Ans. 12.
+(2) 9—(3+1). x Se
+
+(3) 15 —- (— 6+ 3). ” 18,
+(4) 18 —(—2— 8). » «28,
+(5) — « — (« + +). 9 BH
+(6) oxy — (6xy + 3xy). 0.
+
+2. Prove, by removing the brackets, that:
+
+(1) (6a — 18) + (3a + 12) — (4a + 20) = 5a — 26.
+(2) 2 (a+ 8) + (2a —- 6) -4a-—b=0.
+
+3. Prove, by simplification, that:
+
+(1) BEE A 4 SER OOK BEES = —gx-9,
+
+4x* +16 3x7 _ x?
+(2) ee 4 gett
+4. Find the value of:
+(1) (ga + 5) — (22 — 2d) + (62 + 5) whena = 4 and
+6 =
+
+ll
+|
+
+(2) (« —y) + 3x? — (« +9) when « = 3 andy
+Ans, (1) = . = 37°
+
+5. Simplify the following:
+
+(1) 7 — Ox + 8+4x% 20+ 2x Ans. 49.77.34.
+3 5 3° 15
+
+(2) 14244 7@ 73 _08@~ 5 ys, 324 +15,
+21 7 42 42
+
+EXERCISES 109
+
+6. Evaluate:
+(1) +7854 (2 + 4) (a — 6) x * X +263 when a = 10,4 = 5,
+and x = 9. Ans. 139°43.
+(2) A= t(a@ — 6 — 2“). Find A when ¢ = -5, a = 6,
+and 6 = 4. Ans. +75.
+
+Chapter IV, pp. 11-16
+
+1. A merchant buys cloth at x shillings per yard, and
+sells it at y shillings per yard. What is his profit per
+yard? Ans. (y — x) shillings.
+
+2. How many shillings are there in 4%? How many
+%& are there in x shillings?
+
+Ans. 20x shillings. S ~.
+
+3. A card cylinder makes 125 revolutions per minute.
+How many revolutions will it make in m seconds?
+
+m
+Ans. 75™ revolutions.
+12
+
+4. A loom runs at 180 effective picks per minute, and
+is weaving cloth with jo shots per inch, How many
+yards of cloth will it weave in 4 hours? Ans. toh yd.
+
+5. The horse power transmitted by a single belt is given
+by the formula: H.P. = 4s WS where W = the width in
+
+33,
+inches, and S = the speed of the belt in feet per minute.
+Find the H.P. when W is 8 in., and the speed is 2200 ft.
+per minute. Ans. 24 H.P.
+
+6. Express the following statement as a mathematical
+formula: the nominal horse-power of a Lancashire boiler
+supplying steam to a modern engine equals the product
+of 8, and the area of the fire-grate in square feet.
+
+Ans. H.P. = 8F,
+
+where H.P. == horse-power, and F = fire-grate area in
+square feet.
+
+7. The overall length of a spinning-frame of a certain
+type equals the product of the pitch of the spindles and the
+number of spindles per side, plus 3 ft. 24 in. Express this
+
+=== PAGE 58 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 92.18% (Good) ===
+110 TEXTILE MATHEMATICS
+
+as a formula, and use the formula to find the overall length
+of a frame of 80 spindles, 4-in. pitch.
+
+Ans. L = £N + 3 ft. 2} in.
+29 ft. 10} in.
+
+8 Find the weight of a cotton driving-rope, 1}-in.
+diameter, and 80 ft. long, if w, the weight in pounds per
+foot, is equal to «27d, d being the diameter.
+
+Ans. 48+6 |b.
+
+g. The working stress in pounds of a cotton driving-
+rope equals 160d, where d@ is the diameter of the rope in
+inches. Find the working stress in a 13-in. diameter
+cotton rope. Ans. 490 |b.
+
+10, The twist or turns per inch of a certain type of flax
+yarn is equal to twice the sq. root of the count of the yarn
+where the count is equal to the number of leas of 300 yd.
+each per pound. Express this symbolically, and use the
+result to obtain the twist for 40, 80, and 120 lea yarn.
+
+Ans. T = 2/C, where T = twist, C = count.
+1265. 17 +89. 21°QI.
+
+11, The speed of a certain class of looms (up to approxi-
+mately 100-in. reed space) in picks per minute is equal to
+the difference between a constant number 196 and the
+reed space of the loom. Express this as an equation,
+and find therefrom the speed of a 46-in, reéd-space loom,
+and a g2-in. reed-space loom. P = picks. C = constant.
+R = reed space. ~
+
+Ans. P = C—R.,
+i.e. P = 196—R.
+150 picks per minute. 104 picks per minute.
+
+12. If the actual speeds of certain types of looms vary
+inversely as the sq. root of the reed space, what should be
+the speed of a g2-in. reed-space loom if 150 picks per
+minute is a suitable speed for a 46-in. reed-space loom?
+
+Ans. 106 picks per minute.
+
+Chapter V, pp. 16-23
+
+1. The overall floor-space for a heavy jute card is
+9 ft. rof in. by 15 ft. 3 in. Find the area occupied in
+square feet, Ans. 150-91 sq. ft.
+
+EXERCISES rit
+
+2. The overall floor-space for a 280 spindle, 24-in. gauge
+ring spinning-frame (140 spindles on each side) is 31 ft. 8 in.
+by 3 ft. If 40 machines are to be arranged in 2 rows of
+20 each, with 5 ft. between each pair of machines, 4 in.
+between end of pulley-shaft and wall to enable pulley to
+be removed, 6 ft. for the central pass, and 8 ft. at each
+end of the flat, find the floor-space required.
+
+Ans. 11,970 sq. ft.
+
+3. A piece of cloth is 4o in. wide and 100 yd. long. Find
+its value if a square yard costs 3s. Ans. £16, 135. 4d.
+
+4. How many yards of 27-inch carpeting would be
+required to cover the floor of a rectangular room 12 ft.
+hy 16 ft., no allowance being made for fitting, &c.
+
+Ans. 28+44 yd.
+
+5. In a jute breaker card, 6 ft. wide, 40 Ib. of material
+are spread over a length of 13 yd. Find the weight of
+material spread on the feed-cloth in pounds per square
+yard. Ans. 1+538 lb. per square yard.
+
+6. A small sample of bleached union huck (huckaback)
+measures 23 in. by 1} in., and weighs 11-7 gr. If the
+cloth is 25 in. in width, find its weight in ounces per yard.
+
+Ans. 5 oz. per yard.
+
+7. Two drop-curtains for a small stage are to be made
+from cotton cloth; the width of the stage (as well as the
+finished width of the 2 curtains) is 20 ft., and the height
+of the upper surface of the curtain support from the floor
+is to ft. If 6 in. extra are required at the top for a draw-
+slot, and 3 in. at the bottom and at each side of the 2
+curtains for hems, find the total area of the cloth required
+in square yards. Ans. 25;'5 sq. yd.
+
+Chapter VI, pp. 23-30
+
+1. A yarn chute is to be erected between two mill build-
+ings 40 ft. apart, from a point 30 ft. from the ground on
+one wall to a point 10 ft. above the ground on the other
+wall. Find the length of the chute outside the walls.
+
+Ans. 44-72 ft.
+
+2. The fallers in a flax spread-board lie at an angle of
+14 deg. 20 min. to the horizontal. At what angle do they
+lie to the vertical? Ans. 75 deg. 40 min.
+
+=== PAGE 59 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 92.17% (Good) ===
+ii2 TEXTILE MATHEMATICS
+
+3. What would be the area of a triangular scraper of
+24-in. side, and how many could be cut from a piece of
+sheet steel 25} in. long by 15 in. broad, neglecting any
+waste due to cutting?
+
+Ans, 2+706 sq. in. 140 complete scrapers.
+
+4. The end wall of the upper flat of a factory is 30 ft.
+wide, to ft. high to the rafters, and 18 ft. from the floor to
+the ridge of the roof, all inside measurements. Find the
+cost of painting two such end walls at 2d. per square yard.
+
+Ans. 158. 6}d.
+
+5. The area of a triangular plot of ground is 600 sq. yd.
+Find the length of the base if the perpendicular between
+the base and the vertex is 60 ft. Ans. 60 yd.
+
+6. A firm of bleachers is offered the use of a triangular
+field, the sides of which measure 18, 27, and 29 chains
+respectively, the rent being £100. The firm has already
+been offered equally suitable ground at £44 per acre, Which
+offer should be accepted?
+
+Ans. The first, since it is fully 4s. 3?@. per acre cheaper.
+
+7. Make use of the information given in Example 19,
+p. 30, to deduce a special formula for finding the area of
+an equilateral triangle, given the length of one side. Use
+this formula to check the result found in Exercise 3 above.
+a
+. 4
+
+8. A rope pulley rim is to be built in four sections and
+bolted to a wheel 14 ft. 2 in. in diameter. The four joints
+are to be machined, and, in order to mark off the limits of
+the machining, it is necessary to know the length of the
+chord. (See definition of chord in Chap. X). If the un-
+finished bore of the rim is 14 ft. 14 in. in diameter, find the
+length of the chord.
+
+Ans. Chord = \/2 X 84-75 in.? = 9g ft. 11-9 in.
+
+Ans. If A = area, anda = side, then A = \/3
+
+g. An isosceles triangle has two sides, each 44 ft., and
+a base of 7-484 ft. Find the altitude. Ans. 25 ft.
+
+10. Find the area of a triangle the base of which is
+7°484 ft., and the vertical height 2-5 ft.
+Ans. 9°355 sq. ft.
+
+EXERCISES 113
+
+Chapter VII, pp. 30-37
+
+1. The diagonals of a rhombus intersect at right angles,
+hence, obtain a formula for the area of a rhombus in terms
+of the diagonals.
+base x altitude
+Ans, Let A = area, d, and d, = the diagonals,
+
+then A = a4
+
+Nore.—Area of triangle =
+
+2, The area of a parallelogram is go sq. yd., and its
+base measures 30 ft. Find the perpendicular distance
+between two parallel sides. Ans, 27 ft.
+
+3. A rhombus of 16-inch side has an altitude of 15°in.
+Find its area in square feet. Ans. 1% sq. ft.
+
+4. A size- or starch-trough for a dressing-machine is
+shaped in section like a trapezium, 12 in. wide at the
+bottom, and 18 in. wide at the top. If the full depth of
+the trough is 9 in., find the area of its cross section
+(equivalent to the end) in square inches.
+
+Ans. 135 sq. in.
+
+5. Find the rent, at 45 per acre, of a mill site in the
+form of a trapezium, one diagonal of which measures 18
+chains, and the off-sets from this diagonal to two opposite
+vertices being 10 chains and g chains respectively.
+
+Ans. £256, tos. od.
+
+6. A trapezium ABCD has a diagonal AC 60 ft. long,
+while sides AB and BC are respectively 50 ft. and 4o ft.
+in length. If the off-set from point D to AC is 35 ft. long,
+find the area in square yards. Ans. 226-9 sq. yd.
+
+Chapter VIII, pp. 37-41
+
+1. A hexagonal bar of brass, used in making nuts for
+the starch-boxes of dressing-machines, measures { in.
+across one face, and 8 ft. in length. What is the weight
+in pounds if 1 cu. ft. of brass weighs 518 Ib?
+Ans. 57+24 |b.
+
+=== PAGE 60 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 91.79% (Good) ===
+114 TEXTILE MATHEMATICS
+
+- 2. A regular hexagon is composed of 6 equal equilateral
+
+triangles; deduce a special formula for finding the area. -
+
+(Refer, if necessary, to p. 28, Chap. VI).
+Ans. 2+5980".
+
+3. Use the formula 2+5982? to find the area in square
+feet of a regular hexagon of 18 in. side.
+
+. Ans. 5+846.sq. ft.
+
+4. If, in a dust-extraction plant, 1 sq. in. of pipe area is
+allowed for each 20 cu. ft. of air passing per minute, what
+volume of air in cubic feet per hour will pass through a
+hexagonal pipe of 6-in. side?
+
+Ans. 112,233°6 cu. ft. per hour.
+
+5. On a supposition similar to that in Question 4 above,
+find the length of side of a hexagonal pipe which will pass
+100,000 cu. ft. of air per hour. Ans. 5-663 in.
+
+6. Construct to any suitable scale a regular hexagon of
+6-in. side, and letter the vertices A, B, C, D, E, F, and the
+centre O. Draw the 3 diagonals AD, BE, and CF, divid-
+ing it into 6 equal equilateral triangles. Find the area of
+the hexagon, and prove that it is equal to twice the area
+of the triangle obtained by joining AC, CE, and EA.
+
+4. An octagonal dyeing-reel is made of pitch pine; the
+width of each face is 2 in., the width across the flats is
+4°828 in., and the length is 4 ft. Find its weight in pounds,
+if 1 cu. foot of pine weighs 344 Ib. Ans. 18-37 lb.
+
+8. A 12-yd. circumference vertical warping-mill has
+24 spokes. Find the floor-space occupied in square feet, it
+being given that the perpendicular drawn from the centre
+to the centre of one of the sides is 5 ft. 83 in.
+
+Ans. 102+56 sq. ft.
+
+Chapter IX, pp. 41-56
+
+1. The centre post of a vertical warping-mill is 2} in.
+diameter, the cord which is wrapped round the post being
+3 in, diameter. What length of cord will the centre post
+
+give off or take on in 12 revolutions of the mill? Use.
+
+T= 3¢14. Ans. 89+49 in.
+
+2. A main driving-belt. pulley is 8 ft. in diameter and
+runs at 100 revolutions per minute. Find the speed of the
+belt in feet per minute. Use 7 = 3-14. If another
+
+EXERCISES 11s
+
+pulley on the same shaft is to have a belt speed of 2000 ft.
+per minute, what should be the diameter of the pulley?
+Ans. 2512 ft. per minute. 76°43 in. diameter.
+
+3. A roving-frame delivers Z inches of sliver per minute
+per spindle; the sliver is twisted by the flyer and coiled
+regularly upon a rove-bobbin. Find the effective speed of
+the bobbin when the diameter over the yarn is x inches.”
+Then use the expression obtained to find the actual
+effective speeds of the bobbin when / is 800, and x is 2 in.,
+3 in., and 4 in. diameter.
+
+Z
+Ans. ay Pm. 127+4, 84+9, 63°7 r.p.m.
+
+4. A beam of cotton yarn weighs 150 Ib. net. The
+diameter of the empty beam is 5 in., and the diameter
+over the beam plus yarn is 14 in. What weight of yarn
+would be on the beam when the diameter over the partially-
+filled beam is 10 in.
+
+Ans. 65-8 lb. with logs.
+65-79 Ib. ordinary method.
+
+5- A warp-beam is 6 in. diameter and has 24 in. diameter
+flanges. It is intended to put a chain of 10 cuts (pieces)
+upon it in a dry beaming-machine. After the first cut has
+been beamed, it is found that the diameter over the yarn
+is 9} in. Will the warp-beam hold the 10 cuts?
+
+Ans. No, unless “ piling” is resorted to. The sectional
+area = 540 sq. in., 1 cut occupies 54-25 sq. in. sectional,
+hence 10 cuts would occupy 542+5 sq. in. sectional. Room,
+without piling, for 9-954 cuts.
+
+6. The yarn on a warp-winding bobbin (see Exercise 2,
+Chap. XIII) weighs 1} lb. and contains 24 leas of 300 yd.
+each of 16° linen yarn; the volume of yarn on the bobbin
+is 67-75 cu. in. (See Exercise 1, Chap. XIII). Find the
+approximaze diameter of the yarn.
+
+Ans. +01824 in. or x in.
+
+7. The diameter @ of a linen yarn is equal to Ee
+where & is a constant under given conditions, and c is the
+count of the yarn in leas of 300 yd. each per pound, Find
+& when c is 16 leas per pound, and d@ is -01824. (See
+Exercise 6 above, and Exercises 1 and 2, Chap. XIII.)
+
+Ans, k = 13°71.
+
+=== PAGE 61 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 90.33% (Good) ===
+116 TEXTILE MATHEMATICS
+
+8. If the actual value of & in Exercise 7 is 16, find the
+real diameter of 16° linen yarn. Ans. gz in.
+
+9g. Deduce a rule to find the area of a circle in terms
+of its circumference c. Then use it to find the cross-
+sectional area of a 3-in. rope, noting that rope-makers
+measure ropes by the circumferences of the latter.
+
+2
+Ans. ia = +07958c? = -08c?. +72 sq. in.
+
+Chapter X, pp. 56-64
+
+1. A top roller for a leaf in a loom moves through an
+angle of 270 deg., and with the thickness of the strap has
+an effective diameter of 2 in. Find the length of the strap
+given off when the leaf descends, and length taken on
+when the leaf rises, i.e., find the travel of the leaf.
+
+Ans. 4°7124 in.
+
+2. A top roller is attached by a strap to a leaf which
+has a 4-in. travel. Find the effective diameter of the top
+roller if the arc of movement must not exceed 285 deg.
+
+Ans. 1-608 in. diameter.
+
+3. The breast beam of a certain loom is 48 in. wide and
+the front is convex in shape; if the width at the ends of
+the breast beam is 5 in., and at the centre 5% in., find
+the radius of curvature.
+
+Ans. 64+0156 ft. or 64 ft. 0% in.
+
+4. Refer to Fig. 45 and to Example 63, and find the
+complete volume of the vertical kier, remembering that
+the volume occupied by the puffer-pipe or vomiting-pipe
+in the centre must be deducted.
+
+Ans. Segment FGH 14-661 cu. ft.
+Zone DEKL 13-769 _ ,,
+Segment ABC 3°404 4,
+Cylinder ACDL 8-377 ,,
+Cylinder EFHK 226-195 ,,
+
+266-406 ,,
+Puffer-pipe 1-816,
+Total 264+590 cu. ft.
+
+EXERCISES 17
+
+5. If the cloth in the vertical kier, fig. 45, occupies the
+cylindrical portion only, i.e. EFHK, find what fraction
+of the total cubical contents is represented by the above
+cylindrical portion.
+
+Ans, 224° 224°624 _
+264+590
+
+6. The section of a Lancashire boiler is 9 ft. diameter
+inside; if the level of the water is 2 ft. from the top, find
+the width across the surface of the water, i.e. the chord.
+Let ¢ = $chord; 2 = height from water level to top;
+y = radius. (Consult Example 4o). Ans. 7+484 ft.
+
+7. The level or surface of water in a g ft. Lancashire
+boiler is 2 ft. from the top. This level of water represents
+a chord equal to 7+484 ft. (see answer to Question 6
+above). If the two radii drawn to the two ends of the
+chord make an angle of 180 — (2 x 33 deg. 45 min.), find
+the arc of the segment. . 8-833 ft.
+
+8. A sector in a 9-ft. diameter circle subtends an angle
+of 1125 deg. Find the area. Ans. 19°87 sq. ft.
+
+g. In connection with Exercise 8, find the difference in
+area between the sector and that of the hemisphere.
+
+Ans. Hemisphere 31-80 sq. ft.
+Sector 19-87 sq. ft.
+
+Difference 11-93 sq. ft.
+a
+
++8489.
+
+to. The area of a sector of a circle is 19-87 sq. ft., and
+the area in the triangle below the chord of such sector is
+9°355 sq. ft. What is the area of the segment above the
+triangle? Ans. 10+515 sq. ft.
+
+11. A cylindrical boiler of the Lancashire type is 30 ft.
+in length by 9g ft. in diameter; the two flues which extend
+from end to end of the boiler are each 3 ft. 5 in. in diameter.
+If the volume above the level of the water in the boiler is
+315+45 cu. ft. (10-515 sq. ft. x 30 ft.), calculate the approxi-
+mate number of gallons of water in the boiler, and the
+volume occupied by it.
+
+Ans.
+Vol. of boiler — vol. of tubes ~— vol. of segment = cu. ft.
+19088 ~— 550 — 315 °45 = 1042+55.
+
+1042°55 X 6-25 = 6516 gall.
+
+=== PAGE 62 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.87% (Good) ===
+118 TEXTILE MATHEMATICS
+
+Chapter XI, pp. 65-69
+
+1. A spur-wheel has 120 teeth; if the diametral pitch
+is 6, what is the diameter of the wheel?
+Ans. 20 in.
+
+2. A wheel of ro in. diameter has 6 teeth in 3-1416 in.
+of the pitch circle. How many teeth are there in the wheel?
+Ans. 60.
+
+3. The diameter of the pitch circle of a wheel with 60
+teeth is 10 in. Find the circular pitch and the diametral
+pitch. | Ans. +5236 in.; 6.
+
+4. If cast-iron moulded gear-wheels should not have a
+rim-speed (taken at the pitch circle) greater than 1000 ft.
+per minute, what is the largest number of teeth of No. 4
+pitch required to run at 200 r.p.m.
+
+Ans. 76+4, i.e. 76 teeth.
+
+5. The crank-shaft pinion of a loom has 26 teeth, No. 3
+pitch, and gears with the bottom or low shaft-wheel of 52
+teeth. Find the distance between the shafts, centre to
+centre. Ans. 13 in.
+
+6. A spur-wheel of 96 teeth, 14 in. circular pitch, runs
+at 100 r.p.m. Find the speed at the pitch circle in feet
+per minute. Ans. 1200 ft. per minute. |
+
+7. Deduce a rule for converting diametral (or Man-
+chester) pitch into circular (or true) pitch. Use it to find
+the equivalent in circular pitch of No. 2 diametral pitch.
+
+Tv
+
+Ans. Py = 1+5708 circular pitch.
+
+c
+
+8. The overall or outside diameter (at points of teeth)
+of a spur-wheel = Nia, where N is the number of
+@
+teeth, and P, is the diametral pitch. Find the outside
+diameter of a spur-pinion of 18 teeth, 11 in. circular
+pitch. Ans. 7+958 in.
+
+EXERCISES 119
+
+Chapter XII, pp. 69-75
+
+1. The weights and dimensions of three different kinds
+of bales containing cotton fibre are:
+I = Indian: 396 Ib. 48 in. X 20 in. X 18 in.
+E = Egyptian: 720 lb. 51 in. X 31 in. X 22 in.
+B = Brazilian: 220 1b. 49 in. X 20 in. X 18 in.
+From the above particulars, calculate: __
+1. The volume in cubic feet occupied by each.
+Ans. 1=10. E=20+13. B= 10-21.
+2. Their relative densities in pounds per cubic foot.
+‘ Ans. 1 = 39:6. E = 35-77. B= 21-55.
+3. The specific gravity of the cotton in the baled state.
+Nore.— Use 9965 oz. per cubic foot of water.
+Ans. I = +6357. E = +5744. B= +3459.
+
+4. The weight of each kind carried per ton rate, 1 ship-
+ping ton reckoned equal to 4o cu. ft.
+
+Ans. 1 = 14-143 cwt. E = 12-775 cwt. B = 7-696cwt.
+
+2. A ring spinning-frame packed for shipment weighs
+
+147 cwt. and measures 500 cu. ft. If 4ocu. ft. = 1 shipping
+
+ton, will the freight be charged on deadweight or measure-
+ment? Ans. 147 cwt. = 7 tons, 7 cwt. by weight.
+
+500 cu. ft.
+
+40
+Freight would be charged by the latter.
+
+= 12} tons, by measurement.
+
+3. The inside measurements of a rectangular tank are:
+15 ft. long, to ft. broad, and 5 ft. deep. How many
+gallons of water will it hold, if 6} gall. occupy 1 cu. ft.
+
+Ans. 46874 gall.
+
+4. The tank mentioned in Exercise 3 is to be sunk level
+with the ground. How many cubic yards must be ex-
+cavated if the sides, ends, and bottom are 3 in. thick?
+What weight of earth in tons will be removed, if its
+density is go Ib. per cubic foot.
+
+Ans. 31°65 cu. yd. 34+33 tons.
+
+5. A farina size or starch mixture equal to 236 gall. is made
+from 126 lb. of farina, 7 lb. of gloy, and 200 gall. of water.
+What is the probable specific gravity of the starch mixture?
+Take 1 gall. of water = 10 |b. Ans. +9038 s.g.
+
+=== PAGE 63 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 89.68% (Good) ===
+120 TEXTILE MATHEMATICS
+
+6. Textile machinery is packed for shipment in 6 cases
+of the following dimensions:
+
+(1) 4 6” x 3 2” x 2! 6" (4) 6’ o” x 2’ 4” x 2! 2!
+
+(2) 5 5” x 3 Io’ x 2’ 4” (5) 17’ 1” x 1’ 5” x 1’ I 1”
+
+(3) 5 5” x 3 10" x 2’ 7” (6) 15) 4” x 1’ 4” x 1’ 8”
+Find the shipping weight when 40 cu. ft. = 1 shipping
+ton. Ans. 6+45 tons.
+
+Chapter XIII, pp. 76-84
+
+1. A warp-winding bobbin has 4-in. diameter flanges,
+1-in. diameter barrel, and is 5} in. between the flanges.
+When the bobbin is just full, i.e. the yarn level with the
+flanges, it contains 24 leas of 16° bleached flax or linen
+yarn. Calculate the apparent number of cubic inches of
+yarn on the bobbin. Use t = 3-1416.
+
+Ans. 67:74 cu. in. 67+75 cu. in. by logs.
+
+2. If the bobbin mentioned in Exercise 1 holds 14 Ib. of
+yarn, find the specific gravity of the yarn in the wound
+state, taking 1 cu. ft. of water to weigh 996-5 oz.
+
+Ans. +6142.
+
+3. Find a formula for determining the whole area of a
+- hollow cylinder. Use it to find the weight of sheet-lead,
+zg in. thick, required to cover completely.a hollow cylinder
+open at both ends. The external diameter of the cylinder
+is 24 in., the thickness is 2 in., and the length is 48 in.
+The lead weighs +406 Ib. per cubic inch.
+
+Ans. (D +d) (2+ Ra?@
+
+aes 175°4 Ib.
+
+4. The worker of a flax card is 5 ft. 11 in. wide between
+its flanges, and 5 in. in diameter. Find the length of card
+clothing, or filleting, 2 in. wide required to cover its
+surface. Ans. 46-47 ft. or 46 ft. 52 in.
+
+5. The pressing-roller of a jute drawing-frame measures
+8 in. diameter by 6 in. wide. Neglecting overlap, find
+the area in square inches of the leather required to cover
+completely its curved surface. Use wr = 3+1416.
+
+Ans. 150+7968 sq. in.
+
+6. The bore of a drain-pipe from a washing-machine is
+3 in. diameter; if the water passes through it at the rate
+
+EXERCISES 121
+
+of 1 ft. per second, how many gallons will it discharge
+
+.per hour? Ans. 1104+48 gall.
+
+Chapter XIV, pp. 84-105
+
+1. The separator of a dust-extraction plant is made in
+two parts: a cylindrical tube, 1o ft. diameter by 3 ft. deep,
+and a truncated cone (or frustum) 1o ft. diameter at one
+end, 18 in. diameter at the other, and vertical height 12 ft.
+Find its capacity in cubic feet. Ans. 603°9 cu. ft.
+
+2. Find the number of square feet of galvanized iron in
+the above separator, making no allowances for waste in
+cutting, joints, &c. Ans. 324°2 Sq. ft.
+
+3. On a horizontal line AB as diameter, and to any
+suitable scale, construct a semicircle of 30 in. radius. At
+right angles to AB measure 13 in., and through this point
+draw a chord CD parallel to AB. At a further distance
+of 11 in. above CD draw a second parallel chord EF,
+leaving a segment 6 in. high. Let the semicircle represent
+the elevation of a hemisphere. Measure CD and EF very
+carefully indeed. Then use the various formule discussed
+in Chap. XIV, and prove, by substitution, that the volume of
+the hemisphere equals the sum of the volumes of the two
+zones and the segment.
+
+N.B.—A slight difference may be found which will be
+due to inaccuracies of measurement.
+
+4. An army bell-tent has dimensions as in Fig. 39.
+Find its capacity, and the number of cubic feet of air-space
+available for each of the 8 men who occupy it.
+
+Ans. 314°16 cu. ft. 39-27 cu. ft. per person.
+
+5. The following four expressions appear in different
+places for the value of the volume of a segment. Prove
+that they are of equal value. » = radius; d = diameter;
+
+A = height.
+h
+1) th?(r — =).
+(1) wh (7 5)
+(2) +5236/°(3d — 2h). |
+(3) (37h* — 2).
+
+ah?
+
+(4) 3 8" — h).
+
+=== PAGE 64 | METHOD: ocr | STATUS: ocr_success | OCR_CONF: 85.34% (Good) ===
+122 TEXTILE MATHEMATICS
+6. If the formula for the volume of a segment is
+2
+
+wh" (gr — h), prove that when / is equal to the diameter,
+
+or twice the radius, the above formula assumes that for
+a sphere, i.e. tees.
+
+7. The formula for the volume of a sphere = tr
+
+The formula for the volume of a hemisphere = aes,
+
+Volume of hemisphere — volume of zone = volume of
+segment.
+
+If the formula for the volume of a zone be
+*n(r — h) [37° — (x — 4),
+3
+prove that:
+
+2 t 2 (r— hy? = TH r—h).
+eT tl — Isr (r — h)?] 3 3 n)
+
+8. An ordinary galvanized-iron bucket is 9 in. deep,
+12 in. diameter at the top, and 7} in. diameter at the
+bottom. How many gallons of water will it hold when
+filled to the top? Ans. 2+474 gall.
+

@@ -1,0 +1,18 @@
+{
+  "document_id": "DOC_008",
+  "document_name": "textile-mathematics-thomas-woodhouse-and-alexander-brand-7957 (1).pdf",
+  "is_duplicate": true,
+  "duplicate_of": "DOC_007",
+  "include_in_index": false,
+  "processing_status": "Duplicate - Excluded",
+  "page_count": 64,
+  "repeating_headers_detected": [],
+  "repeating_footers_detected": [],
+  "total_header_footer_lines_removed": 0,
+  "total_cleaned_words": 0,
+  "total_cleaned_chars": 0,
+  "ocr_pages_incorporated": [],
+  "cleaned_text_file": "data/processed/cleaned_text/DOC_008_cleaned.txt",
+  "cleaned_metadata_file": null,
+  "pages": []
+}

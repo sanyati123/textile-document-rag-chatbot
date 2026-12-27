@@ -1,0 +1,99 @@
+{
+  "built_at": "2026-12-27T00:19:34.047593",
+  "updated_at": "2026-12-27T00:19:34.047603",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "index_type": "IndexFlatIP (cosine similarity on L2-normalized vectors)",
+  "chunk_size": 800,
+  "chunk_overlap": 150,
+  "indexed_documents_count": 9,
+  "indexed_document_ids": [
+    "DOC_001",
+    "DOC_002",
+    "DOC_003",
+    "DOC_004",
+    "DOC_005",
+    "DOC_006",
+    "DOC_007",
+    "DOC_009",
+    "DOC_010"
+  ],
+  "indexed_documents": [
+    "DOC_001: 124. Textile Handbook-1.pdf",
+    "DOC_002: BAPARTIII-SILK.pdf",
+    "DOC_003: CEK_Chap_7_Processing_From_Gin_To_Fabric.pdf",
+    "DOC_004: introduction-to-textile-fibres-various-authors.pdf",
+    "DOC_005: natural-materials-for-the-textile-industry-alain-stout.pdf",
+    "DOC_006: textile-manufacturing-processes-faheem-uddin-7956.pdf",
+    "DOC_007: textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf",
+    "DOC_009: textile-technology-various-authors.pdf",
+    "DOC_010: textile-yarns-cotton-incorporated-7958.pdf"
+  ],
+  "total_chunks": 1414,
+  "excluded_documents": [
+    "DOC_008 (textile-mathematics-thomas-woodhouse-and-alexander-brand-7957 (1).pdf)"
+  ],
+  "skipped_pages_count": 10,
+  "skipped_pages": [
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 2,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 4,
+      "reason": "explicitly excluded poor/failed OCR page (DOC_006 p.4)"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 5,
+      "reason": "explicitly excluded poor/failed OCR page (DOC_006 p.5)"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 8,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 10,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 12,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 14,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 16,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 64,
+      "reason": "excluded source_type='empty'"
+    },
+    {
+      "document_id": "DOC_006",
+      "document_name": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "page_number": 82,
+      "reason": "excluded source_type='empty'"
+    }
+  ]
+}

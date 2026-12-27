@@ -1,0 +1,736 @@
+DOCUMENT_ID: DOC_003
+DOCUMENT_NAME: CEK_Chap_7_Processing_From_Gin_To_Fabric.pdf
+PROCESSING_STATUS: Success
+INCLUDE_IN_INDEX: True
+CLEANED_WORDS: 3097
+================================================================================
+
+=== PAGE 1 | SOURCE: pymupdf ===
+CHAPTER
+Processing: from Gin to Fabric
+This work by Cotton Australia is
+licensed under a Creative
+CommonsAttribution-NonComm
+ercial 4.0 International License.
+
+=== PAGE 2 | SOURCE: pymupdf ===
+GINNING
+Cotton gins are factories that complete the first stage of
+processing cotton – separating the lint from the seed. Gin is
+short for en-“gin”. In Australia gins are located in cotton
+areas to avoid costly transport.
+Before the gin was invented, the lint and seed were separated
+by hand. It took one person a whole day to separate only half
+a kilo of the lint from the cottonseed. Modern gins can separate
+and bale about 230,000 kilograms of cotton in one day.
+
+THE GINNING PROCESS
+The seed cotton arrives at the gin in round bales or modules.
+The first step in the ginning process is where the cotton is
+vacuumed into tubes that carry it to a dryer. Cotton must be
+ginned with a moisture level of 5%. The cotton is dried out
+if it is too wet or water is added if it is too dry to ensure the
+correct moisture level. Next, the cotton goes through several
+stages of cleaning equipment to remove leaf trash, sticks,
+dirt and other foreign matter.
+After cleaning, the cotton is then ready for separation in the gin
+stand. The gin stand removes the seed from the lint. In Australia,
+most cotton is ginned with saw gins where fast moving circular
+saws grip the fibres and pull them through narrow slots.
+The raw fibre, now called lint, has any remaining trash removed
+and makes its way through another series of pipes to a press
+where it is squashed into bales under very high pressure.
+Each bale weighs 227kg. Samples are taken from each bale
+for classing and the bales are wrapped in stretchy white cotton
+fabric to protect the lint. They are now ready for transport to
+one of the ports for shipping into overseas markets.
+Cotton being fed
+into the gin
+photo by Andrew Patton
+Gin is short
+for en-“gin”
+
+•LOCATION
+
+OF COTTON
+
+GINS
+Cotton is pressed under
+very high pressure by
+a bale press into bales
+weighing 227kg each
+Cotton gins like
+this one are mostly
+located in cotton
+regions to cut
+transport costs
+
+=== PAGE 3 | SOURCE: pymupdf ===
+THE SEEDS MAKE UP ABOUT
+
+55% OF THE SEED COTTON WEIGHT
+THAT COMES FROM THE FARMS.
+
+THEY ARE VERY VALUABLE AND
+
+ARE USED FOR A VARIETY OF
+
+PRODUCTS SUCH AS OIL, PLASTICS,
+
+STOCK FEED, COSMETICS AND
+
+MARGARINE. THEY MIGHT ALSO
+
+BE USED AS SEEDS FOR THE NEXT
+COTTON CROP.
+
+PRODUCTS FROM GINNING
+WHEN THE SEED COTTON IS PROCESSED IN THE GIN, THREE PRODUCTS RESULT — COTTONSEED, LINT AND TRASH.
+
+SEED
+Fuzzy Seed
+
+LINT MAKES UP APPROXIMATELY
+
+35% OF THE SEED COTTON
+
+WEIGHT. ONCE THE LINT HAS
+
+BEEN SEPARATED IT IS COMPACTED
+
+INTO BALES FOR EASY
+
+TRANSPORTING. THE COTTON
+
+BALES ARE THEN MOSTLY
+
+TRANSPORTED DIRECTLY TO
+
+AUSTRALIAN PORTS FOR EXPORT
+
+TO OTHER COUNTRIES TO FURTHER
+PROCESS (SPIN) THE COTTON.
+Cotton Lint
+photo by Pete Johnson
+Bales of Lint
+
+THE REMAINING 10% OF THE SEED
+
+COTTON IS CLASSED AS WASTE
+
+PRODUCT OR TRASH. COTTON
+
+FIBRE WASTE CAN BE USED
+
+IN ETHANOL MANUFACTURING
+
+OR IN PRODUCTS THAT CLEAN UP
+
+OIL SPILLS. IT CAN ALSO BE USED
+AS A FERTILISER.
+Cotton Trash
+
+LINT
+
+TRASH
+
+=== PAGE 4 | SOURCE: pymupdf ===
+TRADITIONAL
+
+CLASSING
+
+METHOD
+The more traditional method of testing cotton quality involves using specially
+trained ‘classers’ who manually examine the cotton fibres. This testing involves
+the classer taking a sample from each bale of cotton and assessing it by:
+Colour (bright or dull, white or grey)
+Trash content (the amount of stalk, leaf or dirt)
+Character (whether the sample has a smooth or lumpy appearance)
+Staple (length of fibre)
+Strength of the fibres
+Manual classers still largely determine the leaf, extraneous matter and preparation
+grades of cotton.
+Sunflower seed
+Soybean
+Raspeseed
+Cottonseed
+Peanut
+
+COTTONSEED VERSUS OTHER OILSEEDS
+World Oilseeds Production
+source: USDA
+500
+450
+400
+350
+300
+250
+200
+150
+100
+50
+0
+2003/04
+2004/05
+2005/06
+2006/07
+2007/08
+2008/09
+2009/10
+2010/11
+2011/12
+2012/13
+Million of tons
+Cottonseed is separated from the
+lint during the ginning process.
+Before the seed can be crushed for
+oil extraction or used for planting
+future crops, it must be delinted.
+This means removing any excess
+lint still attached to the seed.
+These final short fibres (linters) are
+used to make many industrial and
+domestic products.
+After the linters are removed, the hull (the hard
+shell covering the seed) is removed. Inside the
+hull is the kernel – the really valuable part of the
+seed. To produce oil, the kernels are flattened
+using rollers and then cooked at very high
+temperatures.
+The kernels are squeezed and crushed and the
+oil flows out. This oil is then processed and
+refined further, turning it into a light yellow,
+tasteless, odourless oil. Cottonseed oil is used in
+the manufacture of products such as vegetable
+oil, margarine, soap and cosmetics.
+The excess hulls and leftover kernels can be
+used to feed animals such as pigs, cattle and
+poultry.
+
+PROCESSING
+
+COTTONSEED
+
+AFTER THE COTTON IS
+
+GINNED, A SAMPLE IS
+
+TAKEN FROM EACH BALE
+
+AND SENT AWAY
+
+TO CLASSING ROOMS TO
+
+HAVE IT GRADED FOR ITS
+
+QUALITY. THE COTTON
+
+FIBRE IS SORTED INTO
+
+DIFFERENT QUALITY-BASED
+GRADES (OR CLASSES).
+
+THE HIGHER THE CLASS,
+
+THE BETTER THE QUALITY
+
+OF THE COTTON FIBRE,
+
+AND THE HIGHER THE PRICE
+THAT WILL BE PAID.
+
+CLASSING
+Andrew Hammond, cotton classer, Dunavant Enterprises
+
+=== PAGE 5 | SOURCE: pymupdf ===
+● MEDIUM
+41%
+
+● LOWER
+4%
+
+● LOW
+11%
+
+● PREMIUM 24%
+
+● HIGH
+20%
+
+MODERN CLASSING
+
+METHOD -
+
+HVI TESTING
+High Volume Instrument (HVI) testing is a machinebased method that can quickly and accurately
+check the quality and exact value of cotton fibres.
+The technique originated in the USA and Australian
+companies have also contributed to the world’s
+knowledge about HVI testing.
+An HVI test print-out includes information relating to
+the following areas:
+Colour grade (relating to any visible impurities
+and the degree of whiteness)
+Length (the price of cotton is roughly
+proportional to staple length. Australian crops
+typically produce 28mm (1.15 inch) staple if
+irrigated, but shorter from a dryland crop).
+Micronaire (the fineness of the cotton that affects
+how quickly it can be spun)
+Trash and dust (the number of trash and dust
+particles that are in the cotton)
+Strength (if the cotton is stronger it can be used
+in smaller quantities)
+Length (fibre length)
+At the end of the classing process each 227kg bale
+of cotton carries a classing description. This grade
+will decide whether the cotton is sold for a higher
+or lower price, known as premium or discount.
+
+THE QUALITY
+
+OF THE AUSTRALIAN
+
+COTTON CROP
+Grading categories are set in each
+individual country and are revised and
+updated, usually on an annual basis.
+In Australia, the classing grades are
+determined by the Australian Cotton
+Shippers Association.
+Australia has an enviable reputation on
+the world market as a reliable supplier
+of very high quality cotton, and can
+command a premium price for this
+reason. A recent study found new
+varieties from CSIRO’s cotton plant
+breeding program had improved yield,
+HVI quality and are showing superior
+textile performance attributes.
+HVI Classing machinery
+can accurately test for
+a number of cotton
+quality parametres
+
+=== PAGE 6 | SOURCE: pymupdf ===
+SHIPPING
+
+THE COTTON
+
+TO MARKET
+Once the cotton is ginned and pressed into bales it is
+loaded on to trucks and trains and sent to port for shipping,
+mostly to overseas markets. Over 99% of Australia’s
+cotton is sent overseas, with only a very small spinning
+industry left in Australia – it’s almost non-existent.
+
+SHIPPING
+
+THE COTTON
+
+TO MARKET
+Once the cotton is ginned and pressed into bales it is
+loaded on to trucks and trains and sent to port for shipping,
+mostly to overseas markets. Over 99% of Australia’s
+cotton is sent overseas, with only a very small spinning
+industry left in Australia – it’s almost non-existent.
+
+SPINNING TO
+
+PRODUCE YARN
+
+OPENING, BLENDING
+
+AND CLEANING
+The bales are laid down in a row (called a
+laydown), opened and blended through a range of
+machines. This ensures a consistent blend of
+fibres. The blended fibre is then put through more
+machines to loosen the fibre tufts and to remove
+leaf, sticks, boll parts, bark and seed fragments.
+Historically, cotton was spun by hand using spinning wheels – this
+practice is no longer used to produce commercial quantities of cotton
+yarns, but the method is still practiced as an artisan craft by some.
+Cotton arrives at a spinning mill in bales. Most often these mills
+process a range of different types of fibres including cotton and
+man-made fibres including polyester and nylon.
+At the textile mill, the cotton is put through a number of processes,
+depending on the setup in the spinning mill and the desired quality
+of the yarn to be produced.
+Australia is the fourth
+largest exporter of
+cotton in the world
+Cotton is warehoused
+before it is shipped
+The main ports for Australian cotton are in Brisbane and
+Sydney. The cotton bales are warehoused, and once
+they’re sold and ready to be shipped are loaded into
+large shipping containers.
+The main customers for Australian cotton are spinning
+mills located in south east Asia – China is Australia’s
+largest buyer of cotton.
+Cotton Carding Machine
+1
+
+CARDING
+Next, the fibre is fed into a carding machine which
+is often referred to as “the heart of the spinning
+mill.” The carding machine individualises, aligns
+and further cleans the fibres before pulling them
+into a single, continuous, loose rope called sliver.
+2
+Nan Yang Textile Mills
+Opening Cleaning
+Cotton Carding
+
+=== PAGE 7 | SOURCE: pymupdf ===
+DRAWING
+Drawing is the process where the fibres are
+blended, straightened and the number of fibres
+reduced to achieve a desired density. It also
+improves the evenness of the sliver.
+3
+
+COMBING
+This process removes any final waste from the
+cotton and makes it finer, stronger, smoother and
+more uniform compared to carded yarns. Combed
+yarns are also more expensive than carded yarns
+because there’s an extra processing step and
+there’s more waste.
+4
+Carded yarn
+Combed yarn
+
+ROVING
+In preparation for ring spinning, the sliver is
+condensed into a finer strand know as a roving,
+before it can be spun into yarn. The roving frame
+draws out the sliver to a thickness of a few
+millimetres and inserts a small amount of twist to
+keep the fibres together. This is then wound on to
+a bobbin in readiness for spinning yarn.
+5
+
+SPINNING
+There are three main spinning systems used
+commercially to produce cotton:
+
+RING SPINNING
+Ring spinning was perfected as a process by
+the end of the 19th Century. There are
+currently 213 million ring spindles installed
+worldwide that account for about 60% of all
+short-staple yarn production.
+Ring spinning draws out the roving and
+inserts a twist into the fibres by a rotating
+spindle and winding the yarn onto a bobbin
+simultaneously. It’s a comparatively
+expensive process due to slower production
+speeds and additional processes.
+
+ROTOR SPINNING
+(also known as open-end spinning)
+This was introduced in the mid-1960s.
+Today, there are over 9 million rotors installed
+world-wide which account for about 30% of
+short-staple yarn production.
+Sliver is fed into the machine and combed and
+individualised by the opening roller. The fibres
+are then deposited into the rotor where air
+current and centrifugal force deposits them
+along the groove of the rotor where they are
+evenly distributed. The fibres are twisted
+together by the spinning action of the rotor,
+and the yarn is continuously drawn from the
+centre of the rotor. The resultant yarn is cleared
+of any defects and wound onto packages.
+6
+
+AT THE TEXTILE MILL,
+
+THE COTTON IS PUT
+
+THROUGH A NUMBER OF
+
+PROCESSES, DEPENDING ON
+
+THE SETUP IN THE SPINNING
+
+MILL AND THE DESIRED
+
+QUALITY OF THE YARN
+TO BE PRODUCED.
+Photo courtesy of CSIRO and FIBREpak
+Drawing
+Ring Spinning
+Rotor Spinning
+
+=== PAGE 8 | SOURCE: pymupdf ===
+AIR-JET
+
+SPINNING
+This was developed in the 1960s but was
+not commercially successful until the
+1980s. There are currently about 500,000
+airjet spinners installed world-wide.
+Sliver is fed into the machine and is further
+drawn out to the final count and twist is
+inserted by means of a rotating vortex of
+high pressured air. The resultant yarn is
+cleared of any defects and wound onto
+packages ready for use in fabric formation.
+(These spinning processes are summarised from the
+FIBREpak, a guide to improving Australian Cotton
+Fibre Quality)
+Figure 1, 2 and 3 – courtesy of short Staple Manufacturing,
+McCreight, Feil, Bosterbaugh and Backe and FIBREpack
+
+MANUFACTURING
+
+FABRICS
+
+AFTER THE COTTON LINT HAS BEEN SPUN
+
+INTO YARN IT IS THEN WOVEN OR
+KNITTED INTO FABRIC.
+Woven Fabrics
+Weaving is the oldest method of making yarn into
+fabric. While modern methods are more complex
+and much faster, the basic principle of interlacing
+yarns remains unchanged.
+Weaving is done on a machine called a loom. Before
+the weaving can start, the loom needs to be set up
+with warp yarn. Warp yarn runs up and down the
+loom. Weft yarn is then woven (or sewn) over and
+under the warps from side to side. A torpedo-like
+implement at very high speeds does the weaving
+and can produce an almost endless variety of
+fabrics. Some of these machines carry the yarns
+across the loom at rates in excess of 2,000 meters
+per minute! The resulting fabric is particularly strong.
+There are three basic weaves with numerous
+variations, and cotton can be used in all of them.
+The plain weave, in which the filling is alternately
+passed over one warp yarn and under the next, is
+used for gingham, percales, chambray, batistes and
+many other fabrics.
+The twill weave, in which the yarns are interlaced to
+form diagonal ridges across the fabric, is used for
+sturdy fabrics like denim, gabardine, herringbone
+and ticking.
+The satin weave, the least common of the three,
+produces a smooth fabric with high sheen.
+Used for cotton sateen, it is produced with fewer
+yarn interlacings and with either the warp or filling
+yarns dominating the “face” of the cloth.
+1
+
+=== PAGE 9 | SOURCE: pymupdf ===
+FABRIC
+
+FINISHING
+Most fabrics are finished to make them look and feel more
+attractive. This is the final step in the manufacturing process.
+Cotton fabrics, as they come from the loom in their rough,
+unfinished stages, are known as greige goods. Most undergo
+various finishing processes to meet specific end-use requirements.
+Some mills, in addition to spinning and weaving, also dye or print
+their fabrics and finish them. Others sell greige goods to converters
+who have the cloth finished in independent plants.
+Cotton finishing processes are numerous and complex, reflecting
+today’s tremendous range and combination of colours, textures
+and special qualities. In its simplest form, finishing includes cleaning
+and preparing the cloth, dyeing or printing it and then treating it to
+enhance performance characteristics.
+There are literally hundreds of ways to finish off cotton fabrics to
+change its look and feel. More than one finish can be applied to a
+single cotton fabric and there are more innovations introduced all
+the time.
+Some examples of cotton finishes include:
+
+SCOURING
+this process removes microdust
+
+BLEACHING
+this produces an off-white colour
+
+GASSING
+this produces a smooth finish to the
+fabric
+
+STENTERING
+this prevents the shrinkage and
+wrinkling of knitted or woven fabrics
+
+SANFORISING
+this prevents the shrinkage of woven
+fabrics
+
+CALENDERING
+fabric is given a final press to produce
+different effects
+
+DYEING
+colour can be added to the yarn
+or the fabric. Fabric can also be printed
+to apply colours and patterns
+
+PERMANENT PRESS
+this finish prevents the need for frequent
+ironing
+
+WATER REPELLENCY
+this finish ensures water is repelled not
+absorbed
+
+FIRE RETARDANT
+finishes such as cotton proban
+
+KNITTED
+
+FABRICS
+Knitting fabric from cotton yarn is a
+simpler process than weaving. Knitting
+involves forming loops with one or more
+single continuous yarns and joining each
+loop to its neighbours to form a fabric
+that’s stretchy, like t-shirt material.
+Lengthwise rows of loops, comparable to
+the warp yarn in woven goods, are called
+wales. Crosswise rows, comparable to
+filling yarns, are known as courses.
+Most cotton is knit on circular machines
+which have needles fixed to the rim of
+a rotating cylinder. As the cylinder turns,
+the needles work their way from stitch to
+stitch producing a tubular fabric.
+Depending on the width of fabric desired,
+a modern knitting machine might use over
+2,500 needles. The number of needles
+varies according to the type of machine
+used and the fabrics produced.
+The flat knitting machine is another basic
+type. Designed with a flat bed, it has
+dozens of needles arranged in a straight
+line and produces a knit fabric that is
+flat, similar to woven fabric. A flat knitting
+machine makes over one million stitches
+a minute, and can be set to drop or
+add stitches automatically in order to
+narrow or widen the fabric at certain
+points to conform to specific shapes.
+Knitting machines can be programmed
+to produce a wide variety of fabrics
+and shapes.
+Cotton is woven into
+long reams of fabric
+
+MOST FABRICS ARE
+
+FINISHED TO MAKE
+
+THEM LOOK AND FEEL
+MORE ATTRACTIVE.
+
+THIS IS THE FINAL STEP
+
+IN THE MANUFACTURING
+PROCESS.
+Weaving
+This work by Cotton Australia is
+licensed under a Creative Commons
+Attribution 3.0 Unported License.
+
+=== PAGE 10 | SOURCE: pymupdf ===
+Warping
+Raw Cotton
+Fibre Preparation
+Yarn
+Formation
+Fabric
+Formation
+Wet
+Processing
+Fabrication
+Spinning
+Knitting
+Preparation
+Dyeing
+Finishing
+Cutting
+Sewing
+Sizing
+Weaving
+Printing
+Finished Goods
+
+GENERAL STEPS
+
+IN MANUFACTURING
+
+COTTON TEXTILE GOODS
+Fact Sheet: Processing, Exporting
+and Marketing Australian Cotton
+FIBREpak: A guide to improving
+Australian Cotton Fibre Quality
+This is textile dyeing
+machinery, one of the
+many finishes that can
+be applied to cotton
+Cotton is the world’s most widely
+used natural fibre and still the
+undisputed “king” of the global
+textiles industry
+photo by Hayley Caccianiga
+
+=== PAGE 11 | SOURCE: pymupdf ===
+CASE STUDY:
+
+THE STORY
+OF
+
+DENIM
+
+A BRIEF
+
+HISTORY
+
+OF DENIM
+Denim was first made in the
+16th Century at a place called Nimes
+in France. The name ‘denim’ comes
+from the French words ‘serge de Nimes’
+(fabric of Nimes). Indian sailors were
+wearing a similar fabric at about the
+same time. It is also said that Columbus
+was using denim sails when he first
+discovered America.
+For a few hundred years denim was
+mainly used as durable work clothing.
+Around the 1940s denim started to be
+used in different clothing forms such as
+wet weather gear and sports clothes.
+It was not until the 1970s that denim
+started to become fashionable,
+particularly with American youth.
+Cool denim facts
+The making of Denim at Cone Mills
+for Self Edge Jeans
+
+=== PAGE 12 | SOURCE: pymupdf ===
+Case Study: Storm Denim Technology, new ways with denim
+
+ONE BALE OF
+
+COTTON
+
+CAN MAKE
+
+266 PAIRS
+
+OF DENIM JEANS
+The making of weSC Denim Jeans – cutting,
+sewing, stitching and manual treatment
+Momatoro Jeans Japan
+

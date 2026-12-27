@@ -1,0 +1,146 @@
+[
+  {
+    "question_id": "Q01",
+    "category": "Category A - Direct",
+    "question": "What moisture level is required for cotton during ginning, and what happens if the cotton is too wet or too dry?",
+    "expected_answer": "Cotton must be ginned at a moisture level of 5%. If it is too wet it is dried out, and if it is too dry water is added to reach the correct moisture level before cleaning and seed separation in the gin stand.",
+    "expected_source_documents": ["CEK_Chap_7_Processing_From_Gin_To_Fabric.pdf"],
+    "expected_document_ids": ["DOC_003"],
+    "expected_page_numbers": [2],
+    "expected_answer_available": true,
+    "key_facts": ["5%", "dried", "water is added", "moisture"]
+  },
+  {
+    "question_id": "Q02",
+    "category": "Category A - Direct",
+    "question": "Which silkworm produces commercial silk, what does it feed on, and how are the silk filaments formed?",
+    "expected_answer": "Commercial silk is produced by the cultivated silkworm Bombyx mori, which feeds on mulberry leaves. When fully grown, silk fluid issues from two openings on its head called spinnerets, hardening on contact with air into two long fibres stuck together with silk gum.",
+    "expected_source_documents": ["BAPARTIII-SILK.pdf"],
+    "expected_document_ids": ["DOC_002"],
+    "expected_page_numbers": [1],
+    "expected_answer_available": true,
+    "key_facts": ["Bombyx mori", "mulberry", "spinneret", "silk gum"]
+  },
+  {
+    "question_id": "Q03",
+    "category": "Category A - Direct",
+    "question": "According to Textile Mathematics, what does a No. 8 yarn mean for cotton, linen (flax), and jute?",
+    "expected_answer": "For cotton, No. 8 yarn means 8 hanks of 840 yards each weigh 1 lb. For linen or flax, 8 leas of 300 yards each weigh 1 lb. For jute, 14,400 yards should weigh 8 lb.",
+    "expected_source_documents": ["textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf"],
+    "expected_document_ids": ["DOC_007"],
+    "expected_page_numbers": [4],
+    "expected_answer_available": true,
+    "key_facts": ["840", "300", "14,400", "1 lb"]
+  },
+  {
+    "question_id": "Q04",
+    "category": "Category A - Direct",
+    "question": "In open-end rotor spinning, what controls the yarn count and twist, and how do open-end yarns compare to ring-spun yarns?",
+    "expected_answer": "The rate of feeding the sliver into the open-end rotor controls the yarn count/size, while the delivery roller speed relative to constant rotor rotation controls the twist (slower delivery puts more twist). Open-end spun yarns are more uniform and have less torque than ring-spun yarns, though wrapper fibres can give a harsher hand.",
+    "expected_source_documents": ["textile-yarns-cotton-incorporated-7958.pdf"],
+    "expected_document_ids": ["DOC_010"],
+    "expected_page_numbers": [16],
+    "expected_answer_available": true,
+    "key_facts": ["feed", "delivery", "uniform", "less torque"]
+  },
+  {
+    "question_id": "Q05",
+    "category": "Category A - Direct",
+    "question": "What is the difference between a distinct (clear) shed and an indistinct (unclear) shed in weaving?",
+    "expected_answer": "In an indistinct (unclear) shed, vertical movement of all healds is the same, causing different top shed line positions and higher risk of shuttle abrasion and collision. In a distinct (clear) shed, vertical movement varies by heald position (minimum nearest the cloth fell, maximum at the last heald) so the top shed line in front is the same.",
+    "expected_source_documents": ["textile-technology-various-authors.pdf"],
+    "expected_document_ids": ["DOC_009"],
+    "expected_page_numbers": [41],
+    "expected_answer_available": true,
+    "key_facts": ["vertical movement", "top shed line", "abrasion", "cloth fell"]
+  },
+  {
+    "question_id": "Q06",
+    "category": "Category B - Multi-Document",
+    "question": "Trace cotton processing from seed cotton ginning through bale opening, blending, cleaning, and yarn spinning operations.",
+    "expected_answer": "Seed cotton arrives at the gin in round bales or modules, is dried/conditioned to 5% moisture, cleaned, and separated in the gin stand to remove seeds from lint before baling. At the spinning mill, bales are laid down, opened, blended, and cleaned of leaf, sticks, bark, and seed fragments, then pass through continuous mechanical operations including carding, drawing, roving, and spinning.",
+    "expected_source_documents": [
+      "CEK_Chap_7_Processing_From_Gin_To_Fabric.pdf",
+      "textile-manufacturing-processes-faheem-uddin-7956.pdf"
+    ],
+    "expected_document_ids": ["DOC_003", "DOC_006"],
+    "expected_page_numbers": [2, 6, 7, 20],
+    "expected_answer_available": true,
+    "key_facts": ["gin", "5%", "opening", "blending", "carding", "roving", "spinning"]
+  },
+  {
+    "question_id": "Q07",
+    "category": "Category B - Multi-Document",
+    "question": "Compare natural vegetable and animal textile fibres with man-made synthetic fibres in terms of origin, composition, and examples.",
+    "expected_answer": "Natural fibres come from plants (vegetable fibres such as cotton, jute, flax/linen, coir, mainly composed of cellulose), animals (wool and silk, composed of protein), or minerals. Man-made synthetic fibres are produced chemically in filament form, with major examples including nylon, polyester, acrylic, and spandex.",
+    "expected_source_documents": [
+      "introduction-to-textile-fibres-various-authors.pdf",
+      "textile-manufacturing-processes-faheem-uddin-7956.pdf"
+    ],
+    "expected_document_ids": ["DOC_004", "DOC_006"],
+    "expected_page_numbers": [1, 2, 18, 51],
+    "expected_answer_available": true,
+    "key_facts": ["cellulose", "protein", "polyester", "nylon", "filament"]
+  },
+  {
+    "question_id": "Q08",
+    "category": "Category B - Multi-Document",
+    "question": "Synthesize what the documents state about silk origin, silkworm cultivation, and cocoon handling.",
+    "expected_answer": "Silk cultivation originated in China (attributed to Empress Hsi-Ling-Chi) using the Bombyx mori silkworm feeding on white mulberry leaves. Worms spin cocoons from silk fluid secreted by two spinnerets that solidifies in air, and pupae must be killed at the proper time so the silk thread can be unwound in its entirety for weaving.",
+    "expected_source_documents": [
+      "BAPARTIII-SILK.pdf",
+      "natural-materials-for-the-textile-industry-alain-stout.pdf"
+    ],
+    "expected_document_ids": ["DOC_002", "DOC_005"],
+    "expected_page_numbers": [1, 33, 34],
+    "expected_answer_available": true,
+    "key_facts": ["China", "Bombyx mori", "mulberry", "cocoon", "pupa"]
+  },
+  {
+    "question_id": "Q09",
+    "category": "Category B - Multi-Document",
+    "question": "How are yarn structure and properties (such as spun vs. filament yarns, diameter, hairiness, and strength) connected to woven or knitted fabric production?",
+    "expected_answer": "A textile yarn is a continuous strand of staple or filament fibres arranged for weaving, knitting, or other fabric assembly; spun yarns are hairy, softer, more uneven, and have lower luster than filament yarns. Yarn manufacturing properties such as diameter, hairiness, linear density, permeability, and strength depend on the end-use requirements of the woven or knitted fabric being produced.",
+    "expected_source_documents": [
+      "textile-yarns-cotton-incorporated-7958.pdf",
+      "textile-manufacturing-processes-faheem-uddin-7956.pdf"
+    ],
+    "expected_document_ids": ["DOC_010", "DOC_006"],
+    "expected_page_numbers": [2, 20],
+    "expected_answer_available": true,
+    "key_facts": ["staple", "filament", "hairiness", "diameter", "strength", "woven", "knitted"]
+  },
+  {
+    "question_id": "Q10",
+    "category": "Category C - Unavailable",
+    "question": "What is the current market price of gold in India?",
+    "expected_answer": "The available textile documents do not contain sufficient information to answer this question.",
+    "expected_source_documents": [],
+    "expected_document_ids": [],
+    "expected_page_numbers": [],
+    "expected_answer_available": false,
+    "key_facts": []
+  },
+  {
+    "question_id": "Q11",
+    "category": "Category C - Unavailable",
+    "question": "What was the annual revenue and employee headcount of LabhTex Consulting LLP in 2025?",
+    "expected_answer": "The available textile documents do not contain sufficient information to answer this question.",
+    "expected_source_documents": [],
+    "expected_document_ids": [],
+    "expected_page_numbers": [],
+    "expected_answer_available": false,
+    "key_facts": []
+  },
+  {
+    "question_id": "Q12",
+    "category": "Category C - Unavailable",
+    "question": "How does Bitcoin proof-of-work mining compare to Ethereum proof-of-stake consensus?",
+    "expected_answer": "The available textile documents do not contain sufficient information to answer this question.",
+    "expected_source_documents": [],
+    "expected_document_ids": [],
+    "expected_page_numbers": [],
+    "expected_answer_available": false,
+    "key_facts": []
+  }
+]

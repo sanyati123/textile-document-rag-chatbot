@@ -1,0 +1,15 @@
+DOCUMENT_ID: DOC_001
+DOCUMENT_NAME: 124. Textile Handbook-1.pdf
+OCR_AVAILABLE: True
+OCR_AVG_CONFIDENCE: 81.17
+OCR_STATUS_NOTE: Tesseract OCR v5.5.6 available at /opt/homebrew/bin/tesseract
+================================================================================
+
+=== OCR PAGE 36 | STATUS: ocr_success | AVG_CONF: 81.17% | QUALITY: Moderate | WORDS: 6 ===
+Chapter |
+
+TEXTILE
+FIBRES |
+
+i
+

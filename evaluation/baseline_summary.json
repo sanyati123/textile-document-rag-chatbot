@@ -1,0 +1,17 @@
+{
+  "mode": "baseline",
+  "model": "gemini-3.5-flash-lite",
+  "top_k": 5,
+  "precision_at_k_doc": 0.7111,
+  "precision_at_k_page": 0.5778,
+  "recall_at_k_doc": 1.0,
+  "recall_at_k_page": 1.0,
+  "answer_correctness_overall": 0.875,
+  "answer_correctness_answerable": 0.8333,
+  "citation_accuracy_overall": 0.6778,
+  "unavailable_handling": 1.0,
+  "avg_false_positive_chunks_unav": 5.0,
+  "avg_duplicate_page_chunks": 0.9167,
+  "total_fabricated_citations": 0,
+  "avg_response_time_sec": 1.47
+}

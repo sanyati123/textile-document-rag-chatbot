@@ -1,0 +1,8 @@
+DOCUMENT_ID: DOC_008
+DOCUMENT_NAME: textile-mathematics-thomas-woodhouse-and-alexander-brand-7957 (1).pdf
+PROCESSING_STATUS: Duplicate - Excluded
+INCLUDE_IN_INDEX: False
+DUPLICATE_OF: DOC_007
+================================================================================
+
+[DUPLICATE - EXCLUDED] Identical SHA-256 copy of DOC_007. Use the canonical document for Phase 2 indexing.

@@ -1,0 +1,195 @@
+DOCUMENT_ID: DOC_008
+DOCUMENT_NAME: textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf
+OCR_AVAILABLE: False
+OCR_STATUS_NOTE: Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+================================================================================
+
+=== OCR PAGE 2 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 3 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 4 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 5 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 6 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 7 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 8 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 9 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 10 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 11 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 12 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 13 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 14 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 15 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 16 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 17 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 18 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 19 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 20 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 21 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 22 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 23 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 24 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 25 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 26 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 27 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 28 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 29 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 30 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 31 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 32 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 33 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 34 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 35 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 36 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 37 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 38 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 39 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 40 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 41 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 42 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 43 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 44 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 45 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 46 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 47 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 48 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 49 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 50 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 51 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 52 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 53 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 54 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 55 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 56 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 57 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 58 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 59 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 60 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 61 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 62 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 63 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+
+=== OCR PAGE 64 | STATUS: ocr_unavailable ===
+[OCR_UNAVAILABLE] Tesseract OCR executable was not found on PATH. Install it (macOS: 'brew install tesseract', Ubuntu/Debian: 'sudo apt-get install tesseract-ocr', Windows: install Tesseract-OCR and add it to PATH).
+

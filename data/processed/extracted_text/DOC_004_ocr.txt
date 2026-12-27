@@ -1,0 +1,81 @@
+DOCUMENT_ID: DOC_004
+DOCUMENT_NAME: introduction-to-textile-fibres-various-authors.pdf
+OCR_AVAILABLE: True
+OCR_AVG_CONFIDENCE: 86.94
+OCR_STATUS_NOTE: Tesseract OCR v5.5.6 available at /opt/homebrew/bin/tesseract
+================================================================================
+
+=== OCR PAGE 39 | STATUS: ocr_success | AVG_CONF: 82.8% | QUALITY: Good | WORDS: 10 ===
+reed , warp
+
+cloth shuttle
+
+weft
+
+shedding picking beating in
+
+=== OCR PAGE 42 | STATUS: ocr_success | AVG_CONF: 85.94% | QUALITY: Good | WORDS: 35 ===
+LOOM (SOURCE
+OF POWER)
+
+tr
+
+HAND LOOM
+
+POWER LOOM
+
+LOOM
+(AUTOMISATION)
+
+-—_—_|
+
+SEMI-
+“ile | AUTOMATIC SHUTTLE
+
+LOOM (PICKING
+MECHANISM)
+
+SHUTTLELESS
+
+PIRN CHANGE RAPIER PROJECTILE
+SHUTTLE
+CHANGE WATERJET AIR JET
+LOOM
+(SHEDDING)
+
+TAPPET DOBBY JACQUARD
+
+=== OCR PAGE 57 | STATUS: ocr_success | AVG_CONF: 92.07% | QUALITY: Good | WORDS: 28 ===
+Classification of finishes:
+
+-Calendering -Tentering -Stiffness
+
+-Mercerisation
+-Embosing
+
+-Napping -Softness
+-Singeing
+
+-Crease Resistant
+-Weighting
+
+-Waterproof
+
+-Calendering
+
+-Mercerisation
+-Bleaching
+
+-Crease Resistant
+-Tentering
+
+-Waterproof
+-Scouring
+
+-Flame Retardant
+
+-Weighting
+
+-Sanforization
+-Singeing
+

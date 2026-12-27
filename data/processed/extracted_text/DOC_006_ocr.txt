@@ -1,0 +1,23 @@
+DOCUMENT_ID: DOC_006
+DOCUMENT_NAME: textile-manufacturing-processes-faheem-uddin-7956.pdf
+OCR_AVAILABLE: True
+OCR_AVG_CONFIDENCE: 39.73
+OCR_STATUS_NOTE: Tesseract OCR v5.5.6 available at /opt/homebrew/bin/tesseract
+================================================================================
+
+=== OCR PAGE 4 | STATUS: ocr_success | AVG_CONF: 39.73% | QUALITY: Poor | WORDS: 11 ===
+Cc
+vd)
+jor
+O
+a on
+oO
+0)
+ww
+£
+
+ee
+
+=== OCR PAGE 5 | STATUS: ocr_empty | AVG_CONF: None% | QUALITY: Unusable | WORDS: 0 ===
+[OCR_EMPTY] OCR completed but returned no readable text.
+

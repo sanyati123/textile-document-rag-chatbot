@@ -1,0 +1,55 @@
+{
+  "document_id": "DOC_002",
+  "document_name": "BAPARTIII-SILK.pdf",
+  "is_duplicate": false,
+  "duplicate_of": null,
+  "include_in_index": true,
+  "processing_status": "Success",
+  "page_count": 3,
+  "repeating_headers_detected": [],
+  "repeating_footers_detected": [],
+  "total_header_footer_lines_removed": 0,
+  "total_cleaned_words": 539,
+  "total_cleaned_chars": 3217,
+  "ocr_pages_incorporated": [],
+  "cleaned_text_file": "data/processed/cleaned_text/DOC_002_cleaned.txt",
+  "cleaned_metadata_file": null,
+  "pages": [
+    {
+      "document_id": "DOC_002",
+      "document_name": "BAPARTIII-SILK.pdf",
+      "page_number": 1,
+      "source_type": "pymupdf",
+      "ocr_avg_confidence": null,
+      "ocr_quality": null,
+      "cleaned_text": "Topic: TEXTILE AND CLOTHING\nBA PART III, 5TH PAPER, By: Dr. AMARJEET KUMAR, Home Science Department, Rohtas\nMahila College, Sasaram. E-mail ID: amarjeetkumar011@gmail.com\n\nSilk\nSilk has been considered as one of the most elegant and luxurious of fibers. It is popularly\nknown as the Queen of fabrics. The method of raising silk worms and removing the silk\nfilaments from the cocoons,and of using the silk in weaving for garments was discovered by\nHsi-Ling-Chi, a little Empress of China. Commercial silk is produced by the cultivated\nsilkworm, Bombyx mori, a caterpillar, that feeds on mulberry leaves. The eggs laid by the\nmoth are stored in winter and spread out on trays to hatch in a warm shed. Mulberry leaves\nare placed as soon as the worms appear, for them to eat.\n\nWhen the worm is fully grown, it starts spinning its cocoon on straw placed on the trays. The\nsilk fluid from special glands issues from two holes, one on either side of the head, called\nspinnerets. The fluid hardens as it comes in contact with the air and two long fibers which\nare stuck together with silk gum are formed. The cocoons are heated to kill the pupa inside,\notherwise the moths would destroy some of the silk. Some are allowed to become moths to\nprovide eggs.\nManufacture\nThe manufacturing process involves Reeling, Throwing, Degumming, Weaving, Dyeing and\nsometimes Weighting.\nReeling: This is a process of unwinding the silk filament from the cocoon. The cocoons are",
+      "word_count": 246,
+      "char_count": 1455,
+      "headers_footers_removed": 0
+    },
+    {
+      "document_id": "DOC_002",
+      "document_name": "BAPARTIII-SILK.pdf",
+      "page_number": 2,
+      "source_type": "pymupdf",
+      "ocr_avg_confidence": null,
+      "ocr_quality": null,
+      "cleaned_text": "boiled in water to soften the gum so as to unwind the filaments\nThrowing: Throwing is a process of combining several reeled strands to make a yarn. The\nnumber of strands is twisted together to form a strong yarn.\nDegumming: The gum left on the fibers to protect them are now removed by boiling in soap\nand water. Sometimes degumming is left until the fabric is woven. Weaving is carried out the\nsame way as for other fibers.\nWeighting: Weighting is the process of treating silk with certain metallic salts to give weight\nand body to the product.\nProperties\nMicroscopic appearance\nLongitudinally, degummed silk appears as a smooth, lustrous, translucent filament like a\nglass rod. In cross-section silk show triangular fibers with no markings.\n\nPhysical\n\n1. Silk filaments are very fine and long.\n\n2. It is one of the strongest fibers.\n\n3. It has good elasticity and moderate elongation and resilience.\n\n4. Silk fabrics have good resistance to stretch & shrinkage when\ndry-cleaned.\nThermal\n\n1. Silk burns directly in the path of flame.\n\n2. It extinguishes itself when removed from flame and gives an odour\nof burning hair.\n\n3. Silk scorches if ironed at too high temperatures.\nChemical\n\n1. Silk is damaged by strong acids and alkalis.\n\n2. Silk is not affected by cleaning solvents.\nBiological\n\n1. Silk is resistant to attack by mild dew, bacteria and fungi.\n\n2. Carpet beetles will eat it.\nUse\nSilk fabrics are noted for their soft, luxurious handle, rich luster, warmth, resilience, and",
+      "word_count": 249,
+      "char_count": 1486,
+      "headers_footers_removed": 0
+    },
+    {
+      "document_id": "DOC_002",
+      "document_name": "BAPARTIII-SILK.pdf",
+      "page_number": 3,
+      "source_type": "pymupdf",
+      "ocr_avg_confidence": null,
+      "ocr_quality": null,
+      "cleaned_text": "crease resistance, strength and excellent draping quality. A wide range of fabrics are made\nranging from sheer chiffon to firmer dress and suiting material, to heavy brocades to the rich\npile velvet. Silk serves best for ceremonial occasions, evening or day wear and lingerie.",
+      "word_count": 44,
+      "char_count": 276,
+      "headers_footers_removed": 0
+    }
+  ]
+}

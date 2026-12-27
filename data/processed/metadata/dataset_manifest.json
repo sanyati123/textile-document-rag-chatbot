@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-27T00:13:48.149898",
+  "documents_dir": "data/raw/documents",
+  "overview": {
+    "Total PDFs Uploaded (Raw Folder)": 10,
+    "Exact Duplicate PDFs Excluded": 1,
+    "Active Unique PDFs (For Indexing)": 9,
+    "Total Active PDFs Successfully Processed": 8,
+    "Total Active PDFs Partially Processed": 1,
+    "Total Active PDFs Requiring OCR": 4,
+    "Total Failed PDFs (Active)": 0,
+    "Total Pages Across All Uploaded PDFs": 544,
+    "Total Pages Across Active Unique PDFs": 480,
+    "Total Active Pages Successfully Extracted": 471,
+    "Total Empty Pages (Active)": 8,
+    "Total Failed / Unusable Pages (Active)": 1,
+    "Total OCR Pages Required (Active)": 69,
+    "Total OCR Pages Succeeded": 68,
+    "Total OCR Pages Failed / Unavailable": 1,
+    "Total OCR Pages Rated Poor / Unusable": 2,
+    "Average OCR Confidence (All OCR Pages)": "87.85%",
+    "Total PyMuPDF Extracted Words (Active)": 98777,
+    "Total OCR-Extracted Words (Active)": 25461,
+    "Total Cleaned Words (Active Unique Corpus)": 123274,
+    "Total Cleaned Characters (Active Unique Corpus)": 778652,
+    "Total Size (All Uploaded PDFs)": "28.67 MB",
+    "Total Size (Active Unique PDFs)": "24.22 MB"
+  },
+  "ocr_available": true,
+  "ocr_status": "Tesseract OCR v5.5.6 available at /opt/homebrew/bin/tesseract | Smoke test passed (read: 'Cotton Yarn Tex 20')",
+  "active_document_ids": [
+    "DOC_001",
+    "DOC_002",
+    "DOC_003",
+    "DOC_004",
+    "DOC_005",
+    "DOC_006",
+    "DOC_007",
+    "DOC_009",
+    "DOC_010"
+  ],
+  "excluded_document_ids": [
+    "DOC_008"
+  ],
+  "duplicates": [
+    {
+      "Type": "Exact File Duplicate (SHA-256)",
+      "Canonical Document": "DOC_007 (textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf)",
+      "Duplicate Document": "DOC_008 (textile-mathematics-thomas-woodhouse-and-alexander-brand-7957 (1).pdf)",
+      "Similarity": "100.0%",
+      "SHA-256 (Prefix)": "f2c4a48fd0bf66c9",
+      "Action Taken": "Both raw PDFs retained; DOC_008 excluded from processing & FAISS indexing."
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC_001",
+      "filename": "124. Textile Handbook-1.pdf",
+      "sha256": "25c6adf4deb4fd878a336715221e549c0c38ea974f0b37e64946e36eed7c27fc",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_001_cleaned.txt",
+      "cleaned_words": 6027,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_002",
+      "filename": "BAPARTIII-SILK.pdf",
+      "sha256": "5968af51c8e17580415cdeb6fee334a8d2b53751a934357fe0648b0f46c26252",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_002_cleaned.txt",
+      "cleaned_words": 539,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_003",
+      "filename": "CEK_Chap_7_Processing_From_Gin_To_Fabric.pdf",
+      "sha256": "21d55acdc2568ac3da1ebbddab44bbd52a32ffc3f1d110ebb04f42d46522ca78",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_003_cleaned.txt",
+      "cleaned_words": 3097,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_004",
+      "filename": "introduction-to-textile-fibres-various-authors.pdf",
+      "sha256": "12d3eb98ab0ec774857a92fd07f3e31bd290d99fdfc980699e13306c70f739cb",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_004_cleaned.txt",
+      "cleaned_words": 13893,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_005",
+      "filename": "natural-materials-for-the-textile-industry-alain-stout.pdf",
+      "sha256": "7c4ff7c4f534b73790ce57357341ab8d3fb6ce38e6d9efd4f000d7632e5236d8",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_005_cleaned.txt",
+      "cleaned_words": 11204,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_006",
+      "filename": "textile-manufacturing-processes-faheem-uddin-7956.pdf",
+      "sha256": "edb28fa85f05ed7e89be9ec93d0ea154c077ac175f4572cdd7174cd133416ae1",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_006_cleaned.txt",
+      "cleaned_words": 27856,
+      "processing_status": "Partial"
+    },
+    {
+      "document_id": "DOC_007",
+      "filename": "textile-mathematics-thomas-woodhouse-and-alexander-brand-7957.pdf",
+      "sha256": "f2c4a48fd0bf66c9cf8571b91fd5b657339a5149c61ca3692ccf02306e4fd0d7",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_007_cleaned.txt",
+      "cleaned_words": 25247,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_008",
+      "filename": "textile-mathematics-thomas-woodhouse-and-alexander-brand-7957 (1).pdf",
+      "sha256": "f2c4a48fd0bf66c9cf8571b91fd5b657339a5149c61ca3692ccf02306e4fd0d7",
+      "is_duplicate": true,
+      "duplicate_of": "DOC_007",
+      "include_in_index": false,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_008_cleaned.txt",
+      "cleaned_words": 0,
+      "processing_status": "Duplicate - Excluded"
+    },
+    {
+      "document_id": "DOC_009",
+      "filename": "textile-technology-various-authors.pdf",
+      "sha256": "8b88d4648f420a94b4ec927d9b8304264d8b24ee1861df5c2712a55d8878b0a1",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_009_cleaned.txt",
+      "cleaned_words": 27944,
+      "processing_status": "Success"
+    },
+    {
+      "document_id": "DOC_010",
+      "filename": "textile-yarns-cotton-incorporated-7958.pdf",
+      "sha256": "630a7c60824ff8cd65567fcde8bc3537052f666b6148dfa64bff6cb0c1f43109",
+      "is_duplicate": false,
+      "duplicate_of": null,
+      "include_in_index": true,
+      "cleaned_text_file": "data/processed/cleaned_text/DOC_010_cleaned.txt",
+      "cleaned_words": 7467,
+      "processing_status": "Success"
+    }
+  ],
+  "excel_report": "data/reports/dataset_summary_report.xlsx",
+  "markdown_report": "data/reports/dataset_summary_report.md"
+}
